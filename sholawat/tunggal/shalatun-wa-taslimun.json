@@ -1,0 +1,32 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "صَلَاةٌ وَتَسْلِيْمٌ",
+  "latin": "Shalatun wa Taslimun",
+  "text": {
+    "1": {
+      "arabic": "صَلَاةٌ وَتَسْلِيْمٌ وَأَزْكٰى تَحِيَّتِيْ ۞ عَلَى الْمُصْطَفَى الْمُخْتَارِ خَيْرِ الْبَرِيَّةِ",
+      "latin": "shalâtun wataslîmun wa’azkâ taḫiyyatî ۞ ‘alal-mushthafal-mukhtâri khairil-bariyyati"
+    },
+    "2": {
+      "arabic": "كَلَامٌ قَدِيْمٌ لَا يُمَلُّ سَمَاعُهُ ۞ تَنَزَّهَ عَنْ قَوْلٍ وَفِعْلٍ وَنِيَّةِ — بِهِ أَشْتَفِيْ مِنْ كُلِّ دَاءٍ وَنُوْرُهُ ۞ دَلِيْلٌ لِقَلْبِيْ عِنْدَ جَهْلِيْ وَحَيْرَتِيْ",
+      "latin": "kalâmun qadîmun lâ yumallu samâ‘uhu ۞ tanazzaha ‘an qaulin wafi‘lin waniyyati — bihi asytafî min kulli dâ’in wanûruhu ۞ dalîlun liqalbî ‘inda jahlî waḫairatî"
+    },
+    "3": {
+      "arabic": "فَيَا رَبِّ مَتِّعْنِيْ بِسِرِّ حُرُوْفِهِ ۞ وَنَوِّرْ بِهِ قَلْبِيْ وَسَمْعِى وَمُقْلَتِيْ",
+      "latin": "fayâ rabbi matti‘nî bisirri ḫurûfihi ۞ wanawwir bihi qalbî wasam‘î wamuqlatî"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Shalatun wa Taslimun",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Shalawat dan salam serta ucapan penghormatan terindah dariku atas Al-Musthafa sang Pilihan, sebaik-baik makhluk.",
+        "2": "Kalam yang qadim yang tidak pernah membosankan pendengarannya, yang terjauh dari ucapan, perbuatan, dan niat. Dengannya aku menyembuhkan diri dari segala penyakit, dan cahayanya adalah petunjuk bagi hatiku di kala kebodohan dan kebingunganku.",
+        "3": "Maka ya Rabb, anugerahkanlah kepadaku rahasia huruf-hurufnya, dan terangilah dengannya hatiku, pendengaranku, dan penglihatanku."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

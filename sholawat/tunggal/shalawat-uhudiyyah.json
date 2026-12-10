@@ -1,0 +1,52 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "صَلَوَةْ أُحُدِيَّةْ",
+  "latin": "Shalawat Uhudiyyah",
+  "text": {
+    "1": {
+      "arabic": "يَارَبِّ صَلِّ وَسَلِّمْ عَدَدَ الْبَرَدِ ۞ عَلَى مُحَمَّدِنِ النَّبِيِّ مُعْتَمَدِى — وَالْاٰلِ وَالصَّحْبِ وَالْمُنْتَسِبِيْنَ لَهُمْ ۞ وَكُلِّ مَنْ جَاهَدُوْا فِي اللّٰهِ فِيْ أُحُدِ",
+      "latin": "yârabbi shalli wasallim ‘adadal-baradi ۞ ‘alâ muḫammadinin-nabiyyi mu‘tamadî — wal-âli wash-shaḫbi wal-muntasibîna lahum ۞ wakulli man jâhadû fillâhi fî uḫudi"
+    },
+    "2": {
+      "arabic": "بِنَهْضَةِ الْعُلَمَاءْ وَالْقَائِمِيْنَ لَنَا ۞ بِأَمْرِ تَأْسِيْسِهَا بِالْجِدِّ وَالْعَدَدِ — اِقْضِ حَوَائِجِنَا يَا رَبِّ فِيْ نِعَمِ ۞ بِكُلِّ مَنْ جَاهَدُوْا فِي اللّٰهِ فِيْ أُحُدِ",
+      "latin": "binahdlatil-‘ulamâ’ wal-qâ’imîna lanâ ۞ bi’amri ta’sîsihâ bil-jiddi wal-‘adadi — iqdli ḫawâ’ijinâ yâ rabbi fî ni‘ami ۞ bikulli man jâhadû fillâhi fî uḫudi"
+    },
+    "3": {
+      "arabic": "نَحْمِى بِهَا دِينَنَا مِنْ كَيْدِ حُسَّدِهِ ۞ وَبَغْيِ مَنْ ظَلَمُوْ الدِّيْنَ بِذَا الْبَلَدِ — فَقَوِّنَا يَا مُؤَيِّدَ النَّبِيِّ فِي الْوَغَى ۞ بِكُلِّ مَنْ جَاهَدُوْا فِي اللّٰهِ فِيْ أُحُدِ",
+      "latin": "naḫmî bihâ dînanâ min kaidi ḫussadihi ۞ wabaghyi man dhalamud-dîna bidzal-baladi — faqawwinâ yâ mu’ayyidan-nabiyyi fil-waghâ ۞ bikulli man jâhadû fillâhi fî uḫudi"
+    },
+    "4": {
+      "arabic": "اِنْ أَحَدٌ مِنْ شِرَارِ النَّاسِ ظَالَمَنَا ۞ بِالسُّوْءِ وَالْحِقْدِ وَالْحِرْمَانِ وَالْحَسَدِ — فَارْدُدْهُ يَارَبِّ وَانْتَقِمْ لِنُصْرَتِنَا ۞ بِكُلِّ مَنْ جَاهَدُوْا فِي اللّٰهِ فِيْ أُحُدِ",
+      "latin": "in aḫadun min syirârin-nâsi dhâlamanâ ۞ bis-sû’i wal-ḫiqdi wal-ḫirmâni wal-ḫasadi — fardudhu yârabbi wantaqim linushratinâ ۞ bikulli man jâhadû fillâhi fî uḫudi"
+    },
+    "5": {
+      "arabic": "اِخْوَتَنَا الْمُسْلِمِيْنَ لَيْسَ مَقْصُدْنَا ۞ اَنْ يَهْلِكَ الشَّعْبُ وَالدِّيْنُ بِلَا قَوَدِ — لٰكِنَّنَا رَحْمَةً لِلنَّاسِ شَامِلَةٌ ۞ بِكُلِّ مَنْ جَاهَدُوْا فِي اللّٰهِ فِيْ أُحُدِ",
+      "latin": "ikhwatanal-muslimîna laisa maqshudnâ ۞ an yahlikasy-sya‘bu wad-dînu bilâ qawadi — lâkinnanâ raḫmatan lin-nâsi syâmilatun ۞ bikulli man jâhadû fillâhi fî uḫudi"
+    },
+    "6": {
+      "arabic": "نَبْنِيْ لِذَا الشَّعْبِ وِحْدَةً عَلٰى اُسُسٍ ۞ مِنَ الْعَدَالَةِ وَالْإِسْلَامِ فِيْ جَلَدِ — فَاللّٰهَ نَسْأَلُ أَنْ يَنْصُرَنَا أَبَدًا ۞ بِكُلِّ مَنْ جَاهَدُوْا فِي اللّٰهِ فِيْ أُحُدِ",
+      "latin": "nabnî lidzasy-sya‘bi wiḫdatan ‘alâ ususin ۞ minal-‘adâlati wal-islâmi fî jaladi — fallâha nas’alu an yanshuranâ abadan ۞ bikulli man jâhadû fillâhi fî uḫudi"
+    },
+    "7": {
+      "arabic": "نَضُمُّ اُمَّتَنَا بِهَا مُوَحَّدَةً ۞ تَحْتَ شَرِيْعَةِ خَيْرِ الْخَلْقِ فِي الْأَبَدِ — فَاجْمَعْ وَوَحِّدْهُمْ يَارَبِّ فِيْ صَفِّهِمْ ۞ بِكُلِّ مَنْ جَاهَدُوْا فِي اللّٰهِ فِيْ أُحُدِ",
+      "latin": "nadlummu ummatanâ bihâ muwaḫḫadatan ۞ taḫta syarî‘ati khairil-khalqi fil-abadi — fajma‘ wawaḫḫidhum yârabbi fî shaffihim ۞ bikulli man jâhadû fillâhi fî uḫudi"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Shalawat Uhudiyyah",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Ya Rabb, bershalawat dan bersalamlah sebanyak bilangan hujan es, atas Muhammad Nabi kami, sandaran kami. Dan atas keluarga, para sahabat, dan orang-orang yang dinisbatkan kepada mereka, serta semua yang berjihad di jalan Allah di Uhud.",
+        "2": "Dengan kebangkitan para ulama dan orang-orang yang berdiri untuk kami, dalam urusan pendiriannya dengan kesungguhan dan kekuatan. Penuhilah hajat-hajat kami, ya Rabb, dalam segala nikmat, dengan perantaraan semua yang berjihad di jalan Allah di Uhud.",
+        "3": "Dengannya kami menjaga agama kami dari tipu daya para pendengkinya, dan kezaliman orang-orang yang menzalimi agama di negeri ini. Maka kuatkanlah kami, wahai Tuhan yang menguatkan Nabi dalam pertempuran, dengan perantaraan semua yang berjihad di jalan Allah di Uhud.",
+        "4": "Jika ada seseorang dari golongan orang-orang jahat yang menzalimi kami, dengan keburukan, kedengkian, penghalangan, dan iri hati — maka tolaklah ia, ya Rabb, dan belalah demi pertolongan kami, dengan perantaraan semua yang berjihad di jalan Allah di Uhud.",
+        "5": "Wahai saudara-saudara kami kaum muslimin, bukanlah tujuan kami agar umat dan agama ini binasa tanpa pemimpin. Namun kami adalah rahmat yang menyeluruh bagi manusia, dengan perantaraan semua yang berjihad di jalan Allah di Uhud.",
+        "6": "Kami membangun bagi umat ini persatuan di atas fondasi keadilan dan Islam dengan keteguhan. Maka kepada Allah kami memohon agar Dia menolong kami selamanya, dengan perantaraan semua yang berjihad di jalan Allah di Uhud.",
+        "7": "Kami menyatukan umat kami dengannya dalam keadaan berpadu, di bawah syariat sebaik-baik makhluk sepanjang masa. Maka kumpulkanlah dan satukanlah mereka, ya Rabb, dalam barisan mereka, dengan perantaraan semua yang berjihad di jalan Allah di Uhud."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

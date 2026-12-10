@@ -1,0 +1,42 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "عَلَيْكَ صَلَاةُ اللّٰهْ",
+  "latin": "'Alaika Shalatullah",
+  "text": {
+    "1": {
+      "arabic": "عَلَيْكَ صَلَاةُ اللّٰهْ وَالسَّلَامْ ۞ شَفَاعَةْ يَا جَدَّ الْحَسَنَيْنْ — ذِهْ مُحَمَّدْ رَجَعَتِ الْاَيَّامْ ۞ هَنِيَّةْ وَتَمَلَّتْ مِنْهُ الْعَيْنْ",
+      "latin": "‘alaika shalâtullâh was-salâm ۞ syafâ‘ah yâ jaddal-ḫasanain — dzih muḫammad raja‘atil-ayyâm ۞ haniyyah watamallat minhul-‘ain"
+    },
+    "2": {
+      "arabic": "كَرَامَةْ لِلّٰهِ قَاصِدْ ۞ مَكَّةْ وَنِيْتَكْ بِالْكَعْبَةْ تَطُوْفْ — وَطُوْلْ مَا طَافْ حُجَّاجْ ۞ وَيَشْرَبُوْا مِنْ زَمْزَمَ بُقِيْنْ",
+      "latin": "karâmah lillâhi qâshid ۞ makkah wanîtak bil-ka‘bah tathûf — wathûl mâ thâf ḫujjâj ۞ wayasyrabû min zamzama buqîn"
+    },
+    "3": {
+      "arabic": "وَبِالْمَدِيْنَةْ نَالُوْا الْقَبُوْلْ ۞ بِنُوْرْ نَبِيْنَا طٰهَ الرَّسُوْلْ — يَا بَخْتِ زُوَارُهْ بِاكْرَامِهْ ۞ عَلَيْكَ صَلَاةُ اللّٰهْ وَالسَّلَامْ",
+      "latin": "wabilmadînah nâlul-qabûl ۞ binûr nabînâ thâhar-rasûl — yâ bakhti zuwâruh bikrâmih ۞ ‘alaika shalâtullâh was-salâm"
+    },
+    "4": {
+      "arabic": "وَاِيْمَتْ عَيْنِيْ تِشُوْفْ مَنْظَرَكُمْ ۞ يَا مَادِ نَتَيْنِ فَوْقَ الْحَرَمَيْنْ — تِبُوْسْ لِيْ فِيْهَا تُرَابِ السِّكَّةْ ۞ اَمَانَةْ مِنْ مُؤْمِنْ مَلْهُوْفْ",
+      "latin": "wâymat ‘ainî tisyûf mandharakum ۞ yâ mâdi nataini fauqal-ḫaramain — tibûs lî fîhâ turâbis-sikkah ۞ amânah min mu’min malhûf"
+    },
+    "5": {
+      "arabic": "وَبِالْمَدِيْنَةْ نَالُوْا الْقَبُوْلْ ۞ بِنُوْرْ نَبِيْنَا طٰهَ الرَّسُوْلْ — يَا بَخْتِ زُوَارُهْ بِاكْرَامِهْ ۞ عَلَيْكَ صَلَاةُ اللّٰهْ وَالسَّلَامْ",
+      "latin": "wabilmadînah nâlul-qabûl ۞ binûr nabînâ thâhar-rasûl — yâ bakhti zuwâruh bikrâmih ۞ ‘alaika shalâtullâh was-salâm"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "'Alaika Shalatullah",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Atasmu shalawat Allah dan salam, syafaat — wahai kakek dua Hasan. Inilah Muhammad — hari-hari telah kembali menyenangkan dan mata pun telah terpenuhi dengannya.",
+        "2": "Dengan kemuliaan kepada Allah engkau menuju Makkah, dan niatmu mengelilingi Ka'bah. Dan selama para haji terus tawaf dan meminum dari Zamzam dengan penuh keikhlasan,",
+        "3": "dan di Madinah mereka meraih penerimaan, dengan cahaya Nabi kami Thaha sang Rasul. Alangkah beruntungnya para peziarahnya dengan kemuliaannya — atasmu shalawat Allah dan salam.",
+        "4": "Dan kapankah mataku akan melihat pemandanganmu, wahai dua kota yang berdiri di atas dua tanah haram? Ciumkanlah bagiku tanahnya di jalan itu — amanah dari seorang mukmin yang penuh rindu.",
+        "5": "Dan di Madinah mereka meraih penerimaan, dengan cahaya Nabi kami Thaha sang Rasul. Alangkah beruntungnya para peziarahnya dengan kemuliaannya — atasmu shalawat Allah dan salam."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

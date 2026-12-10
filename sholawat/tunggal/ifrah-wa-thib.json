@@ -1,0 +1,37 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "إِفْرَحْ وَطِبْ",
+  "latin": "Ifrah wa Thib",
+  "text": {
+    "1": {
+      "arabic": "اِفْرَحْ وَطِبْ نَفْسًا فَهٰذَا الْمَوْلِدُ ۞ قَدْ جَاءَنَا الْمُخْتَارُ طٰهَ مُحَمَّدْ — صَلُّوْا عَلَيْهِ وَسَلِّمُوْا ۞ يَا مُؤْمِنِينَ ×٢ فَتُسْعَدُ",
+      "latin": "ifraḫ wathib nafsan fahâdzal-maulidu ۞ qad jâ’anal-mukhtâru thâha muḫammad — shallû ‘alaihi wasallimû ۞ yâ mu’minîna 2x fatus‘adu"
+    },
+    "2": {
+      "arabic": "لَمَّا اَتَانَا هَادِيًا ۞ زَالَ الْعَنَا صَلُّوْا عَلَيْهْ — وَمَحَا الضَّلَالَ بِهَدْيِهِ ۞ نِلْنَا الْمُنٰى صَلُّوْا عَلَيْهْ",
+      "latin": "lammâ atânâ hâdiyan ۞ zâlal-‘anâ shallû ‘alaih — wamaḫadl-dlalâla bihadyihi ۞ nilnal-munâ shallû ‘alaih"
+    },
+    "3": {
+      "arabic": "فَتَمَسَّكُوْا بِبَيَانِهِ يَا مُؤْمِنِيْنْ ۞ سِيْرُوْا عَلَى تِبْيَانِهِ يَا مُسْلِمِيْنْ — فَالذِّكْرَيَاتُ بِفَضْلِ طٰهَ تَنْفَعُ ۞ لُوْذُوْا بِشَرْعِكُمْ فَنِعْمَ الْمَرْجِعُ",
+      "latin": "fatamassakû bibayânihi yâ mu’minîn ۞ sîrû ‘alâ tibyânihi yâ muslimîn — fadz-dzikrayâtu bifadlli thâha tanfa‘u ۞ lûdzû bisyar‘ikum fani‘mal-marji‘u"
+    },
+    "4": {
+      "arabic": "صَلُّوْا عَلَيْهِ وَسَلِّمُوْا ۞ يَا مُؤْمِنِيْنْ ×٢ فَتُسْعَدُ",
+      "latin": "shallû ‘alaihi wasallimû ۞ yâ mu’minîn 2x fatus‘adu"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Ifrah wa Thib",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Bergembiralah dan tenangkanlah jiwamu — inilah Maulid, sang Pilihan Thaha Muhammad telah datang kepada kami. Bershalawatlah atasnya dan bersalamlah, wahai orang-orang yang beriman (×2) — niscaya kalian berbahagia.",
+        "2": "Ketika ia datang kepada kami sebagai pemberi petunjuk, hilanglah penderitaan — bershalawatlah atasnya. Dan ia menghapus kesesatan dengan petunjuknya — kami meraih harapan — bershalawatlah atasnya.",
+        "3": "Maka berpeganglah dengan penjelasannya, wahai orang-orang yang beriman, berjalanlah di atas keterangannya, wahai kaum muslimin. Karena kenangan-kenangan dengan keutamaan Thaha memberi manfaat — berlindunglah dengan syariat kalian — sebaik-baik tempat kembali.",
+        "4": "Bershalawatlah atasnya dan bersalamlah, wahai orang-orang yang beriman (×2) — niscaya kalian berbahagia."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

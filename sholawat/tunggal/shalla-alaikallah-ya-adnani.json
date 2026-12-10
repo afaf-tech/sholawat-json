@@ -1,0 +1,27 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "صَلَّى عَلَيْكَ اللّٰهُ",
+  "latin": "Shalla 'Alaikallah ya 'Adnani",
+  "text": {
+    "1": {
+      "arabic": "صَلَّى عَلَيْكَ اللّٰهُ يَا عَدْنَانِيْ ۞ يَا مُصْطَفَى يَا صَفْوَةَ الرَّحْمٰنِ — الْحَمْدُ لِلّٰهِ الَّذِيْ أَعْطَانِيْ ۞ هٰذَا الْغُلَامَ الطَّيِّبَ الْاَرْدَانِ",
+      "latin": "shallâ ‘alaikallâhu yâ ‘adnânî ۞ yâ mushthafâ yâ shafwatar-raḫmâni — al-ḫamdu lillâhil-ladzî a‘thânî ۞ hâdzal-ghulâmath-thayyibal-ardâni"
+    },
+    "2": {
+      "arabic": "قَدْ سَادَ فِي الْمَهْدِ عَلَى الْغِلْمَانِ ۞ اُعِيْذُهُ بِالْبَيْتِ ذِى الْاَرْكَانِ — حَتَّى أَرَاهُ بَالِغَ الْبُنْيَانِ ۞ اُعِيْذُهُ مِنْ شَرِّ ذِى شَنَآنِ — مِنْ حَاسِدٍ مُضْطَرِبِ الْعَيْنَانِ ۞ أَنْتَ الَّذِيْ سُمِّيْتَ فِي الْقُرْآنِ — أَحْمَدَ مَكْتُوْبٌ عَلَى الْجِنَانِ ۞ صَلَّى عَلَيْكَ اللّٰهُ فِي الْاَحْيَانِ — أَحْمَدُهُ فِي السِّرِّ وَالْإِعْلَانْ ۞ حَقًّا عَلَى الْإِسْلَامِ وَالْإِيْمَانْ — يَارَبَّنَا بِالْمُصْطَفَى الْعَدْنَانِيْ ۞ اِغْفِرْ ذُنُوْبِيْ ثُمَّ أَصْلِحْ شَانِيْ",
+      "latin": "qad sâda fil-mahdi ‘alal-ghilmâni ۞ u‘îdzuhu bil-baiti dzil-arkâni — ḫattâ arâhu bâlighal-bunyâni ۞ u‘îdzuhu min syarri dzî syanâni — min ḫâsidin mudltharibil-‘ainâni ۞ antal-ladzî summîta fil-qur’âni — aḫmada maktûbun ‘alal-jinâni ۞ shallâ ‘alaikallâhu fil-aḫyâni — aḫmaduhu fis-sirri wal-i‘lân ۞ ḫaqqan ‘alal-islâmi wal-îmân — yârabbanâ bil-mushthafal-‘adnânî ۞ ighfir dzunûbî tsumma ashliḫ syânî"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Shalla 'Alaikallah ya 'Adnani",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Allah bershalawat atasmu, wahai keturunan Adnan, wahai Al-Musthafa, wahai pilihan Ar-Rahman. Segala puji bagi Allah yang telah menganugerahiku anak lelaki yang baik ini, yang indah bahu-bahunya.",
+        "2": "Ia telah menjadi pemimpin di antara anak-anak sejak dalam buaian. Aku memohon perlindungan untuknya dengan Baitullah yang berpilar, hingga aku melihatnya tumbuh dewasa dan kokoh bangunannya. Aku memohon perlindungannya dari kejahatan orang yang penuh kebencian, dari orang yang dengki lagi bergejolak matanya. Engkaulah yang disebut dalam Al-Quran — Ahmad yang tertulis di atas surga. Allah bershalawat atasmu di setiap saat, aku memuji-Nya secara tersembunyi maupun terang-terangan. Sungguh wajib atas Islam dan keimanan — ya Tuhan kami, demi Al-Musthafa keturunan Adnan, ampunilah dosa-dosaku kemudian perbaikilah urusanku."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

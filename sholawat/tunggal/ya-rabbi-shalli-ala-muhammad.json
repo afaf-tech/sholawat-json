@@ -1,0 +1,37 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "يٰا رَبِّ صَلِّ عَلٰى مُحَمَّدْ",
+  "latin": "Ya Rabbi Shalli 'ala Muhammad",
+  "text": {
+    "1": {
+      "arabic": "يَا رَبِّ صَلِّ عَلٰى مُحَمَّدْ ۞ يَا رَبِّ صَلِّ عَلَيْهِ وَسَلِّمْ — يَارَبِّ بَلِّغْهُ الْوَسِيْلَهْ ۞ يَا رَبِّ خُصَّهْ بِالْفَضِيْلَهْ",
+      "latin": "yâ rabbi shalli ‘alâ muḫammad ۞ yâ rabbi shalli ‘alaihi wasallim — yârabbi ballighhul-wasîlah ۞ yâ rabbi khushshah bil-fadlîlah"
+    },
+    "2": {
+      "arabic": "يَا رَبِّ وَارْضَ عَنِ الصَّحَابَهْ ۞ يَا رَبِّ وَارْضَ عَنِ السُّلَالَهْ — يَا رَبِّ وَارْضَ عَنِ الْمَشَايِخْ ۞ يَا رَبِّ فَارْحَمْ وَالِدِيْنَا",
+      "latin": "yâ rabbi wardla ‘anish-shaḫâbah ۞ yâ rabbi wardla ‘anis-sulâlah — yâ rabbi wardla ‘anil-masyâyikh ۞ yâ rabbi farḫam wâlidînâ"
+    },
+    "3": {
+      "arabic": "يَا رَبِّ وَارْحَمْنَا جَمِيْعًا ۞ يَا رَبِّ وَارْحَمْ كُلَّ مُسْلِمْ — يَا رَبِّ وَاغْفِرْ لِكُلِّ مُذْنِبْ ۞ يَارَبِّ لَا تَقْطَعْ رَجَانَا — يَارَبِّ يَا سَامِعْ دُعَانَا ۞ يَارَبِّ بَلِّغْنَا نَزُوْرُهْ",
+      "latin": "yâ rabbi warḫamnâ jamî‘an ۞ yâ rabbi warḫam kulla muslim — yâ rabbi waghfir likulli mudznib ۞ yârabbi lâ taqtha‘ rajânâ — yârabbi yâ sâmi‘ du‘ânâ ۞ yârabbi ballighnâ nazûruh"
+    },
+    "4": {
+      "arabic": "يَا رَبِّ تَغْشَانَا بِنُوْرِهْ ۞ يَارَبِّ حِفْظَانَكْ وَمَانَكْ — يَا رَبِّ وَاسْكِنَّا جِنَانَكْ ۞ يَارَبِّ أَجِرْنَا مِنْ عَذَابِكْ — يَا رَبِّ وَارْزُقْنَا الشَّهَادَةْ ۞ يَارَبِّ حِطْنَا بِالسَّعَادَةْ — يَارَبِّ وَاصْلِحْ كُلَّ مُصْلِحْ ۞ يَارَبِّ وَاكْفِ كُلَّ مُؤْذِى — يَا رَبِّ نَخْتِمْ بِالْمُشَفَّعْ ۞ يَا رَبِّ صَلِّ عَلَيْهِ وَسَلِّمْ",
+      "latin": "yâ rabbi taghsyânâ binûrih ۞ yârabbi ḫifdhânak wamânak — yâ rabbi waskinnâ jinânak ۞ yârabbi ajirnâ min ‘adzâbik — yâ rabbi warzuqnasy-syahâdah ۞ yârabbi ḫithnâ bis-sa‘âdah — yârabbi washliḫ kulla mushliḫ ۞ yârabbi wakfi kulla mu’dzî — yâ rabbi nakhtim bil-musyaffa‘ ۞ yâ rabbi shalli ‘alaihi wasallim"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Ya Rabbi Shalli 'ala Muhammad",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Ya Rabb, bershalawatlah atas Muhammad, ya Rabb, bershalawat dan bersalamlah atasnya. Ya Rabb, sampaikanlah kepadanya Al-Wasilah, ya Rabb, khususkanlah ia dengan keutamaan.",
+        "2": "Ya Rabb, ridhailah para sahabat, ya Rabb, ridhailah para keturunannya. Ya Rabb, ridhailah para masyayikh, ya Rabb, rahmatilah kedua orang tua kami.",
+        "3": "Ya Rabb, rahmatilah kami semua, ya Rabb, rahmatilah setiap muslim. Ya Rabb, ampunilah setiap yang berdosa, ya Rabb, janganlah Engkau putuskan harapan kami. Ya Rabb, wahai Yang Maha Mendengar doa kami, ya Rabb, sampaikanlah kami untuk menziarahinya.",
+        "4": "Ya Rabb, selimutilah kami dengan cahayanya, ya Rabb, penjagaan dan perlindungan-Mu kami mohon. Ya Rabb, tempatkanlah kami di surga-Mu, ya Rabb, lindungilah kami dari azab-Mu. Ya Rabb, anugerahkanlah kepada kami syahadah. ya Rabb, liputilah kami dengan kebahagiaan. Ya Rabb, perbaikilah setiap yang berusaha memperbaiki, ya Rabb, cukupkanlah kami dari setiap yang menyakiti. Ya Rabb, kami akhiri dengan sang pemberi syafaat, ya Rabb, bershalawat dan bersalamlah atasnya."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

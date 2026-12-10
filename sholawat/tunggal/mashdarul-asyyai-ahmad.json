@@ -1,0 +1,47 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "مَصْدَرُ الْاَشْيَاءِ أَحْمَدْ",
+  "latin": "Mashdarul Asyya'i Ahmad",
+  "text": {
+    "1": {
+      "arabic": "مَصْدَرُ الْاَشْيَاءِ أَحْمَدْ زَيْنُ الْمَلَاحِ ۞ مَنْ بِهِ الْمَوْجُوْدُ أَوْجِدْ نُوْرَ الصَّبَاحِ — قَدْ أَتَانَا ذُخْرًا وَكَسَانَا فَخْرًا ۞ يَا صَاحِ رُوْحُ الْاَرْوَاحِ",
+      "latin": "mashdarul-asyyâ’i aḫmad zainul-malâḫi ۞ man bihil-maujûdu aujid nûrash-shabâḫi — qad atânâ dzukhran wakasânâ fakhran ۞ yâ shâḫi rûḫul-arwâḫi"
+    },
+    "2": {
+      "arabic": "يَاهَنَانَا يَامُنَانَا قَدْ هَدَانَا ۞ مَوْلَانَا بِذَا الْمِصْبَاحِ",
+      "latin": "yâhanânâ yâmunânâ qad hadânâ ۞ maulânâ bidzal-mishbâḫi"
+    },
+    "3": {
+      "arabic": "صَلِّ يَارَبَّ الْأَنَامِ عَلَى التِّهَامِ ۞ خَاتِمِ الرُّسْلِ الْكِرَامِ مَاحِى الظَّلَامِ — الشَّفِيْعُ فِيْنَا الْمُصْطَفَى نَبِيْنَا ۞ هَادِيْنَا إِلَى الْإِسْلَامِ",
+      "latin": "shalli yârabbal-anâmi ‘alat-tihâmi ۞ khâtimir-ruslil-kirâmi mâḫidh-dhalâmi — asy-syafî‘u fînal-mushthafâ nabînâ ۞ hâdînâ ilal-islâmi"
+    },
+    "4": {
+      "arabic": "ذُو الْجَلَالِ وَالْكَمَالِ وَالْمَعَالِى ۞ السَّامِى بَدْرَ التَّمَامِ",
+      "latin": "dzul-jalâli wal-kamâli wal-ma‘âlî ۞ as-sâmî badrat-tamâmi"
+    },
+    "5": {
+      "arabic": "وَعَلَى الْآلِ الْبُدُوْرِ أَهْلَ الْعَبَاءِ ۞ وَكَذَا الصَّحْبِ الصُّدُوْرِ ذَوِى التُّقَاءِ — هُمْ ضِيَا الزَّمَانِ بَهْجَةُ الْعَيَانِ ۞ وَالشَّانِ بَحْرُ الْوَفَاءِ",
+      "latin": "wa‘alal-âlil-budûri ahlal-‘abâ’i ۞ wakadzash-shaḫbish-shudûri dzawit-tuqâ’i — hum dliyaz-zamâni bahjatul-‘ayâni ۞ wasy-syâni baḫrul-wafâ’i"
+    },
+    "6": {
+      "arabic": "يَاكَرِيْمُ يَا حَلِيْمُ يَا عَظِيْمُ ۞ يَا بَدِيْعَ السَّمَاءِ جُدْ بِالرِّضَاءِ",
+      "latin": "yâkarîmu yâ ḫalîmu yâ ‘adhîmu ۞ yâ badî‘as-samâ’i jud bir-ridlâ’i"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Mashdarul Asyya'i Ahmad",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Ahmad adalah sumber segala sesuatu, keindahan para yang tampan, yang dengannya segala yang ada diwujudkan — cahaya pagi. Ia telah datang kepada kami sebagai simpanan dan menyelimuti kami dengan kebanggaan, wahai sahabat — ruh dari segala ruh.",
+        "2": "Alangkah bahagianya kami, alangkah tercapainya harapan kami, ia telah memberi petunjuk kepada kami — Mawlana dengan pelita ini.",
+        "3": "Bershalawatlah, ya Rabb seluruh makhluk, atas putra Tihamah, penutup para rasul yang mulia, penghapus kegelapan. Sang pemberi syafaat bagi kami, Al-Musthafa Nabi kami, pemberi petunjuk kami menuju Islam.",
+        "4": "Yang memiliki keagungan, kesempurnaan, dan kemuliaan, yang menjulang tinggi — purnama yang sempurna.",
+        "5": "Dan atas keluarga yang bagaikan purnama-purnama, Ahlu al-Abaa, demikian pula para sahabat yang terkemuka, para ahli takwa. Mereka adalah cahaya zaman, keindahan yang nyata, dan dalam kedudukan — lautan kesetiaan.",
+        "6": "Wahai Yang Maha Mulia, wahai Yang Maha Penyabar, wahai Yang Maha Agung, wahai Pencipta langit yang menakjubkan — anugerahkanlah ridha."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

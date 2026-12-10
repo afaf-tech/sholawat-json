@@ -1,0 +1,42 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "اَلصَّلَاةُ",
+  "latin": "Ash-Shalatu was Salamu 'alal Muthfi'il Uwam",
+  "text": {
+    "1": {
+      "arabic": "اَلصَّلَاةُ وَالسَّلَامُ ۞ عَلَى الْمُطْفِئِ الْأُوَامْ — وَعَلَى الصَّحْبِ الْكِرَامْ ۞ فِيْ الرَّخَاءِ وَالْأُزَامْ",
+      "latin": "ash-shalâtu was-salâmu ۞ ‘alal-muthfi’il-uwâm — wa‘alash-shaḫbil-kirâm ۞ fir-rakhâ’i wal-uzâm"
+    },
+    "2": {
+      "arabic": "يَا مَنْ ظَلَّهُ الْغَمَامْ ۞ جُدْ عَلَيْنَا بِابْتِسَامْ — مَمْلُؤْ قَلْبِيْ بِالْغَرَامْ ۞ بِكَ يَا بَدْرَ التَّمَامْ",
+      "latin": "yâ man dhallahul-ghamâm ۞ jud ‘alainâ bibtisâm — mamlu’ qalbî bil-gharâm ۞ bika yâ badrat-tamâm"
+    },
+    "3": {
+      "arabic": "أَنْتَ بَدْءٌ وَخِتَامْ ۞ لِلرُّسْلِ أَنْتَ الْإِمَامْ — عِنْدَ اللّٰهْ لَكَ الْمَقَامْ ۞ بَيْنَ الْأُمَمِ رِزَامْ",
+      "latin": "anta bad’un wakhitâm ۞ lir-rusli antal-imâm — ‘indallâh lakal-maqâm ۞ bainal-umami rizâm"
+    },
+    "4": {
+      "arabic": "هُوَ سَيِّدُ الْأَنَامْ ۞ شَافِعٌ يَوْمَ الزِّحَامْ — وَهُوَ يَرْوِى الْهُيَامْ ۞ طَبِيْبٌ لِلْمُسْتَهَامْ",
+      "latin": "huwa sayyidul-anâm ۞ syâfi‘un yaumaz-ziḫâm — wahuwa yarwil-huyâm ۞ thabîbun lil-mustahâm"
+    },
+    "5": {
+      "arabic": "يَا رَبِّ بِذِى احْتِرَامْ ۞ هَبْ لِى الْعَطَاءَ الْجِسَامْ — حُبَّهْ بِاللَّيْلِ وَالْعَيَامْ ۞ وَزُرْتُهُ فِيْ كُلِّ الْعَامْ",
+      "latin": "yâ rabbi bidzî aḫtirâm ۞ hab lil-‘athâ’al-jisâm — ḫubbah bil-laili wal-‘ayâm ۞ wazurtuhu fî kullil-‘âm"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Ash-Shalatu was Salamu 'alal Muthfi'il Uwam",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Shalawat dan salam atas orang yang memadamkan dahaga. Dan atas para sahabat yang mulia di masa lapang maupun sempit.",
+        "2": "Wahai orang yang dinaungi awan, anugerahkanlah kepada kami senyuman. Hatiku penuh dengan kerinduan kepadamu, wahai purnama yang sempurna.",
+        "3": "Engkau adalah permulaan dan penutup, bagi para rasul engkau adalah imam. Di sisi Allah bagimu kedudukan — di antara umat-umat engkau adalah pemimpin.",
+        "4": "Dialah junjungan seluruh makhluk, pemberi syafaat di hari penuh sesak. Dan dialah yang memuaskan orang yang tergila-gila, tabib bagi orang yang mabuk cinta.",
+        "5": "Ya Rabb, demi orang yang mulia ini, anugerahkanlah kepadaku pemberian yang agung. Cintanya di malam dan siang, dan aku menziarahinya di setiap tahun."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

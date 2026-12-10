@@ -1,0 +1,52 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "يَا وَاهِبَ الْإِحْسَانِ",
+  "latin": "Ya Wahibal Ihsan",
+  "text": {
+    "1": {
+      "arabic": "يَا وَاهِبَ الْإِحْسَانِ أَسْبَابَ الْهُدٰى ۞ يَا مَنْ بِحَمْدِ الْعَالَمِيْنَ تَفَرَّدَا",
+      "latin": "yâ wâhibal-iḫsâni asbâbal-hudâ ۞ yâ man biḫamdil-‘âlamîna tafarradâ"
+    },
+    "2": {
+      "arabic": "أَنْتَ الَّذِيْ مَا خَابَ عِنْدَكَ سَائِلٌ ۞ فَيَكُوْنُ بَابُكَ دُوْنَ سُؤْلِى مُوْصَدَا",
+      "latin": "antal-ladzî mâ khâba ‘indaka sâ’ilun ۞ fayakûnu bâbuka dûna su’lî mûshadâ"
+    },
+    "3": {
+      "arabic": "صَلُّوْا عَلَيْهِ وَسَلِّمُوْا تَسْلِيْمًا ۞ حَتّٰى تَنَالُوْا جَنَّةً وَنَعِيْمًا",
+      "latin": "shallû ‘alaihi wasallimû taslîman ۞ ḫattâ tanâlû jannatan wana‘îman"
+    },
+    "4": {
+      "arabic": "اَللّٰهُ يَجْزِى مَنْ يُصَلِّيْ مَرَّةً ۞ عَشْرًا وَيَسْكُنُ فِي الْجِنَانِ مُقِيْمًا",
+      "latin": "allâhu yajzî man yushallî marratan ۞ ‘asyran wayaskunu fil-jinâni muqîman"
+    },
+    "5": {
+      "arabic": "إِنَّ الصَّلَاةَ عَلَى النَّبِي وَاٰلِهِ ۞ فَرْضٌ فَمَنْ يُنْكِرُهُ نَالَ جَحِيْمًا",
+      "latin": "innash-shalâta ‘alan-nabî wâlihi ۞ fardlun faman yunkiruhu nâla jaḫîman"
+    },
+    "6": {
+      "arabic": "مَنْ لَمْ يُصَلِّ لَمْ يَفُزْ بِشَفَاعَتِهِ ۞ وَيَسُدُّ عَنْ حَوْضِ النَّبِي عَقِيْبًا",
+      "latin": "man lam yushalli lam yafuz bisyafâ‘atihi ۞ wayasuddu ‘an ḫaudlin-nabî ‘aqîban"
+    },
+    "7": {
+      "arabic": "صَلُّوْا عَلَيْهِ صَلُّوْا عَلَيْهِ وَسَلِّمُوْا تَسْلِيْمًا",
+      "latin": "shallû ‘alaihi shallû ‘alaihi wasallimû taslîman"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Ya Wahibal Ihsan",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Wahai Sang Pemberi kebaikan dan sebab-sebab petunjuk, Wahai Dzat yang menyendiri dalam pujian seluruh alam semesta.",
+        "2": "Engkaulah yang tak pernah mengecewakan setiap pemohon di sisi-Mu, Maka jadikanlah pintu-Mu tidak tertutup bagi hajatku.",
+        "3": "Bershalawatlah atasnya dan ucapkanlah salam sepenuh-penuhnya, Agar kalian meraih surga dan segala kenikmatannya.",
+        "4": "Allah akan membalas siapa yang bershalawat satu kali, Dengan sepuluh (balasan), dan ia akan menetap di dalam surga.",
+        "5": "Sesungguhnya shalawat atas Nabi dan keluarganya, Adalah kewajiban; siapa yang mengingkarinya akan mendapat siksa neraka.",
+        "6": "Siapa yang tidak bershalawat, ia tidak akan memperoleh syafaatnya, Dan akan terhalang dari telaga Nabi di akhirat",
+        "7": "Bershalawatlah atasnya, bershalawatlah atasnya, dan ucapkanlah salam sepenuh-penuhnya."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

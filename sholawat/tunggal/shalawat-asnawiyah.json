@@ -1,0 +1,42 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "الصَّلَاةُ الْأَسْنَوِيَّةُ",
+  "latin": "Shalawat Asnawiyah",
+  "text": {
+    "1": {
+      "arabic": "يَا رَبِّ صَلِّ عَلَى الرَّسُوْ ۞ لِ مُحَمَّدٍ سِرِّ الْعُلَا — وَالْأَنْبِيَاءْ وَالْمُرْسَلِيْ ۞ نَ الْغُرِّ خَتْمًا أَوَّلَا",
+      "latin": "yâ rabbi shalli ‘alar-rasû ۞ li muḫammadin sirril-‘ulâ — wal-anbiyâ’ wal-mursalî ۞ nal-ghurri khatman awwalâ"
+    },
+    "2": {
+      "arabic": "يَا رَبِّ نَوِّرْ قَلْبَنَا ۞ بِنُوْرِ قُرْاٰنٍ جَلَا — وَافْتَحْ لَنَا بِدَرْسٍ أَوْ ۞ قِرَاءَةٍ تُرَتَّلَا",
+      "latin": "yâ rabbi nawwir qalbanâ ۞ binûri qurânin jalâ — waftaḫ lanâ bidarsin au ۞ qirâ’atin turattalâ"
+    },
+    "3": {
+      "arabic": "وَارْزُقْ بِفَهْمِ الْأَنْبِيَاءْ ۞ لَنَا وَأَيَّ مَنْ تَلَا — ثَبِّتْ بِهِ إِيْمَانَنَا ۞ دُنْيَا وَأُخْرَى كَامِلَا",
+      "latin": "warzuq bifahmil-anbiyâ’ ۞ lanâ wa’ayya man talâ — tsabbit bihi îmânanâ ۞ dunyâ wa’ukhrâ kâmilâ"
+    },
+    "4": {
+      "arabic": "أَمَانْ أَمَانْ أَمَانْ أَمَانْ ۞ بِإِنْدُوْنِسِيَا رَايَا أَمَانْ — اٰمِيْن اٰمِيْن اٰمِيْن اٰمِيْن ۞ يَارَبِّ رَبَّ الْعَالَمِيْن",
+      "latin": "amân amân amân amân ۞ bi’indûnisiyâ râyâ amân — âmîn âmîn âmîn âmîn ۞ yârabbi rabbal-‘âlamîn"
+    },
+    "5": {
+      "arabic": "اٰمِيْن اٰمِيْن اٰمِيْن اٰمِيْن ۞ وَيَا مُجِيْبَ السَّائِلِيْنَ",
+      "latin": "âmîn âmîn âmîn âmîn ۞ wayâ mujîbas-sâ’ilîna"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Shalawat Asnawiyah",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Wahai Tuhanku, limpahkanlah rahmat kepada Rasulullah, Baginda Nabi Muhammad ﷺ sang rahasia keunggulan Juga kepada para nabi dan rasul. Beliau ﷺ terkemuka sebagai nabi penutup sekaligus pembuka",
+        "2": "Wahai Tuhanku, berilah sinar pada hati kami dengan cahaya Al-Qur’an yang nyata Bukalah hati kami sebab belajar atau baca Al-Qur'an secara tartil",
+        "3": "Anugerahilah kami kepahaman para nabi dan siapa pun yang membaca Al-Qur’an Lantaran Nabi ﷺ, teguhkanlah iman kami di dunia akhirat secara sempurna",
+        "4": "Semoga aman aman aman aman. Indonesia Raya (semoga senantiasa) aman Amin amin amin amin, duhai Tuhan penguasa seluruh keberadaan",
+        "5": "Amin amin amin amin, duhai Tuhan Maha Pengabul para peminta"
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

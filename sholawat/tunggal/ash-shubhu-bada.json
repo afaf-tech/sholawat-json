@@ -1,0 +1,42 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "الصُّبْحُ بَدَا",
+  "latin": "Ash-Shubhu Bada",
+  "text": {
+    "1": {
+      "arabic": "اَلصُّبْحُ بَدَا مِنْ طَلْعَتِهِ ۞ وَاللَّيْلُ دَجَا مِنْ وَفْرَتِهِ — فَاقَ الرُّسُلَ فَضْلًا وَعَلَا ۞ وَهَدَى سُبُلًا بِدِلَالَتِهِ",
+      "latin": "ash-shubḫu badâ min thal‘atihi ۞ wal-lailu dajâ min wafratihi — fâqar-rusula fadllan wa‘alâ ۞ wahadâ subulan bidilâlatihi"
+    },
+    "2": {
+      "arabic": "كَنْزُ الْكَرَمِ مُوْلِى النِّعَمِ ۞ هَادِيْ الْاُمَمِ بِشَرِيْعَتِهِ — أزْكَى النَّسَبِ أَعْلَى الْحَسَبِ ۞ كُلُّ الْعَرَبِ فِيْ خِدْمَتِهِ",
+      "latin": "kanzul-karami mûlin-ni‘ami ۞ hâdil-umami bisyarî‘atihi — azkan-nasabi a‘lal-ḫasabi ۞ kullul-‘arabi fî khidmatihi"
+    },
+    "3": {
+      "arabic": "سَعَتِ الشَّجَرُ نَطَقَ الْحَجَرُ ۞ شُقَّ الْقَمَرُ بِاِشَارَتِهِ — جِبْرِيْلُ أَتَى لَيْلَ الْإِسْرَاءِ ۞ وَالرَّبُّ دَعَاهُ لِحَضْرَتِهِ",
+      "latin": "sa‘atisy-syajaru nathaqal-ḫajaru ۞ syuqqal-qamaru biisyâratihi — jibrîlu atâ lailal-isrâ’i ۞ war-rabbu da‘âhu liḫadlratihi"
+    },
+    "4": {
+      "arabic": "نَالَ الشَّرَفَ وَاللّٰهُ عَفَا ۞ عَمَّا سَلَفَا مِنْ أُمَّتِهِ — فَوَسِيْلَتُنَا هُوَ سَيِّدُنَا ۞ وَالْعِزُّ لَنَا بِإِجَابَتِهِ",
+      "latin": "nâlasy-syarafa wallâhu ‘afâ ۞ ‘ammâ salafâ min ummatihi — fawasîlatunâ huwa sayyidunâ ۞ wal-‘izzu lanâ bi’ijâbatihi"
+    },
+    "5": {
+      "arabic": "صَلَوَاتُ اللّٰهِ عَلَى أَحْمَدْ ۞ خَيْرِ الرُّسُلِ وَقَرَابَتِهِ",
+      "latin": "shalawâtullâhi ‘alâ aḫmad ۞ khairir-rusuli waqarâbatihi"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Ash-Shubhu Bada",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Fajar tampak dari kemunculannya, dan malam gelap dari rambut lebatnya. Ia melampaui para rasul dalam keutamaan dan kemuliaan, dan memberi petunjuk jalan-jalan dengan bimbingannya.",
+        "2": "Perbendaharaan kemurahan, pemberi nikmat, pemberi petunjuk umat-umat dengan syariatnya. Yang paling suci nasabnya, yang paling tinggi keturunannya — semua orang Arab dalam pelayanannya.",
+        "3": "Pepohonan berjalan, batu berbicara, bulan terbelah dengan isyaratnya. Jibril datang pada malam Isra', dan Tuhan memanggilnya ke hadirat-Nya.",
+        "4": "Ia meraih kemuliaan dan Allah mengampuni apa yang telah lalu dari umatnya. Maka perantara kami adalah junjungan kami, dan kemuliaan bagi kami dengan terkabulnya permintaan kepadanya.",
+        "5": "Shalawat Allah atas Ahmad, sebaik-baik para rasul dan keluarganya."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

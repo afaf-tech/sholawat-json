@@ -1,0 +1,37 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "صَلَّى اللّٰهُ عَلَى يَاسِيْنْ",
+  "latin": "Shallallahu 'ala Yasin",
+  "text": {
+    "1": {
+      "arabic": "صَلَّى اللّٰهُ عَلَى يَاسِيْنْ ۞ أَحْمَدَ الْهَادِى الْأَمِيْنْ — وَاٰلِهِ الْمُقَرَّبِيْنْ ۞ وَصَحْبِهِ وَالتَّابِعِيْنْ",
+      "latin": "shallallâhu ‘alâ yâsîn ۞ aḫmadal-hâdil-amîn — wâlihil-muqarrabîn ۞ washaḫbihi wat-tâbi‘în"
+    },
+    "2": {
+      "arabic": "حَفِّظْنَا كُلَّ الْقُرْآنْ ۞ جَوِّدْنَا طَلْقَ اللِّسَانْ — فَهِّمْنَا حَقَّ الْبَيَانْ ۞ ثَبِّتْنَاهُ فِي الْجَنَانْ",
+      "latin": "ḫaffidhnâ kullal-qur’ân ۞ jawwidnâ thalqal-lisân — fahhimnâ ḫaqqal-bayân ۞ tsabbitnâhu fil-janân"
+    },
+    "3": {
+      "arabic": "بَاعِدْنَا مِنَ الشَّيْطَانْ ۞ قَرِّبْنَا إِلَى الرَّحْمٰنْ — اَعِذْنَا مِنَ النِّسْيَانْ ۞ وَاخْتِمْنَا عَلَى الْإِيْمَانْ",
+      "latin": "bâ‘idnâ minasy-syaithân ۞ qarribnâ ilar-raḫmân — a‘idznâ minan-nisyân ۞ wakhtimnâ ‘alal-îmân"
+    },
+    "4": {
+      "arabic": "وَالثِّقَالَ فِي الْمِيْزَانْ ۞ وَاللِّقَاءَ بِالْغُفْرَانْ — وَالدُّخُوْلَ فِي الْجِنَانْ ۞ وَالنَّظَرَ بِالرِّضْوَانْ",
+      "latin": "wats-tsiqâla fil-mîzân ۞ wal-liqâ’a bil-ghufrân — wad-dukhûla fil-jinân ۞ wan-nadhara bir-ridlwân"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Shallallahu 'ala Yasin",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Allah bershalawat atas Yasin, Ahmad sang pemberi petunjuk yang terpercaya. Dan atas keluarganya yang dekat, dan para sahabatnya serta para pengikut.",
+        "2": "Teguhkanlah kami dalam menghafal seluruh Al-Quran, perbaikilah bacaan kami dengan lisan yang lancar. Pahamkanlah kami akan kebenaran penjelasannya, dan teguhkanlah ia dalam hati-hati kami.",
+        "3": "Jauhkanlah kami dari setan, dekatkanlah kami kepada Ar-Rahman. Lindungilah kami dari lupa, dan tutupilah kami di atas keimanan.",
+        "4": "Dan beratnya timbangan di hari mizan, dan perjumpaan dengan ampunan. Dan dimasukkan ke dalam surga, dan memandang dengan keridhaan."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

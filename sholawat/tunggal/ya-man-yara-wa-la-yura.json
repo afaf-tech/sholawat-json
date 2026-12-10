@@ -1,0 +1,52 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "دُعَاءْ",
+  "latin": "Ya Man Yara wa La Yura",
+  "text": {
+    "1": {
+      "arabic": "يَا مَنْ يَرٰى وَلَا يُرٰى ۞ وَفَضْلُهُ عَمَّ الْوَرٰى",
+      "latin": "yâ man yarâ walâ yurâ ۞ wafadlluhu ‘ammal-warâ"
+    },
+    "2": {
+      "arabic": "بِمَنْ اِلَيْكَ قَدْ سَرٰى ۞ رُوْحًا وَجِسْمًا لَا مِرَا",
+      "latin": "biman ilaika qad sarâ ۞ rûḫan wajisman lâ mirâ"
+    },
+    "3": {
+      "arabic": "طٰهَ الَّذِيْ لَوْلَاهُمَا ۞ خَلَقْتَ الْاَرْضَ أَوْ سَمَا",
+      "latin": "thâhal-ladzî laulâhumâ ۞ khalaqtal-ardla au samâ"
+    },
+    "4": {
+      "arabic": "فَرِّجْ اِلٰهَ كُلَّ مَا ۞ اَهَمَّنَا وَكَدَّرَا",
+      "latin": "farrij ilâha kulla mâ ۞ ahammanâ wakaddarâ"
+    },
+    "5": {
+      "arabic": "وَلَا تُزِغْ قُلُوْبَنَا ۞ مِنْ بَعْدِ اِذْ هَدَيْتَنَا",
+      "latin": "walâ tuzigh qulûbanâ ۞ min ba‘di idz hadaitanâ"
+    },
+    "6": {
+      "arabic": "وَصَلِّ مَوْلَانَا عَلٰى ۞ مَنْ قَدْ رَقَى أَعْلَى الْعُلَا",
+      "latin": "washalli maulânâ ‘alâ ۞ man qad raqâ a‘lal-‘ulâ"
+    },
+    "7": {
+      "arabic": "وَاٰلِهِ أَهْلِ الْوَلَا ۞ هُمْ ذُخْرُنَا فِي الْآخِرَةْ",
+      "latin": "wâlihi ahlil-walâ ۞ hum dzukhrunâ fil-âkhirah"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Ya Man Yara wa La Yura",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Wahai Dzat yang melihat namun tidak terlihat, Dan karunia-Nya meliputi seluruh makhluk.",
+        "2": "Demi orang yang telah menempuh perjalanan menuju-Mu, Dengan ruh dan jasad — tanpa ragu.",
+        "3": "Thaha — yang seandainya bukan karena keduanya, Engkau tidak akan menciptakan bumi maupun langit.",
+        "4": "Maka lapangkanlah, wahai Tuhan, segala sesuatu, Yang telah menyusahkan dan menggelisahkan kami.",
+        "5": "Dan janganlah Engkau palingkan hati-hati kami, Setelah Engkau memberi kami petunjuk.",
+        "6": "Dan limpahkanlah shalawat, wahai Tuhan kami, kepada, Orang yang telah mendaki puncak tertinggi.",
+        "7": "Juga kepada keluarganya — ahli kesetiaan, Merekalah simpanan kami di akhirat kelak."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

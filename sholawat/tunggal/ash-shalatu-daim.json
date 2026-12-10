@@ -1,0 +1,72 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "الصَّلَاةُ دَائِمْ",
+  "latin": "Ash-Shalatu Da'im",
+  "text": {
+    "1": {
+      "arabic": "اَلصَّلَاةُ دَائِمْ ۞ عَلٰى مُحَمَّدْ صَفْوَةْ آلْ هَاشِمْ — قُمْرِيَ الْحَمَائِمْ ۞ لَيْلَهْ وِصَالَكْ لَيْلَةَ الْغَنَائِمْ",
+      "latin": "ash-shalâtu dâ’im ۞ ‘alâ muḫammad shafwah âl hâsyim — qumriyal-ḫamâ’im ۞ lailah wishâlak lailatal-ghanâ’im"
+    },
+    "2": {
+      "arabic": "كَيْفَ تَبَاتْ نَائِمْ ۞ وَأَنَا سُوَيْهِرْ فِيْ هَوَاكْ قَائِمْ — وَمِنَ الظَّلَائِمْ ۞ تَرَكْتَنِيْ يَا خِلُّ فِيْكَ هَائِمْ",
+      "latin": "kaifa tabât nâ’im ۞ wa’anâ suwaihir fî hawâk qâ’im — waminadh-dhalâ’im ۞ taraktanî yâ khillu fîka hâ’im"
+    },
+    "3": {
+      "arabic": "كَيْفَ لَا تُلَائِمْ ۞ مَنْ لَيْسَ يَسْمَعْ فِيْكَ لَوْمُ لَائِمْ — يَا مُوَرِّدُ الْخَدِّ ۞ مَا الذَّنْبُ تُنْكِرْ صُحْبَتِيْ وَتَحْجَبْ",
+      "latin": "kaifa lâ tulâ’im ۞ man laisa yasma‘ fîka laumu lâ’im — yâ muwarridul-khaddi ۞ madz-dzanbu tunkir shuḫbatî wataḫjab"
+    },
+    "4": {
+      "arabic": "قَطَّ حَدَّثَكْ حَدْ ۞ عَنِّى فَمَا هٰذَا الْجَفَا وَذَا الصَّمَدْ — وَالشُّهُوْدُ تَشْهَدْ ۞ عَلَيَّ إِنِّيْ عَبْدُ قَبْضٍ فِيْ الْيَدْ",
+      "latin": "qaththa ḫaddatsak ḫad ۞ ‘annî famâ hâdzal-jafâ wadzash-shamad — wasy-syuhûdu tasyhad ۞ ‘alayya innî ‘abdu qabdlin fil-yad"
+    },
+    "5": {
+      "arabic": "لِلْجَفَا عَلَائِمْ ۞ لَوْلَا الْجَفَا مَا اصْغَيْتَ لِلنَّمَائِمْ — يَا مُكَحِّلَ الْعَيْنِيْ ۞ اَحِيْدُ أَنْ عَيْنِيْ قَدْ جَرَتْ لَهَا عَيْنْ",
+      "latin": "lil-jafâ ‘alâ’im ۞ laulal-jafâ mâ ashghaita lin-namâ’im — yâ mukaḫḫilal-‘ainî ۞ aḫîdu an ‘ainî qad jarat lahâ ‘ain"
+    },
+    "6": {
+      "arabic": "مِنْ مَرَامِيْ الْبَيْنِ ۞ وَنَمَّتِ الْحُسَّادُ بَيْنَ الْبَيْنِ — يَا مَلِيْحْ يَا زَيْنْ ۞ لَاتَخْلِطِ الزَّيْنَ الْمَلِيْحِ بِالشَّيْنْ",
+      "latin": "min marâmil-baini ۞ wanammatil-ḫussâdu bainal-baini — yâ malîḫ yâ zain ۞ lâtakhlithiz-zainal-malîḫi bisy-syain"
+    },
+    "7": {
+      "arabic": "اَيَشْ مِنْ جَرَائِمْ ۞ كَثَّرَتْ فِيْ الدَّعْوَا وَفِيْ الْخِصَائِمْ — سَأَغْتَنِمْ زَمَانِى ۞ مَا فَادَنِيْ فِيْ عِشْقَةِ الْغَوَانِيْ",
+      "latin": "ayasy min jarâ’im ۞ katstsarat fid-da‘wâ wafil-khishâ’im — sa’aghtanim zamânî ۞ mâ fâdanî fî ‘isyqatil-ghawânî"
+    },
+    "8": {
+      "arabic": "وَالَّذِيْ جَفَانِيْ ۞ سَأَنْسَاهُ مِنْ قَلْبِيْ وَمِنْ لِسَانِيْ — وَامْدَحُ الْيَمَانِيْ ۞ خَيْرَ الْبَرَايَا كَامِلَ الْمَعَانِيْ",
+      "latin": "wal-ladzî jafânî ۞ sa’ansâhu min qalbî wamin lisânî — wamdaḫul-yamânî ۞ khairal-barâyâ kâmilal-ma‘ânî"
+    },
+    "9": {
+      "arabic": "نَاقِضَ الْعَزَائِمْ ۞ الْمُرْتَجٰى فِيْ الْحَشْرِ لِلْعَظَائِمْ — ذَابَنِيْ الْمُفَضَّلْ ۞ اَحْمَدْ رَسُوْلُ اللّٰهْ خَيْرُ مُرْسَلْ",
+      "latin": "nâqidlal-‘azâ’im ۞ al-murtajâ fil-ḫasyri lil-‘adhâ’im — dzâbanil-mufadldlal ۞ aḫmad rasûlullâh khairu mursal"
+    },
+    "10": {
+      "arabic": "الَّذِيْ تَوَسَّلْ ۞ بِهِ النَّبِيُّوْنَ آخِرْ وَاَوَّلْ — وَعَلَيْهِ الْمُعَوَّلْ ۞ لِلْمُذْنِبِيْنَ يَشْفَعْ لَهُمْ فَيُقْبَلْ",
+      "latin": "al-ladzî tawassal ۞ bihin-nabiyyûna âkhir wâwwal — wa‘alaihil-mu‘awwal ۞ lil-mudznibîna yasyfa‘ lahum fayuqbal"
+    },
+    "11": {
+      "arabic": "دُرَّةَ آلِ هَاشِمْ ۞ لَهُ الصَّلَاةُ ثُمَّ الصَّلَاةُ دَائِمْ",
+      "latin": "durrata âli hâsyim ۞ lahush-shalâtu tsummash-shalâtu dâ’im"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Ash-Shalatu Da'im",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Shalawat senantiasa atas Muhammad pilihan keluarga Hasyim. Wahai merpati yang berkicau — malam pertemuanmu adalah malam penuh keuntungan.",
+        "2": "Bagaimana engkau tidur nyenyak sementara aku semalaman berdiri dalam cintamu? Dan sungguh suatu kezaliman engkau tinggalkan aku, wahai sahabat, tergila-gila karenamu.",
+        "3": "Bagaimana engkau tidak bersepakat dengan orang yang tak mendengar celaan orang yang mencela karenamu? Wahai yang pipinya bak mawar — apa dosanya hingga engkau ingkari persahabatanku dan berpaling?",
+        "4": "Apakah ada yang pernah menceritakan kepadamu tentangku? Maka mengapa kebekuan dan kedinginan ini? Dan para saksi pun bersaksi bahwa aku adalah hamba yang tergenggam di tangan.",
+        "5": "Bagi kebekuan ada alasan — seandainya bukan karena kebekuan, engkau tidak akan mendengarkan adu domba. Wahai yang memakaikan celak di mataku — aku heran bahwa mataku telah mengucurkan air mata.",
+        "6": "Dari bidikan-bidikan perpisahan, dan para pendengki pun mengadu domba di antara keduanya. Wahai yang tampan, wahai keindahan — janganlah mencampurkan keindahan yang tampan dengan keburukan.",
+        "7": "Alangkah banyak kejahatan-kejahatan yang diperbesar dalam dakwaan dan pertengkaran. Aku akan memanfaatkan waktuku — tiada manfaat bagiku dalam mencintai wanita-wanita cantik.",
+        "8": "Dan orang yang telah berlaku dingin kepadaku, akan kulupakan dari hati dan lisanku. Dan aku akan memuji orang Yaman — sebaik-baik makhluk yang sempurna maknanya.",
+        "9": "Penghapus tekad-tekad, tumpuan harapan di hari kebangkitan untuk perkara-perkara besar. Dialah yang diutamakan — Ahmad Rasulullah, sebaik-baik yang diutus.",
+        "10": "Orang yang kepadanya para nabi bertawasul — yang terakhir maupun yang pertama. Dan kepadanya diandalkan — ia memberi syafaat bagi orang-orang yang berdosa dan diterima.",
+        "11": "Mutiara keluarga Hasyim — baginya shalawat, kemudian shalawat senantiasa."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

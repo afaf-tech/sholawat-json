@@ -1,0 +1,37 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "حُبُّ طٰهَ خَيْرَ زَادِ",
+  "latin": "Hubbu Thaha Khairu Zad",
+  "text": {
+    "1": {
+      "arabic": "حُبُّ طٰهَ خَيْرَ زَادِ ۞ وَمَرَامِيْ وَمُرَادِيْ — لِيْ فِيْ الْهَادِيْ رَجَاءْ ۞ وَلَهُ عِنْدِيْ اِيَادِيْ",
+      "latin": "ḫubbu thâha khaira zâdi ۞ wamarâmî wamurâdî — lî fil-hâdî rajâ’ ۞ walahu ‘indî iyâdî"
+    },
+    "2": {
+      "arabic": "وَبِقَلْبِيْ مَنْ هَوَاهُ ۞ لَوْعَتْ مَنَعْتَ رِقَادِيْ — يَاجَلِيْلَ الْقَدْرِ سَعْيًا ۞ فِيْ خَلَاصِيْ وَرَشَادِيْ",
+      "latin": "wabiqalbî man hawâhu ۞ lau‘at mana‘ta riqâdî — yâjalîlal-qadri sa‘yan ۞ fî khalâshî warasyâdî"
+    },
+    "3": {
+      "arabic": "يَاشَفِيْعَ الْخَلْقِ أَخْذًا ۞ بِيَدِيْ يَوْمَ التَّنَادِيْ — يَوْمَ يَأْتِيْكَ النِّدَاءُ ۞ مِنْ رَءُوْفٍ بِالْعِبَادِ",
+      "latin": "yâsyafî‘al-khalqi akhdzan ۞ biyadî yaumat-tanâdî — yauma ya’tîkan-nidâ’u ۞ min ra’ûfin bil-‘ibâdi"
+    },
+    "4": {
+      "arabic": "ثُمَّ اُهْدِيْكَ صَلَاةً ۞ مَعَ سَلَامٍ بِازْدِيَادِ — وَلِآلٍ ثُمَّ صَحْبٍ ۞ كُلِّ اٰنٍ لِلْمَعَادِ",
+      "latin": "tsumma uhdîka shalâtan ۞ ma‘a salâmin bizdiyâdi — wali’âlin tsumma shaḫbin ۞ kulli ânin lil-ma‘âdi"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Hubbu Thaha Khairu Zad",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Cinta Thaha adalah sebaik-baik bekal, tujuan dan harapanku. Bagiku kepada sang pemberi petunjuk ada harapan, dan baginya di sisiku ada anugerah-anugerah.",
+        "2": "Dan dalam hatiku, orang yang mencintainya — rindu yang membuatku tak bisa tidur. Wahai yang agung kedudukannya, berusaha dalam keselamatanku dan bimbinganku.",
+        "3": "Wahai pemberi syafaat seluruh makhluk, peganglah tanganku di hari saling berseru. Hari ketika seruan datang kepadamu dari Yang Maha Penyayang kepada para hamba.",
+        "4": "Kemudian aku persembahkan kepadamu shalawat beserta salam yang semakin bertambah. Dan atas keluarga kemudian para sahabat di setiap saat hingga hari kembali."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

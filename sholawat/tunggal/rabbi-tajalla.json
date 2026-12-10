@@ -1,0 +1,57 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "رَبِّيْ تَجَلّٰى",
+  "latin": "Rabbi Tajalla",
+  "text": {
+    "1": {
+      "arabic": "رَبِّيْ تَجَلّٰى - رَبِّيْ تَجَلّٰى ۞ بِأَسْمَاءِ الْحُسْنٰى كُلَّا — لَمَّا اتَّقَيْتْ - اِتَّقَيْتُ ۞ عَبَدْتُ نَجَيَتْ - نَجَيْتُ",
+      "latin": "rabbî tajallâ - rabbî tajallâ ۞ bi’asmâ’il-ḫusnâ kullâ — lammâ attaqait - ittaqaitu ۞ ‘abadtu najayat - najaitu"
+    },
+    "2": {
+      "arabic": "بِاسْمُهُ قَلْبِيْ يَا سِيْدِيْ سَبَّحْ وَصَلَّى",
+      "latin": "bismuhu qalbî yâ sîdî sabbaḫ washallâ"
+    },
+    "3": {
+      "arabic": "بِاسْمُهُ قَلْبِيْ يَا سِيْدِيْ هَلَّلْ وَصَلَّى",
+      "latin": "bismuhu qalbî yâ sîdî hallal washallâ"
+    },
+    "4": {
+      "arabic": "بِاسْمُهُ قَلْبِيْ يَا سِيْدِيْ حَمَدَهْ وَصَلَّى",
+      "latin": "bismuhu qalbî yâ sîdî ḫamadah washallâ"
+    },
+    "5": {
+      "arabic": "بِاسْمُهُ قَلْبِيْ يَا سِيْدِيْ كَبَّرْ وَصَلَّى",
+      "latin": "bismuhu qalbî yâ sîdî kabbar washallâ"
+    },
+    "6": {
+      "arabic": "بِاسْمُهُ قَلْبِيْ يَا سِيْدِيْ سَبَّحْ وَصَلَّى",
+      "latin": "bismuhu qalbî yâ sîdî sabbaḫ washallâ"
+    },
+    "7": {
+      "arabic": "بِاسْمُهُ قَلْبِيْ يَا سِيْدِيْ اِتْمَلَّى وَصَلَّى",
+      "latin": "bismuhu qalbî yâ sîdî itmallâ washallâ"
+    },
+    "8": {
+      "arabic": "وَعَلَى الْمُصْطَفٰى يَاسِيْدِيْ سَلَّمْ وَصَلَّى",
+      "latin": "wa‘alal-mushthafâ yâsîdî sallam washallâ"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Rabbi Tajalla",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Tuhanku telah menyingkap diri, Tuhanku telah menyingkap diri, dengan seluruh nama-nama yang indah. Ketika aku bertakwa — aku pun bertakwa, aku beribadah, aku selamat — aku pun selamat.",
+        "2": "Dengan nama-Nya hatiku, wahai junjunganku, bertasbih dan bershalawat.",
+        "3": "Dengan nama-Nya hatiku, wahai junjunganku, bertahlil dan bershalawat.",
+        "4": "Dengan nama-Nya hatiku, wahai junjunganku, memuji-Nya dan bershalawat.",
+        "5": "Dengan nama-Nya hatiku, wahai junjunganku, bertakbir dan bershalawat.",
+        "6": "Dengan nama-Nya hatiku, wahai junjunganku, bertasbih dan bershalawat.",
+        "7": "Dengan nama-Nya hatiku, wahai junjunganku, terpenuhi dan bershalawat.",
+        "8": "Dan atas Al-Musthafa, wahai junjunganku, bersalam dan bershalawat."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

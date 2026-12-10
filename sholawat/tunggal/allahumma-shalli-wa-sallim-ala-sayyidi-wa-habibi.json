@@ -1,0 +1,22 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "اَللّٰهُمَّ صَلِّ وَسَلِّمْ",
+  "latin": "Allahumma Shalli wa Sallim 'ala Sayyidi wa Habibi",
+  "text": {
+    "1": {
+      "arabic": "اَللّٰهُمَّ صَلِّ وَسَلِّمْ عَلَى سَيِّدِيْ وَحَبِيْبِيْ ۞ وَطَبِيْبِ قَلْبِيْ وَجَسَدِيْ وَرُوْحِيْ — سَيِّدِيْ رَسُوْلِ اللّٰهْ مُحَمَّدِ ابْنِ عَبْدِ اللّٰهْ ۞ اَلصَّادِقِ الْأَمِيْنْ وَاٰلِهِ وَصَحْبِهِ أَجْمَعِيْنْ",
+      "latin": "allâhumma shalli wasallim ‘alâ sayyidî waḫabîbî ۞ wathabîbi qalbî wajasadî warûḫî — sayyidî rasûlillâh muḫammadi abni ‘abdillâh ۞ ash-shâdiqil-amîn wâlihi washaḫbihi ajma‘în"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Allahumma Shalli wa Sallim 'ala Sayyidi wa Habibi",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Ya Allah, bershalawat dan bersalamlah atas junjunganku dan kekasihku, dan tabib hatiku, tubuhku, dan jiwaku — junjunganku Rasulullah Muhammad putra Abdullah, yang jujur lagi terpercaya, dan atas seluruh keluarga serta para sahabatnya."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

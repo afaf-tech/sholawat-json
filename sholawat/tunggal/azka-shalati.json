@@ -1,0 +1,37 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "اَزْكَى صَلَاتِيْ",
+  "latin": "Azka Shalati",
+  "text": {
+    "1": {
+      "arabic": "اَزْكَى صَلَاتِيْ عَلَى النَّبِيِّ ذِيْ الْكَرَمِ ۞ فِيْ كُلِّ يَوْمٍ طُوْلَ حَيَاتِيْ مَعْ سَلَامِيْ — وَعَلَى اٰلِهٖ وَصَحْبِهِ كُلِّهِمِ ۞ هَيَّا بِنَا نُصَلِّيْ عَلَيْهِ بِالنَّغَمْ",
+      "latin": "azkâ shalâtî ‘alan-nabiyyi dzil-karami ۞ fî kulli yaumin thûla ḫayâtî ma‘ salâmî — wa‘alâ âlihî washaḫbihi kullihimi ۞ hayyâ binâ nushallî ‘alaihi bin-nagham"
+    },
+    "2": {
+      "arabic": "جَاءَتْ لِدَعْوَتِهِ الْأَشْجَارُ سَاجِدَةً ۞ تَمْشِيْ اِلَيْهِ عَلٰى سَاقٍ بِلَا قَدَمٍ — وَتِلْكَ قَدْ فَضَّلَهُ اللّٰهُ مُعْجِزَةً ۞ لِيُعْجِزَ كُلَّ مَنْ تَعَبَّدَ الصَّنَمِ",
+      "latin": "jâ’at lida‘watihil-asyjâru sâjidatan ۞ tamsyî ilaihi ‘alâ sâqin bilâ qadamin — watilka qad fadldlalahullâhu mu‘jizatan ۞ liyu‘jiza kulla man ta‘abbadash-shanami"
+    },
+    "3": {
+      "arabic": "أَيْ رَجُلٍ الَّذِيْ أُسْرِيَ مِنْ الْحَرَمِ ۞ عَلَى بُرَاقٍ إِلَى الْأَقْصٰى بِلَا لِجَامٍ — وَإِذَا مَا النَّاسُ فِيْهِ لَفِيْ الْمَنَامِ ۞ كَانَ انْدَعٰى لِدَعْوَةِ رَبِّهِ السَّلِمِ",
+      "latin": "ai rajulinil-ladzî usriya minal-ḫarami ۞ ‘alâ burâqin ilal-aqshâ bilâ lijâmin — wa’idzâ man-nâsu fîhi lafil-manâmi ۞ kâna anda‘â lida‘wati rabbihis-salimi"
+    },
+    "4": {
+      "arabic": "مُحَمَّدٌ بَشَرٌ لٰكِنْ لَا كَالْبَشَرِ ۞ بَلْ هُوَ كَالْبَدْرِ تَصُفَّ بَيْنَ النُّجُوْمِ",
+      "latin": "muḫammadun basyarun lâkin lâ kal-basyari ۞ bal huwa kal-badri tashuffa bainan-nujûmi"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Azka Shalati",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Shalawatku yang paling suci atas Nabi yang mulia, setiap hari sepanjang hidupku beserta salamku. Dan atas keluarga serta seluruh para sahabatnya — marilah kita bershalawat atasnya dengan senandung.",
+        "2": "Pepohonan pun datang menyambut seruannya dalam keadaan bersujud, berjalan menuju dirinya di atas batang tanpa kaki. Dan itulah yang Allah anugerahkan kepadanya sebagai mukjizat, untuk melemahkan semua orang yang menyembah berhala.",
+        "3": "Dialah seorang manusia yang diperjalankan dari tanah haram di atas Buraq menuju Al-Aqsha tanpa kendali. Dan ketika manusia dalam keadaan tertidur, ia dipanggil untuk memenuhi panggilan Tuhannya Yang Maha Damai.",
+        "4": "Muhammad adalah manusia — namun tidak seperti manusia lainnya, bahkan ia bagaikan purnama yang berderet di antara bintang-bintang."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

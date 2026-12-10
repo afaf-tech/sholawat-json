@@ -1,0 +1,42 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "يٰاحَبِيْبَ اللّٰهِ",
+  "latin": "Ya Habiballah ya Man Hubbuhu",
+  "text": {
+    "1": {
+      "arabic": "يَاحَبِيْبَ اللّٰهِ يَا مَنْ ۞ حُبُّهُ يَشْفِي السِّقَامْ — أَنْتَ وَاللّٰهْ شَفِيْعْ ۞ لِلْوَرٰى يَوْمَ الزِّحَامْ",
+      "latin": "yâḫabîballâhi yâ man ۞ ḫubbuhu yasyfis-siqâm — anta wallâh syafî‘ ۞ lil-warâ yaumaz-ziḫâm"
+    },
+    "2": {
+      "arabic": "يَا أَبَا الزَّهْرَاءِ اِنِّى ۞ فِيْ هَوَاكُمْ مُسْتَهَامْ — نَظْرَةْ مِنْكَ إِلَيْنَا ۞ اَيُّهَا الْبَدْرُ التَّمَامْ",
+      "latin": "yâ abaz-zahrâ’i innî ۞ fî hawâkum mustahâm — nadhrah minka ilainâ ۞ ayyuhal-badrut-tamâm"
+    },
+    "3": {
+      "arabic": "كُلُّ مَدَّاحٍ لِطٰهَ ۞ أَبَدًا لَيْسَ يُضَامْ — قَدْ حَبَاهُ اللّٰهُ جَاهَا ۞ قَسَمًا أَعْلٰى مَقَامْ",
+      "latin": "kullu maddâḫin lithâha ۞ abadan laisa yudlâm — qad ḫabâhullâhu jâhâ ۞ qasaman a‘lâ maqâm"
+    },
+    "4": {
+      "arabic": "نَحْنُ لُذْنَا بِحِمَاكُمْ ۞ اَيَهَ يَا خَيْرَ الْأَنَامْ — أَنْتَ شَمْسٌ أَنْتَ بَدْرٌ ۞ أَنْتَ لِلدُّنْيَا الْإِمَامْ",
+      "latin": "naḫnu ludznâ biḫimâkum ۞ ayaha yâ khairal-anâm — anta syamsun anta badrun ۞ anta lid-dunyal-imâm"
+    },
+    "5": {
+      "arabic": "صَلِّ يَارَبِّ عَلٰى مَنْ ۞ ذِكْرُهُ يَنْفِي السِّقَامْ — وَعَلَى الْاٰلِ جَمِيْعًا ۞ مِنْ حُبِّهِمْ مِسْكِ الْخِتَامْ",
+      "latin": "shalli yârabbi ‘alâ man ۞ dzikruhu yanfis-siqâm — wa‘alal-âli jamî‘an ۞ min ḫubbihim miskil-khitâm"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Ya Habiballah ya Man Hubbuhu",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Wahai kekasih Allah, wahai orang yang cintanya menyembuhkan segala penyakit. Engkau — demi Allah — adalah pemberi syafaat bagi seluruh makhluk di hari penuh sesak.",
+        "2": "Wahai ayah Az-Zahra, sesungguhnya aku tergila-gila dalam kecintaan kepada kalian. Satu pandangan darimu kepada kami, wahai purnama yang sempurna.",
+        "3": "Setiap orang yang memuji Thaha tidak akan pernah direndahkan selama-lamanya. Allah telah menganugerahinya kedudukan — demi Allah, kedudukan yang tertinggi.",
+        "4": "Kami telah berlindung di bawah naungan kalian, wahai sebaik-baik makhluk. Engkau matahari, engkau purnama, engkau adalah imam bagi dunia.",
+        "5": "Bershalawatlah, ya Rabb, atas orang yang sebutannya mengusir segala penyakit. Dan atas seluruh keluarga — dari cinta mereka adalah kasturi penutup segala."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

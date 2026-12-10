@@ -1,0 +1,32 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "لِلْأَبِ وَالْأُمِّ",
+  "latin": "Lil Abi wal Ummi",
+  "text": {
+    "1": {
+      "arabic": "اَللّٰهُمَّ صَلِّ وَسَلِّمْ عَلٰى ۞ سَيِّدِنَا مُحَمَّدٍ وَاٰلِهٖ — عَدَدَ مَا فِيْ عِلْمِ اللّٰهِ صَلَاةً ۞ دَائِمَةً بِدَوَامِ مُلْكِ اللّٰهِ",
+      "latin": "allâhumma shalli wasallim ‘alâ ۞ sayyidinâ muḫammadin wâlihî — ‘adada mâ fî ‘ilmillâhi shalâtan ۞ dâ’imatan bidawâmi mulkillâhi"
+    },
+    "2": {
+      "arabic": "لِلْاَبِ وَالْاُمِّ حُقُوْقٌ وَاجِبٌ ۞ أَنْتَ مِنَ الْآنَ بِهَا مُطَالَبٌ — اِنْ نَادَيَاكَ فَاَسْرِعْ مُلَبِّيًا ۞ وَاَقْبِلْ اِنْ خَاطَبَاكَ مُصْغِيًا — عَلَيْكَ أَنْ تَمْتَثِلَ أَمْرَهُمَا ۞ مَهْمَا يَكُنْ مَا لَمْ يَكُنْ مُحَرَّمًا — وَلَيْسَ الْإِمْتِثَالُ بِالْفِعْلِ فَقَطْ ۞ مَعَ التَّشَكِّى وَالتَّبَرُّمْ وَالسَّخَطْ",
+      "latin": "lil-abi wal-ummi ḫuqûqun wâjibun ۞ anta minal-âna bihâ muthâlabun — in nâdayâka fâsri‘ mulabbiyan ۞ wâqbil in khâthabâka mushghiyan — ‘alaika an tamtatsila amrahumâ ۞ mahmâ yakun mâ lam yakun muḫarraman — walaisal-imtitsâlu bil-fi‘li faqath ۞ ma‘at-tasyakkî wat-tabarrum was-sakhath"
+    },
+    "3": {
+      "arabic": "اَللّٰهُمَّ صَلِّ وَسَلِّمْ عَلٰى ۞ سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ — عَدَدَ مَا فِيْ عِلْمِ اللّٰهِ صَلَاةً ۞ دَائِمَةً بِدَوَامِ مُلْكِ اللّٰهِ — اَللّٰهُمَّ انْصُرِ الْاِسْلَامْ وَالْمُسْلِمِيْنْ ۞ وَأَهْلِكِ الْكَفَرَةَ وَالظَّالِمِيْنْ",
+      "latin": "allâhumma shalli wasallim ‘alâ ۞ sayyidinâ wamaulânâ muḫammadin — ‘adada mâ fî ‘ilmillâhi shalâtan ۞ dâ’imatan bidawâmi mulkillâhi — allâhumma anshuril-islâm wal-muslimîn ۞ wa’ahlikil-kafarata wadh-dhâlimîn"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Lil Abi wal Ummi",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Ya Allah, bershalawat dan bersalamlah atas junjungan kami Muhammad dan keluarganya, sebanyak apa yang ada dalam ilmu Allah — shalawat yang abadi dengan kekekalan kerajaan Allah.",
+        "2": "Bagi ayah dan ibu terdapat hak-hak yang wajib — engkau mulai sekarang dituntut untuk memenuhinya. Jika keduanya memanggilmu, maka segeralah menyambut, dan hadapilah jika keduanya berbicara dengan penuh perhatian. Engkau wajib mematuhi perintah keduanya apapun itu selama tidak haram. Dan kepatuhan bukanlah sekadar perbuatan saja yang disertai keluhan, kejengkelan, dan ketidaksukaan.",
+        "3": "Ya Allah, bershalawat dan bersalamlah atas junjungan dan Mawla kami Muhammad, sebanyak apa yang ada dalam ilmu Allah — shalawat yang abadi dengan kekekalan kerajaan Allah. Ya Allah, tolonglah Islam dan kaum muslimin, dan binasakanlah orang-orang kafir dan orang-orang zalim."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

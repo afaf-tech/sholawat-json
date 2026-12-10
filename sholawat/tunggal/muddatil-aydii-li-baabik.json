@@ -1,0 +1,65 @@
+{
+  "source": "kitabkuning.id",
+  "transmitter": null,
+  "name": "مُدَّتِ الْأَيْدِي لِبَابِكْ",
+  "latin": "Muddatil-aydii li-baabik",
+  "text": {
+    "1": {
+      "arabic": "لَا إِلَهَ إِلَّا الله ... اَلله ... اَلله ... اَلله ...",
+      "latin": "Laa ilaaha illallaah ... Allaah ... Allaah ... Allaah ..."
+    },
+    "2": {
+      "arabic": "مُحَمَّدٌ رَسُوْلُ الله ... اَلله ... اَلله ...",
+      "latin": "Muhammadur-rasuulullaah ... Allaah ... Allaah ..."
+    },
+    "3": {
+      "arabic": "مُدَّتِ الْأَيْدِي لِبَابِكْ تَرْتَجِي عَفْوَ جَنَابِكْ",
+      "latin": "Muddatil-aydii li-baabik tartajii 'afwa janaabik"
+    },
+    "4": {
+      "arabic": "فِي سَوَادِ اللَّيْلِ تَشْكُو بَأْسَهَا وَاللَّيْلُ حَالِكْ",
+      "latin": "Fii sawaadil-layli taskuu ba'sahaa wal-laylu haalik"
+    },
+    "5": {
+      "arabic": "يَا أَخِيْ حَتَّى مَا تَبْقَى فِرْدُجَى ظُلُمَاتِ سَالِكْ",
+      "latin": "Yaa akhii hattaa maa tabqaa firdojaa zhulumaati saalik"
+    },
+    "6": {
+      "arabic": "تُبْ إِلَى اللهِ سَرِيْعًا وَاتَّقِي وِرْدَ الْمَهَالِكْ",
+      "latin": "Tub ilallaahi sarii'an wattaqii wirdal-mahaalik"
+    },
+    "7": {
+      "arabic": "يَغْفِرُ اللهُ الْخَطَايَا ثُمَّ يَمْحُو كُلَّ ذَلِكْ",
+      "latin": "Yaghfirullaahul-khathaayaa tsumma yamhuu kulla dzaalik"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Tangan-Tangan Terulur ke Pintu-Mu",
+      "translator": "kitabkuning.id",
+      "text": {
+        "1": "Tiada tuhan selain Allah ... Allah ... Allah ... Allah ...",
+        "2": "Muhammad adalah utusan Allah ... Allah ... Allah ...",
+        "3": "Tangan-tangan terulur ke pintu-Mu, mengharap ampunan dari keagungan-Mu",
+        "4": "Di pekatnya malam mengadukan kesulitannya, sementara malam begitu gelap gulita",
+        "5": "Wahai saudaraku, sampai kapan engkau tetap menempuh kegelapan-kegelapan itu",
+        "6": "Bertaubatlah kepada Allah dengan segera dan waspadalah terhadap jurang kebinasaan",
+        "7": "Allah mengampuni segala kesalahan lalu menghapus semua itu"
+      }
+    },
+    "en": {
+      "name": "Hands Extended to Your Door",
+      "translator": "kitabkuning.id",
+      "text": {
+        "1": "There is no god but Allah ... Allah ... Allah ... Allah ...",
+        "2": "Muhammad is the Messenger of Allah ... Allah ... Allah ...",
+        "3": "Hands are extended to Your door, hoping for pardon from Your Majesty",
+        "4": "In the pitch of night complaining of its hardship, while the night is dark and gloomy",
+        "5": "O my brother, how long will you keep treading those darknesses",
+        "6": "Repent to Allah swiftly and guard against the brink of destruction",
+        "7": "Allah forgives all sins and then wipes all of that away"
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

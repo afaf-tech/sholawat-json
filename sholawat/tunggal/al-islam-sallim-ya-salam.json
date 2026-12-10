@@ -1,0 +1,47 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "الْاِسْلَامْ سَلِّمْ يَا سَلَامْ",
+  "latin": "Al-Islam Sallim ya Salam",
+  "text": {
+    "1": {
+      "arabic": "الْاِسْلَامْ سَلَامْ يَا سَلَامْ ۞ نُوْرُ الْوُجُوْدِ بِالْقُرْآن — فَتَحَ الْعُقُوْلْ قَبْلَ الْحُصُوْنْ ۞ وَلِوَاءُ الْحَقِّ عَلَامِ الْكَوْنْ",
+      "latin": "al-islâm salâm yâ salâm ۞ nûrul-wujûdi bil-qur’ân — fataḫal-‘uqûl qablal-ḫushûn ۞ waliwâ’ul-ḫaqqi ‘alâmil-kaun"
+    },
+    "2": {
+      "arabic": "بِالْعَدَالَةِ وَالْإِيْمَانْ",
+      "latin": "bil-‘adâlati wal-îmân"
+    },
+    "3": {
+      "arabic": "نَزَلَ الْوَحْىُ وَالْوَحْىُ أَمِيْنْ ۞ عَلَى الْمُخْتَارْ طٰهَ الْأَمِيْنْ — اَحْكَامِ رَبِّ الْعَالَمِيْنْ ۞ بُشْرٰى بِالْجَنَّةِ وَالْغُفْرَانْ",
+      "latin": "nazalal-waḫyu wal-waḫyu amîn ۞ ‘alal-mukhtâr thâhal-amîn — aḫkâmi rabbil-‘âlamîn ۞ busyrâ bil-jannati wal-ghufrân"
+    },
+    "4": {
+      "arabic": "لِلصَّالِحِيْنَ ذَوِيْ الْإِحْسَانْ",
+      "latin": "lish-shâliḫîna dzawil-iḫsân"
+    },
+    "5": {
+      "arabic": "صَلَّى الْقُدُّوْسُ وَالْمَلَكُ عَلَيْهِ ۞ وَالْمُؤْمِنُوْنَ حَجِّتْ اِلَيْهْ — يَا مُسْلِمِيْنَ صَلُّوْا عَلَيْهْ ۞ يَا مُسْلِمِيْنَ صَلُّوْا عَلَيْهْ",
+      "latin": "shallal-quddûsu wal-malaku ‘alaihi ۞ wal-mu’minûna ḫajjit ilaih — yâ muslimîna shallû ‘alaih ۞ yâ muslimîna shallû ‘alaih"
+    },
+    "6": {
+      "arabic": "لِتَنَالُوْا هُدَى الرَّحْمٰنْ",
+      "latin": "litanâlû hudar-raḫmân"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Al-Islam Sallim ya Salam",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Islam adalah salam, wahai As-Salam — cahaya keberadaan dengan Al-Quran. Ia membuka akal-akal sebelum benteng-benteng, dan panji kebenaran adalah tanda alam semesta.",
+        "2": "Dengan keadilan dan keimanan.",
+        "3": "Wahyu turun — dan wahyu adalah terpercaya — atas sang Pilihan, Thaha Al-Amin. Hukum-hukum Tuhan semesta alam, kabar gembira dengan surga dan ampunan.",
+        "4": "Bagi orang-orang yang saleh lagi berbuat baik.",
+        "5": "Al-Quddus dan para malaikat bershalawat atasnya, dan orang-orang yang beriman berhaji kepadanya. Wahai kaum muslimin, bershalawatlah atasnya, wahai kaum muslimin, bershalawatlah atasnya.",
+        "6": "Agar kalian meraih petunjuk Ar-Rahman."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

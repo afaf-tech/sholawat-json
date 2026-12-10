@@ -1,0 +1,37 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "سَلَامًا سَلَامًا عَلَى الْمُصْطَفٰى",
+  "latin": "Salaman Salaman 'alal Musthafa",
+  "text": {
+    "1": {
+      "arabic": "سَلَامًا سَلَامًا عَلَى الْمُصْطَفٰى ۞ مُحَمَّدٍ اِمَامًا هُوَ الْمُكْتَفٰى — مُضِيْئًا مُنِيْرًا بِنُوْرِ الْمُصْطَفٰى ۞ اَيَا رَبَّنَا بِهِ نَرْجُوْ الشِّفَا",
+      "latin": "salâman salâman ‘alal-mushthafâ ۞ muḫammadin imâman huwal-muktafâ — mudlî’an munîran binûril-mushthafâ ۞ ayâ rabbanâ bihi narjusy-syifâ"
+    },
+    "2": {
+      "arabic": "وَسَلِّمْ وَعَظِّمْ عَلَى الْمُكَرَّمْ ۞ شَرِيْفِ الْمَقَامِ قَرَّ بَدْرَ التَّمَامْ — فَاَحْصِنْ وَاَحْسِنْ بِخَيْرِ الْأَنَامْ ۞ اَيَا رَبَّنَا بِهِ نَرْجُوْ السَّلَامْ",
+      "latin": "wasallim wa‘adhdhim ‘alal-mukarram ۞ syarîfil-maqâmi qarra badrat-tamâm — fâḫshin wâḫsin bikhairil-anâm ۞ ayâ rabbanâ bihi narjus-salâm"
+    },
+    "3": {
+      "arabic": "وَأَبْشِرْ بِمَنْ جَدَّ مَا وَعَدَ ۞ فَصَلَّ وَجَلَّ بِهِ شَاهِدًا — فَمَا أَصْلَ أَصْلًا عَلَى الْمُقْتَدَى ۞ اَيَا رَبَّنَا بِهِ نَدْعُوْ الْهُدَى",
+      "latin": "wa’absyir biman jadda mâ wa‘ada ۞ fashalla wajalla bihi syâhidan — famâ ashla ashlan ‘alal-muqtadâ ۞ ayâ rabbanâ bihi nad‘ul-hudâ"
+    },
+    "4": {
+      "arabic": "هَيَا سَيِّدَ الْمُرْسَلِيْنَ الْكِرَامْ ۞ صَلَاةً سَلَامًا عَلَيْكَ دَوَامْ — مَعَ الْاٰلِ الصَّحْبِ كُلٌّ وَعَامٌ ۞ شَفِيْعًا لَنَا كَانَ يَوْمَ الزِّحَامْ",
+      "latin": "hayâ sayyidal-mursalînal-kirâm ۞ shalâtan salâman ‘alaika dawâm — ma‘al-âlish-shaḫbi kullun wa‘âmun ۞ syafî‘an lanâ kâna yaumaz-ziḫâm"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Salaman Salaman 'alal Musthafa",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Salam, salam atas Al-Musthafa, Muhammad sang imam — dialah yang mencukupi. Bersinar menerangi dengan cahaya Al-Musthafa — wahai Tuhan kami, dengannya kami mengharapkan kesembuhan.",
+        "2": "Dan bersalamlah serta agungkanlah atas yang dimuliakan, yang mulia kedudukannya — purnama yang sempurna menjadi tenang. Maka jagalah dan berbuat baiklah dengan sebaik-baik makhluk — wahai Tuhan kami, dengannya kami mengharapkan keselamatan.",
+        "3": "Dan bergembiralah dengan orang yang bersungguh-sungguh memenuhi janjinya, maka bershalawat dan Maha Agung Dia dengan menjadi saksi. Maka tiada yang lebih baik asal-usulnya dari sang teladan — wahai Tuhan kami, dengannya kami menyeru petunjuk.",
+        "4": "Wahai junjungan para rasul yang mulia, shalawat dan salam atasmu senantiasa. Beserta keluarga dan para sahabat, semuanya dan seterusnya — jadilah pemberi syafaat bagi kami di hari penuh sesak."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

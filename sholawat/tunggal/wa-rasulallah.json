@@ -1,0 +1,42 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "وَارَسُوْلَ اللّٰهِ",
+  "latin": "Wa Rasulallah",
+  "text": {
+    "1": {
+      "arabic": "وَارَسُوْلَ اللّٰهِ وَارَسُوْلَ اللّٰهْ ۞ يَارَحْمَةَ الرَّحْمٰنِ مُرْسَلْ لِلنَّاسِ بِسْمِ اللّٰهِ",
+      "latin": "wârasûlallâhi wârasûlallâh ۞ yâraḫmatar-raḫmâni mursal lin-nâsi bismillâhi"
+    },
+    "2": {
+      "arabic": "أَنَا بِعِلْمٍ قَدْ عَجَزْتُ عَنْ فَهْمِ اِعْجَازِيْ ۞ وَاِعْجَازُكَ قَدْ وَصَلَنِيْ بِطَرِيْقِ اللّٰهْ",
+      "latin": "anâ bi‘ilmin qad ‘ajaztu ‘an fahmi i‘jâzî ۞ wâ‘jâzuka qad washalanî bitharîqillâh"
+    },
+    "3": {
+      "arabic": "فِيْ هَوَاهَا قَدْ هَوَيْتُ اِنْ بِهِ حِرْتُ ۞ وَهَوَاكَ مُنْقِذٌ مَنْ هَامَ فِي هَوَاكْ",
+      "latin": "fî hawâhâ qad hawaitu in bihi ḫirtu ۞ wahawâka munqidzun man hâma fî hawâk"
+    },
+    "4": {
+      "arabic": "إِنَّ صَلَاتَكَ قَدْرَ اُنْسٍ لِقَلْبِى وَنَفْعِى ۞ وَالذِّكْرُ مُنْزَلٌ عَلَيْكَ نُوْرٌ فِيْهِ نَجْدُ اللّٰهْ",
+      "latin": "inna shalâtaka qadra unsin liqalbî wanaf‘î ۞ wadz-dzikru munzalun ‘alaika nûrun fîhi najdullâh"
+    },
+    "5": {
+      "arabic": "اَزْكَى صَلَاةٍ وَسَلَامٍ عَلَيْكَ وَالْاٰلِ ۞ يَا مَنْ عَلَيْكَ اللّٰهُ - أَللّٰهُ أَنْتَ مُصْطَفَاهْ",
+      "latin": "azkâ shalâtin wasalâmin ‘alaika wal-âli ۞ yâ man ‘alaikallâhu - allâhu anta mushthafâh"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Wa Rasulallah",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Wahai Rasulullah, wahai Rasulullah, wahai rahmat Ar-Rahman yang diutus kepada manusia — bismillah.",
+        "2": "Aku, dengan ilmu yang kumiliki, ternyata tidak mampu memahami kemukjizatanku sendiri, sedangkan kemukjizatan-Mu telah sampai kepadaku melalui jalan Allah.",
+        "3": "Dalam cintanya aku telah jatuh hati, dan dengannya aku kebingungan, namun cintamu adalah penyelamat bagi siapa yang tergila-gila dalam cintamu.",
+        "4": "Sesungguhnya shalawatmu adalah kadar ketentraman bagi hatiku dan manfaatku, dan zikir yang diturunkan atasmu adalah cahaya yang di dalamnya kami menemukan jalan Allah.",
+        "5": "Shalawat dan salam yang paling suci atasmu dan atas keluarga — wahai orang yang kepadamu Allah — Allah, engkau adalah orang pilihan-Nya."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

@@ -1,0 +1,57 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "بُلْبُلُ الْإِقْبَالِ غَرَّدْ",
+  "latin": "Bulbulul Iqbali Gharrad",
+  "text": {
+    "1": {
+      "arabic": "بُلْبُلُ الْإِقْبَالِ غَرَّدْ ۞ وَبَشِيْرُ السَّعْدِ قَالْ — ظَهَرَ الْهَادِيْ مُحَمَّدْ ۞ شَمْسُ أَفْلَاكِ الْكَمَالْ",
+      "latin": "bulbulul-iqbâli gharrad ۞ wabasyîrus-sa‘di qâl — dhaharal-hâdî muḫammad ۞ syamsu aflâkil-kamâl"
+    },
+    "2": {
+      "arabic": "فَزَهَا الْكَوْنُ وَأَشْرَقْ ۞ بِمَصَابِيْحِ النَّجَاحْ — وَالْهُدٰى لَمَّا تَحَقَّقْ ۞ زَالَ دَيْجُوْرُ الضَّلَالْ",
+      "latin": "fazahal-kaunu wa’asyraq ۞ bimashâbîḫin-najâḫ — wal-hudâ lammâ taḫaqqaq ۞ zâla daijûrudl-dlalâl"
+    },
+    "3": {
+      "arabic": "وَعَلَى الدُّنْيَا تَجَلَّى ۞ كَوْكَبُ الشَّرْعِ الْمُنِيْرْ — وَبِهِ الدَّهْرُ تَحَلَّى ۞ وَاكْتَسٰى ثَوْبَ الْجَمَالْ",
+      "latin": "wa‘alad-dunyâ tajallâ ۞ kaukabusy-syar‘il-munîr — wabihid-dahru taḫallâ ۞ waktasâ tsaubal-jamâl"
+    },
+    "4": {
+      "arabic": "وَبِمَجْلَاهُ رَبِيْعٌ ۞ كَانَ لِلْاَعْيَادِ عِيْدْ",
+      "latin": "wabimajlâhu rabî‘un ۞ kâna lil-a‘yâdi ‘îd"
+    },
+    "5": {
+      "arabic": "جَاءَنَا فِيْهِ شَفِيْعٌ — مُرْسَلٌ مِنْ ذِيْ الْجَلَالْ",
+      "latin": "jâ’anâ fîhi syafî‘un — mursalun min dzil-jalâl"
+    },
+    "6": {
+      "arabic": "كُلُّ إِنْسَانٍ إِلَيْهِ ۞ يَلْتَجِيْ حَاشَا يُضَامْ — سَيِّدٌ مِنْ رَاحَتَيْهِ ۞ نَبَعَ الْمَاءُ الزُّلَالْ",
+      "latin": "kullu insânin ilaihi ۞ yaltajî ḫâsyâ yudlâm — sayyidun min râḫataihi ۞ naba‘al-mâ’uz-zulâl"
+    },
+    "7": {
+      "arabic": "صَلَوَاتُ اللّٰهِ تُهْدٰى ۞ لَكَ يَا نُورَ الْوُجُودُ — كُلُّ نُوْرٍ يَتَبَدَّى ۞ مِنْكَ فِيْنَا وَجَمَالْ",
+      "latin": "shalawâtullâhi tuhdâ ۞ laka yâ nûral-wujûdu — kullu nûrin yatabaddâ ۞ minka fînâ wajamâl"
+    },
+    "8": {
+      "arabic": "وَعَلَى الْاٰلِ الْكِرَامْ ۞ وَلِقَوْمٍ صَاحَبُوْكْ — إِنَّهُمْ بَيْنَ الْأَنَامْ ۞ خَيْرُ أَصْحَابٍ وَآلْ",
+      "latin": "wa‘alal-âlil-kirâm ۞ waliqaumin shâḫabûk — innahum bainal-anâm ۞ khairu ashḫâbin wâl"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Bulbulul Iqbali Gharrad",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Bulbul kehadiran pun berkicau, dan sang pembawa kabar keberuntungan pun berkata: Muhammad sang pemberi petunjuk telah muncul — matahari cakrawala kesempurnaan.",
+        "2": "Maka alam semesta pun berseri dan bersinar dengan pelita-pelita keberhasilan. Dan ketika petunjuk telah terwujud, hilanglah kegelapan kesesatan.",
+        "3": "Dan atas dunia menyingkap diri bintang syariat yang bersinar. Dan dengannya zaman pun berhias, dan berselimutkan pakaian keindahan.",
+        "4": "Dan dengan manifestasinya, Rabi'ul Awwal menjadi hari raya bagi segala hari raya.",
+        "5": "Telah datang kepada kami di dalamnya seorang pemberi syafaat — seorang utusan dari Yang Maha Agung.",
+        "6": "Setiap manusia berlindung kepadanya — jauh darinya untuk direndahkan. Seorang junjungan yang dari kedua telapak tangannya memancar air yang jernih.",
+        "7": "Shalawat Allah dipersembahkan kepadamu, wahai cahaya keberadaan. Setiap cahaya yang tampak berasal darimu kepada kami beserta keindahan.",
+        "8": "Dan atas keluarga yang mulia, dan bagi kaum yang menemanimu — sesungguhnya mereka di antara seluruh makhluk adalah sebaik-baik sahabat dan keluarga."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

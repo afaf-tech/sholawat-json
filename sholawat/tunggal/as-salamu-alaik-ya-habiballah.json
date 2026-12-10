@@ -1,0 +1,67 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "اَلسَّلَامُ عَلَيْكْ",
+  "latin": "As-Salamu 'Alaik ya Habiballah",
+  "text": {
+    "1": {
+      "arabic": "اَلسَّلَامُ عَلَيْكْ يَا حَبِيْبَ اللّٰهْ ۞ اَلسَّلَامُ عَلَيْكْ يَارَسُوْلَ اللّٰهِ — اَلسَّلَامُ عَلَيْكْ أَحْمَدْ يَا حَبِيْبِيْ ۞ اَلسَّلَامُ عَلَيْكْ طٰهَ يَا طَبِيْبِيْ — اَلسَّلَامُ عَلَيْكْ يَا مِسْكِيْ وَطِيْبِيْ ۞ اَلسَّلَامُ عَلَيْكْ يَا مَاحِى الذُّنُوْبِ — اَلسَّلَامُ عَلَيْكْ يَا حَسَنَ الصِّفَاتْ ۞ اَلسَّلَامُ عَلَيْكْ يَا عَوْنَ الْغَرِيْبِ",
+      "latin": "as-salâmu ‘alaik yâ ḫabîballâh ۞ as-salâmu ‘alaik yârasûlallâhi — as-salâmu ‘alaik aḫmad yâ ḫabîbî ۞ as-salâmu ‘alaik thâha yâ thabîbî — as-salâmu ‘alaik yâ miskî wathîbî ۞ as-salâmu ‘alaik yâ mâḫidz-dzunûbi — as-salâmu ‘alaik yâ ḫasanash-shifât ۞ as-salâmu ‘alaik yâ ‘aunal-gharîbi"
+    },
+    "2": {
+      "arabic": "اَلسَّلَامُ عَلَيْكْ أَحْمَدْ يَا مُحَمَّدْ ۞ اَلسَّلَامُ عَلَيْكْ طٰهَ يَا مُمَجَّدْ — اَلسَّلَامُ عَلَيْكْ يَا كَهْفًا وَمَقْصَدْ ۞ اَلسَّلَامُ عَلَيْكَ يَا جَالِيْ الْكُرُوْبْ",
+      "latin": "as-salâmu ‘alaik aḫmad yâ muḫammad ۞ as-salâmu ‘alaik thâha yâ mumajjad — as-salâmu ‘alaik yâ kahfan wamaqshad ۞ as-salâmu ‘alaika yâ jâlil-kurûb"
+    },
+    "3": {
+      "arabic": "اَلسَّلَامُ عَلَيْكْ يَا خَيْرَ الْأَنَامْ ۞ اَلسَّلَامُ عَلَيْكْ يَا بَدْرَ التَّمَامْ — اَلسَّلَامُ عَلَيْكْ يَا نُوْرَ الظَّلَامْ ۞ اَلسَّلَامُ عَلَيْكْ يَاكُلَّ الْمَرَامْ — اَلسَّلَامُ عَلَيْكْ يَاذَا الْمُعْجِزَاتْ ۞ اَلسَّلَامُ عَلَيْكْ أَحْمَدْ يَا حَبِيْبِيْ — اَلسَّلَامُ عَلَيْكْ طٰهَ يَا طَبِيْبِيْ ۞ اَلسَّلَامُ عَلَيْكْ يَا مِسْكِيْ وَطِيْبِيْ — اَلسَّلَامُ عَلَيْكْ يَا مَاحِيْ الذُّنُوْبِ ۞ اَلسَّلَامُ عَلَيْكْ يَا عَوْنَ الْغَرِيْبِ",
+      "latin": "as-salâmu ‘alaik yâ khairal-anâm ۞ as-salâmu ‘alaik yâ badrat-tamâm — as-salâmu ‘alaik yâ nûradh-dhalâm ۞ as-salâmu ‘alaik yâkullal-marâm — as-salâmu ‘alaik yâdzal-mu‘jizât ۞ as-salâmu ‘alaik aḫmad yâ ḫabîbî — as-salâmu ‘alaik thâha yâ thabîbî ۞ as-salâmu ‘alaik yâ miskî wathîbî — as-salâmu ‘alaik yâ mâḫidz-dzunûbi ۞ as-salâmu ‘alaik yâ ‘aunal-gharîbi"
+    },
+    "4": {
+      "arabic": "اَلسَّلَامُ عَلَيْكْ أَحْمَدُ يَا مُحَمَّدْ ۞ اَلسَّلَامُ عَلَيْكْ طٰهَ يَا مُمَجَّدْ — اَلسَّلَامُ عَلَيْكْ يَاكَهْفًا وَمَقْصَدْ ۞ اَلسَّلَامُ عَلَيْكْ حَسْنًا تَفَرَّدْ — اَلسَّلَامُ عَلَيْكْ جَالِيْ الْكُرُوْبِ ۞ اَلسَّلَامُ عَلَيْكْ يَا خَيْرَ الْأَنَامِ",
+      "latin": "as-salâmu ‘alaik aḫmadu yâ muḫammad ۞ as-salâmu ‘alaik thâha yâ mumajjad — as-salâmu ‘alaik yâkahfan wamaqshad ۞ as-salâmu ‘alaik ḫasnan tafarrad — as-salâmu ‘alaik jâlil-kurûbi ۞ as-salâmu ‘alaik yâ khairal-anâmi"
+    },
+    "5": {
+      "arabic": "اَلسَّلَامُ عَلَيْكْ يَا بَدْرَ التَّمَامِ ۞ اَلسَّلَامُ عَلَيْكْ يَا نُوْرَ الظَّلَامِ — اَلسَّلَامُ عَلَيْكْ يَاكُلَّ الْمَرَامِ ۞ اَلسَّلَامُ عَلَيْكَ يَاذَا الْمُعْجِزَاتِ — اَلسَّلَامُ عَلَيْكَ يَاذَا الْبَيِّنَاتِ ۞ اَلسَّلَامُ عَلَيْكَ يَا هَادِيْ الْهُدَاةِ — اَلسَّلَامُ عَلَيْكَ يَاذُخْرَ الْعُصَاةِ ۞ اَلسَّلَامُ عَلَيْكَ حُسْنَ الصِّفَاتِ — اَلسَّلَامُ عَلَيْكَ يَا ذَا الْمَوْهِبَاتِ ۞ اَلسَّلَامُ عَلَيْكَ يَارُكْنَ الصَّلَاحِ — اَلسَّلَامُ عَلَيْكَ يَارَبَّ السَّمَاحِ ۞ اَلسَّلَامُ عَلَيْكَ يَا زَيْنَ الْمِلَاحِ — اَلسَّلَامُ عَلَيْكَ يَا دَاعِيْ الْفَلَاحِ ۞ اَلسَّلَامُ عَلَيْكَ يَا نُوْرَ الصَّبَاحِ",
+      "latin": "as-salâmu ‘alaik yâ badrat-tamâmi ۞ as-salâmu ‘alaik yâ nûradh-dhalâmi — as-salâmu ‘alaik yâkullal-marâmi ۞ as-salâmu ‘alaika yâdzal-mu‘jizâti — as-salâmu ‘alaika yâdzal-bayyinâti ۞ as-salâmu ‘alaika yâ hâdil-hudâti — as-salâmu ‘alaika yâdzukhral-‘ushâti ۞ as-salâmu ‘alaika ḫusnash-shifâti — as-salâmu ‘alaika yâ dzal-mauhibâti ۞ as-salâmu ‘alaika yâruknash-shalâḫi — as-salâmu ‘alaika yârabbas-samâḫi ۞ as-salâmu ‘alaika yâ zainal-milâḫi — as-salâmu ‘alaika yâ dâ‘il-falâḫi ۞ as-salâmu ‘alaika yâ nûrash-shabâḫi"
+    },
+    "6": {
+      "arabic": "اَلسَّلَامُ عَلَيْكَ يَانَجْمَ الْفَلَاحِ ۞ اَلسَّلَامُ عَلَيْكَ يَاضَوْءَ الْبَصَائِرِ — اَلسَّلَامُ عَلَيْكَ يَاعَالِيْ الْمَفَاخِرْ ۞ اَلسَّلَامُ عَلَيْكَ يَابَحْرَ الذَّخَائِرْ",
+      "latin": "as-salâmu ‘alaika yânajmal-falâḫi ۞ as-salâmu ‘alaika yâdlau’al-bashâ’iri — as-salâmu ‘alaika yâ‘âlil-mafâkhir ۞ as-salâmu ‘alaika yâbaḫradz-dzakhâ’ir"
+    },
+    "7": {
+      "arabic": "اَلسَّلَامُ عَلَى الْمُقَدَّمِ لِلْإِمَامَةْ ۞ اَلسَّلَامُ عَلَى الْمُشَفَّعِ فِيْ الْقِيَامَةْ — اَلسَّلَامُ عَلَى الْمُظَلَّلِ بِالْغَمَامَةْ ۞ اَلسَّلَامُ عَلَى الْمُتَوَّجِ بِالْكَرَامَةْ — اَلسَّلَامُ عَلَى الْخُلَاصَةِ مِنْ تِهَامَةْ ۞ اَلسَّلَامُ عَلَى الْمُبَشَّرِ بِالسَّلَامَةْ — اَلسَّلَامُ عَلَى مُحَمَّدِ نِ الرَّسُوْلِ ۞ اَلسَّلَامُ عَلَى النَّبِيِّ أَبِيْ الْبَتُوْلْ",
+      "latin": "as-salâmu ‘alal-muqaddami lil-imâmah ۞ as-salâmu ‘alal-musyaffa‘i fil-qiyâmah — as-salâmu ‘alal-mudhallali bil-ghamâmah ۞ as-salâmu ‘alal-mutawwaji bil-karâmah — as-salâmu ‘alal-khulâshati min tihâmah ۞ as-salâmu ‘alal-mubasysyari bis-salâmah — as-salâmu ‘alâ muḫammadi nir-rasûli ۞ as-salâmu ‘alan-nabiyyi abil-batûl"
+    },
+    "8": {
+      "arabic": "اَلسَّلَامُ عَلَيْكَ يَاوَجْهَ الْجَمِيْلِ",
+      "latin": "as-salâmu ‘alaika yâwajhal-jamîli"
+    },
+    "9": {
+      "arabic": "اَلسَّلَامُ عَلَى الْخَلِيْفَةِ مِنْكَ فِيْنَا ۞ اَبِيْ بَكْرٍ مُبِيْدِ الْجَاحِدِيْنَا — كَذَا عُمَرُ وَلِيُّ الصَّالِحِيْنَ ۞ وَذُوْ النُّوْرَيْنِ رَأْسُ النَّاسِكِيْنَا — كَذَاكَ عَلِيُّ نِ السَّامِيْ يَقِيْنَا ۞ كَذَا الْحَسَنَانِ خَيْرُ الْعَامِلِيْنَا — اَلسَّلَامُ عَلٰى صِحَابِكَ أَجْمَعِيْنَا ۞ وَآلِكَ كُلِّهِمْ وَالتَّابِعِيْنَا",
+      "latin": "as-salâmu ‘alal-khalîfati minka fînâ ۞ abî bakrin mubîdil-jâḫidînâ — kadzâ ‘umaru waliyyush-shâliḫîna ۞ wadzun-nûraini ra’sun-nâsikînâ — kadzâka ‘aliyyu nis-sâmî yaqînâ ۞ kadzal-ḫasanâni khairul-‘âmilînâ — as-salâmu ‘alâ shiḫâbika ajma‘înâ ۞ wâlika kullihim wat-tâbi‘înâ"
+    },
+    "10": {
+      "arabic": "وَتَابِعِهِمْ وَتَابِعْ تَابِعِيْنَا",
+      "latin": "watâbi‘ihim watâbi‘ tâbi‘înâ"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "As-Salamu 'Alaik ya Habiballah",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Salam atasmu, wahai kekasih Allah, salam atasmu, wahai Rasulullah. Salam atasmu, Ahmad, wahai kekasihku, salam atasmu, Thaha, wahai tabibku. Salam atasmu, wahai kasturiku dan wangiku, salam atasmu, wahai penghapus dosa-dosa. Salam atasmu, wahai yang indah sifat-sifatnya, salam atasmu, wahai penolong orang yang terasing.",
+        "2": "Salam atasmu, Ahmad, wahai Muhammad, salam atasmu, Thaha, wahai yang diagungkan. Salam atasmu, wahai tempat berlindung dan tujuan, salam atasmu, wahai penyingkap kesusahan.",
+        "3": "Salam atasmu, wahai sebaik-baik makhluk, salam atasmu, wahai purnama yang sempurna. Salam atasmu, wahai cahaya kegelapan, salam atasmu, wahai segala harapan. Salam atasmu, wahai pemilik mukjizat-mukjizat, salam atasmu, Ahmad, wahai kekasihku. Salam atasmu, Thaha, wahai tabibku, salam atasmu, wahai kasturiku dan wangiku. Salam atasmu, wahai penghapus dosa-dosa, salam atasmu, wahai penolong orang yang terasing.",
+        "4": "Salam atasmu, Ahmad, wahai Muhammad, salam atasmu, Thaha, wahai yang diagungkan. Salam atasmu, wahai tempat berlindung dan tujuan, salam atasmu, wahai keindahan yang tiada tandingan. Salam atasmu, wahai penyingkap kesusahan, salam atasmu, wahai sebaik-baik makhluk.",
+        "5": "Salam atasmu, wahai purnama yang sempurna, salam atasmu, wahai cahaya kegelapan. Salam atasmu, wahai segala harapan, salam atasmu, wahai pemilik mukjizat-mukjizat. Salam atasmu, wahai pemilik bukti-bukti yang nyata, salam atasmu, wahai pemberi petunjuk bagi para pemberi petunjuk. Salam atasmu, wahai simpanan orang-orang yang durhaka, salam atasmu, wahai keindahan sifat-sifat. Salam atasmu, wahai pemilik karunia-karunia, salam atasmu, wahai tiang kebaikan. Salam atasmu, wahai pemilik kemurahan, salam atasmu, wahai keindahan orang-orang tampan. Salam atasmu, wahai penyeru kepada keberuntungan, salam atasmu, wahai cahaya pagi.",
+        "6": "Salam atasmu, wahai bintang kejayaan, salam atasmu, wahai cahaya hati nurani. Salam atasmu, wahai yang tinggi kebanggaan-kebanggaannya, salam atasmu, wahai lautan simpanan.",
+        "7": "Salam atas orang yang didahulukan untuk keimaman, salam atas orang yang diberi syafaat di hari kiamat. Salam atas orang yang dinaungi awan, salam atas orang yang dimahkotai kemuliaan. Salam atas intisari dari Tihamah, salam atas orang yang diberi kabar gembira dengan keselamatan. Salam atas Muhammad sang Rasul, salam atas Nabi ayah Al-Batul.",
+        "8": "Salam atasmu, wahai wajah yang indah.",
+        "9": "Salam atas khalifah darimu di antara kami — Abu Bakar penghancur orang-orang yang mengingkari. Demikian pula Umar wali orang-orang yang saleh, dan Dzun Nurain pemimpin orang-orang yang beribadah. Demikian pula Ali yang luhur keyakinannya, demikian pula dua Hasan sebaik-baik orang yang beramal. Salam atas seluruh para sahabatmu, dan seluruh keluargamu serta para pengikut,",
+        "10": "dan pengikut mereka, dan pengikut para pengikut mereka."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

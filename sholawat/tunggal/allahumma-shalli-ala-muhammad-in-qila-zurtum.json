@@ -1,0 +1,42 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ",
+  "latin": "Allahumma Shalli 'ala Muhammad In Qila Zurtum",
+  "text": {
+    "1": {
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدْ ۞ يَا رَبِّ صَلِّ عَلَيْهِ وَسَلِّمْ",
+      "latin": "allâhumma shalli ‘alâ muḫammad ۞ yâ rabbi shalli ‘alaihi wasallim"
+    },
+    "2": {
+      "arabic": "إِنْ قِيْلَ زُرْتُمْ بِمَا رَجَعْتُمْ ۞ يَا أَكْرَمَ الْخَلْقِ مَا نَقُوْلُ — قُوْلُوْا رَجَعْنَا بِكُلِّ خَيْرٍ ۞ وَاجْتَمَعَ الْفَرْعُ وَالْاُصُوْلُ",
+      "latin": "in qîla zurtum bimâ raja‘tum ۞ yâ akramal-khalqi mâ naqûlu — qûlû raja‘nâ bikulli khairin ۞ wajtama‘al-far‘u wal-ushûlu"
+    },
+    "3": {
+      "arabic": "لَوْلَاكَ يَا زِيْنَةَ الْوُجُوْدِ ۞ مَا طَابَ عَيْشِيْ وَلَا وُجُوْدِيْ — وَلَا تَرَنَّمْتُ فِيْ صَلَاتِيْ ۞ وَلاَ رُكُوْعِيْ وَلَا سُجُوْدِيْ",
+      "latin": "laulâka yâ zînatal-wujûdi ۞ mâ thâba ‘aisyî walâ wujûdî — walâ tarannamtu fî shalâtî ۞ walâ rukû‘î walâ sujûdî"
+    },
+    "4": {
+      "arabic": "أَيَا لَيَالِي الرِّضَا عَلَيْنَا ۞ عُوْدِيْ لِيَخْضَرَ مِنْكَ عُوْدِيْ — عُوْدِيْ عَلَيْنَا بِكُلِّ خَيْرٍ ۞ بِالْمُصْطَفٰى طَيِّبِ الْجُدُوْدِ",
+      "latin": "ayâ layâlir-ridlâ ‘alainâ ۞ ‘ûdî liyakhdlara minka ‘ûdî — ‘ûdî ‘alainâ bikulli khairin ۞ bil-mushthafâ thayyibil-judûdi"
+    },
+    "5": {
+      "arabic": "ثُمَّ الصَّلَاةُ عَلَى نَبِيْنَا ۞ وَاٰلِهِ الرُّكَّعِ السُّجُوْدِ",
+      "latin": "tsummash-shalâtu ‘alâ nabînâ ۞ wâlihir-rukka‘is-sujûdi"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Allahumma Shalli 'ala Muhammad In Qila Zurtum",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Ya Allah, bershalawatlah atas Muhammad, ya Rabb, bershalawat dan bersalamlah atasnya.",
+        "2": "Jika dikatakan: kalian telah berziarah — dengan apa kalian kembali? Wahai semulia-mulia makhluk, apa yang akan kami katakan? Katakanlah: kami kembali dengan segala kebaikan, dan cabang serta akar pun telah berkumpul.",
+        "3": "Seandainya bukan karena dirimu, wahai keindahan keberadaan, tidaklah indah kehidupanku maupun keberadaanku. Dan tidaklah aku berdendang dalam shalatku, tidak pula dalam ruku' dan sujudku.",
+        "4": "Wahai malam-malam penuh keridaan yang pernah menaungi kami, kembalilah, agar ranting-ranting kehidupanku kembali menghijau. Kembalilah kepada kami dengan membawa segala kebaikan, dengan keberkahan Al-Musthafa, Sang Nabi pilihan yang mulia.",
+        "5": "Kemudian shalawat atas Nabi kami, dan atas keluarganya yang senantiasa ruku' dan sujud."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

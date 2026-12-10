@@ -1,0 +1,37 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "اِجْعَلْ زَمَانَكْ",
+  "latin": "Ij'al Zamanak",
+  "text": {
+    "1": {
+      "arabic": "اِجْعَلْ زَمَانَكْ كُلَّهُ أَفَرَحْ ۞ بِمَدْحِ طٰهَ زَيْنِ الْمِلَاحْ — كُلُّ الْعَوَالِمِ دَانَتْ إِلَيْهِ ۞ وَالضَّبُّ قَدْ سَلَّمْ عَلَيْهِ — وَفَاضَ مَاءٌ مِنْ رَاحَتَيْهِ ۞ لِلْجَيْشِ أَرْوٰى مَاءٌ طَفَاحْ",
+      "latin": "ij‘al zamânak kullahu afaraḫ ۞ bimadḫi thâha zainil-milâḫ — kullul-‘awâlimi dânat ilaihi ۞ wadl-dlabbu qad sallam ‘alaihi — wafâdla mâ’un min râḫataihi ۞ lil-jaisyi arwâ mâ’un thafâḫ"
+    },
+    "2": {
+      "arabic": "مُحَمَّدُ الْهَادِيْ الْبَشِيْرُ ۞ قَدْ جَاءَنَا حَقًّا نَذِيْرُ — اَيَّدَهُ اللّٰهُ الْقَدِيْرُ ۞ بِالنَّصْرِ وَالْفَوْزِ وَالْفَلَاحْ",
+      "latin": "muḫammadul-hâdil-basyîru ۞ qad jâ’anâ ḫaqqan nadzîru — ayyadahullâhul-qadîru ۞ bin-nashri wal-fauzi wal-falâḫ"
+    },
+    "3": {
+      "arabic": "إِنَّ الصَّلَاةَ عَلَيْهِ نُورٌ ۞ وَتَمْلَأُ الْقَلْبَ سُرُوْرًا — فَهِيَ تَشْرَحُ لَنَا صُدُوْرَا ۞ وَهِيَ سَفِيْنَةُ النَّجَاحِ",
+      "latin": "innash-shalâta ‘alaihi nûrun ۞ watamla’ul-qalba surûran — fahiya tasyraḫu lanâ shudûrâ ۞ wahiya safînatun-najâḫi"
+    },
+    "4": {
+      "arabic": "اُهْدِيْ صَلَاتِيْ مَعْ سَلَامِيْ ۞ إِلٰى مُحَمَّدْ بَدْرِ التَّمَامِ — وَالْآلِ ثُمَّ الصَّحْبِ الْكِرَامْ ۞ هُمْ أَرْشَدُوْنَ إِلَى الْفَتَّاحِ",
+      "latin": "uhdî shalâtî ma‘ salâmî ۞ ilâ muḫammad badrit-tamâmi — wal-âli tsummash-shaḫbil-kirâm ۞ hum arsyadûna ilal-fattâḫi"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Ij'al Zamanak",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Jadikanlah seluruh waktumu bergembira dengan memuji Thaha keindahan orang-orang tampan. Seluruh alam semesta tunduk kepadanya, dan biawak pun menyampaikan salam kepadanya. Dan air pun memancar dari kedua telapak tangannya — bagi pasukan, air yang melimpah memuaskan mereka.",
+        "2": "Muhammad, sang pemberi petunjuk dan pembawa kabar gembira, Sungguh telah datang kepada kita sebagai pemberi peringatan yang benar. Allah Yang Mahakuasa memberikan pertolongan kepadanya, Dengan kemenangan, keberhasilan, dan keberuntungan.",
+        "3": "Sesungguhnya shalawat atasnya adalah cahaya, dan memenuhi hati dengan kegembiraan. Ia melapangkan dada-dada kami, dan ia adalah bahtera keberhasilan.",
+        "4": "Aku persembahkan shalawat dan salamku kepada Muhammad purnama yang sempurna. Dan atas keluarga kemudian para sahabat yang mulia — merekalah yang membimbing kami kepada Al-Fattah."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

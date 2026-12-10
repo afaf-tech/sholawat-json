@@ -1,0 +1,52 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "صَلَاةُ اللّٰهِ",
+  "latin": "Shalatullah ma Habbar Rih",
+  "text": {
+    "1": {
+      "arabic": "صَلَاةُ اللّٰهِ مَا هَبَ الرِّيْحُ الصَّبَا ۞ وَغَرَّدَ الطُّيُوْرُ فِي الْاَمْسِى وَالْغَدَا",
+      "latin": "shalâtullâhi mâ habar-rîḫush-shabâ ۞ wagharradath-thuyûru fil-amsî wal-ghadâ"
+    },
+    "2": {
+      "arabic": "عَلٰى أَفْصَحِ الْأَنْبِيَاءِ لِسَانًا ۞ وَعَلٰى مَنْ بِالدِّيْنِ الْإِسْلَامِ تَدَيَنَا",
+      "latin": "‘alâ afshaḫil-anbiyâ’i lisânan ۞ wa‘alâ man bid-dînil-islâmi tadayanâ"
+    },
+    "3": {
+      "arabic": "مُحَمَّدْ سَيِّدِ الْكَوْنَيْنِ طُرًّا ۞ وَأَنَّهُ خَيْرُ الْخَلَائِقِ جَمِيْعًا",
+      "latin": "muḫammad sayyidil-kaunaini thurran ۞ wa’annahu khairul-khalâ’iqi jamî‘an"
+    },
+    "4": {
+      "arabic": "مُحَمَّدْ مَوْلِدُهُ كَانَ سُرُوْرًا ۞ فِيْ مَا مَضٰى لِلْخَلْقِ كَذَا مَا أَتَا",
+      "latin": "muḫammad mauliduhu kâna surûran ۞ fî mâ madlâ lil-khalqi kadzâ mâ atâ"
+    },
+    "5": {
+      "arabic": "مَاذَا أَقُوْلُ بِوَصْفِ مُحَمَّدْ ۞ مَدْحُهُ ثَمَّ ثَنَاهُ دَائِمًا",
+      "latin": "mâdzâ aqûlu biwashfi muḫammad ۞ madḫuhu tsamma tsanâhu dâ’iman"
+    },
+    "6": {
+      "arabic": "فَهُوَ آتٍ إِلَيْنَا بِخُلُقٍ عَظِيْمٍ ۞ فَاللّٰهُ بِالْقُرْاٰنِ خَلْقُهُ سَمًا",
+      "latin": "fahuwa âtin ilainâ bikhuluqin ‘adhîmin ۞ fallâhu bil-qurâni khalquhu saman"
+    },
+    "7": {
+      "arabic": "فَهُوَ رَحْمَةٌ لِلْخَلْقِ جَمِيْعًا ۞ وَلِمَكَارِمِ الْاَخْلَاقِ تَمَّمَا",
+      "latin": "fahuwa raḫmatun lil-khalqi jamî‘an ۞ walimakârimil-akhlâqi tammamâ"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Shalatullah ma Habbar Rih",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Semoga shalawat Allah senantiasa tercurah selama angin timur berembus dan burung-burung berkicau, baik pada masa lalu maupun masa mendatang.",
+        "2": "Semoga shalawat tercurah kepada nabi yang paling fasih tutur katanya di antara para nabi, serta kepada orang-orang yang menganut agama Islam.",
+        "3": "Muhammad, junjungan dua alam sepenuhnya, dan sesungguhnya ia adalah sebaik-baik seluruh makhluk.",
+        "4": "Muhammad — kelahirannya adalah kegembiraan bagi seluruh makhluk di masa lalu maupun yang akan datang.",
+        "5": "Apa yang akan kukatakan dalam menggambarkan Muhammad? Pujian dan sanjungan atasnya senantiasa.",
+        "6": "Karena ia datang kepada kami dengan akhlak yang agung, maka Allah dengan Al-Quran meninggikan akhlaknya.",
+        "7": "Karena ia adalah rahmat bagi seluruh makhluk, dan untuk menyempurnakan kemuliaan akhlak ia diutus."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

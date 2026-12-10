@@ -1,0 +1,37 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "طَابَتْ أَفْرَاحْنَا",
+  "latin": "Thabat Afrahna",
+  "text": {
+    "1": {
+      "arabic": "طَابَتْ أَفْرَاحْنَا بِالْهَادِيْ ۞ وَلَنَا كُلَّ اِسْعَادِ — صَلُّوْا عَلَيْهِ فِيْ كُلِّ نَادِيْ ۞ يَشْفَعْ لَكُمْ فِي الْمَعَادِ",
+      "latin": "thâbat afrâḫnâ bil-hâdî ۞ walanâ kulla is‘âdi — shallû ‘alaihi fî kulli nâdî ۞ yasyfa‘ lakum fil-ma‘âdi"
+    },
+    "2": {
+      "arabic": "وَلَا تَخَافُوْا الْاَعَادِيْ",
+      "latin": "walâ takhâful-a‘âdî"
+    },
+    "3": {
+      "arabic": "عَرِيْسُنَا اللَّيْلَةْ يَتَهَنَّا ۞ وَاطْلُبْ مَا شِئْتَ وَتَمَنَّى — يَا رَبِّ امْنَحْ كُلَّ مِنَّا ۞ عَرُوْسًا شَرْطٌ عَلَى السُّنَّةْ",
+      "latin": "‘arîsunal-lailah yatahannâ ۞ wathlub mâ syi’ta watamannâ — yâ rabbi amnaḫ kulla minnâ ۞ ‘arûsan syarthun ‘alas-sunnah"
+    },
+    "4": {
+      "arabic": "وَاِنْ حَيَائَهَا أَمْنَا",
+      "latin": "wân ḫayâ’ahâ amnâ"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Thabat Afrahna",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Kegembiraan kami menjadi indah dengan sang pemberi petunjuk, dan bagi kami segala kebahagiaan. Bershalawatlah atasnya di setiap majelis, ia akan memberi syafaat bagi kalian di hari kembali.",
+        "2": "Dan janganlah kalian takut kepada musuh-musuh.",
+        "3": "Pengantin kita malam ini berbahagia, mohonkanlah apa yang kamu inginkan dan harapkan. Ya Rabb, anugerahkanlah kepada setiap dari kami pasangan yang sesuai dengan sunnah,",
+        "4": "dan sesungguhnya rasa malunya adalah keamanan kami."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}
