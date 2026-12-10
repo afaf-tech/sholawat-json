@@ -1,0 +1,42 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "شَهْرُ الرَّبِيْعْ",
+  "latin": "Syahrur Rabi'",
+  "text": {
+    "1": {
+      "arabic": "شَهْرُ الرَّبِيْعِ وَافَانَا ۞ اَقْبَلْ عَلَيْنَا هَنَّانَا — فِيْهِ أَتَانَا رَسُوْلُ اللّٰهْ ۞ فِيْهِ أَتَانَا حَبِيْبُ اللّٰهْ",
+      "latin": "syahrur-rabî‘i wâfânâ ۞ aqbal ‘alainâ hannânâ — fîhi atânâ rasûlullâh ۞ fîhi atânâ ḫabîbullâh"
+    },
+    "2": {
+      "arabic": "بِالدِّيْنِ حَقًّا أَتَانَا",
+      "latin": "bid-dîni ḫaqqan atânâ"
+    },
+    "3": {
+      "arabic": "شَهْرٌ بِهِ جَاءَ الرَّسُوْلْ ۞ الْهَاشِمِيْ بَابُ الْوُصُوْلْ — بِقُدُوْمِهِ نِلْنَا الْقَبُوْلْ ۞ سُبْحَانَ مَنْ قَدْ أَعْطَانَا",
+      "latin": "syahrun bihi jâ’ar-rasûl ۞ al-hâsyimî bâbul-wushûl — biqudûmihi nilnal-qabûl ۞ subḫâna man qad a‘thânâ"
+    },
+    "4": {
+      "arabic": "شَهْرٌ بِهِ نِلْنَا الْهُدَى ۞ وَبِهِ انْجَلٰى عَنَّا الرَّدَى — بِقُدُوْمِهِ لَمَّا بَدَى ۞ مِنْ كُلِّ خَطْبٍ نَجَّانَا",
+      "latin": "syahrun bihi nilnal-hudâ ۞ wabihi anjalâ ‘annar-radâ — biqudûmihi lammâ badâ ۞ min kulli khathbin najjânâ"
+    },
+    "5": {
+      "arabic": "يَا رَبِّ صَلِّ يَا سَلَامْ ۞ عَلَى النَّبِيْ مَاحِى الظَّلَامْ — وَالْاٰلِ وَالصَّحْبِ الْكِرَامْ ۞ فَالشَّهْرُ فِيْهِ غَنَّنَا",
+      "latin": "yâ rabbi shalli yâ salâm ۞ ‘alan-nabî mâḫidh-dhalâm — wal-âli wash-shaḫbil-kirâm ۞ fasy-syahru fîhi ghannanâ"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Syahrur Rabi'",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Bulan Rabi'ul Awwal telah datang kepada kami, ia datang menyapa kami dengan kebahagiaan. Di dalamnya Rasulullah datang kepada kami, di dalamnya kekasih Allah datang kepada kami.",
+        "2": "Dengan agama yang benar ia datang kepada kami.",
+        "3": "Bulan yang di dalamnya sang Rasul datang, Al-Hasyimi sang pintu sampainya. Dengan kedatangannya kami meraih penerimaan — Maha Suci Dzat yang telah memberi kami.",
+        "4": "Bulan yang di dalamnya kami meraih petunjuk, dan dengannya kebinasaan sirna dari kami. Dengan kedatangannya ketika ia muncul, dari segala musibah Dia menyelamatkan kami.",
+        "5": "Ya Rabb, bershalawatlah, wahai As-Salam, atas Nabi penghapus kegelapan. Dan atas keluarga serta para sahabat yang mulia — karena bulan ini di dalamnya ia telah menyenandungkan kami."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

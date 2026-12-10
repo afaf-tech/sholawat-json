@@ -1,0 +1,57 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "نَمْدَحُ الْهَادِيْ",
+  "latin": "Namdahul Hadi",
+  "text": {
+    "1": {
+      "arabic": "نَمْدَحُ الْهَادِيْ مُحَمَّدْ ۞ مَعْدِنَ الْإِحْسَانْ — حُبُّهُ فَرْضٌ عَلَيْنَا ۞ يَاذَوِى الْعِرْفَانْ",
+      "latin": "namdaḫul-hâdî muḫammad ۞ ma‘dinal-iḫsân — ḫubbuhu fardlun ‘alainâ ۞ yâdzawil-‘irfân"
+    },
+    "2": {
+      "arabic": "كُلُّ مَنْ قَدْ هَامَ فِيْهِ ۞ يَجْتَنِى الرِّضْوَانْ — يَاهَنَائِيْ فِي هَوَاهُ ۞ إِنَّنِيْ نِشْوَانْ",
+      "latin": "kullu man qad hâma fîhi ۞ yajtanir-ridlwân — yâhanâ’î fî hawâhu ۞ innanî nisywân"
+    },
+    "3": {
+      "arabic": "كَيْفَ لَا أَهْوٰى جَمِيْلًا ۞ خُلُقُهُ الْقُرْآنْ — جَدَّدَ الْاَعْيَادَ فِيْنَا ۞ مَوْلِدُ الْعَدْنَانْ",
+      "latin": "kaifa lâ ahwâ jamîlan ۞ khuluquhul-qur’ân — jaddadal-a‘yâda fînâ ۞ maulidul-‘adnân"
+    },
+    "4": {
+      "arabic": "يَا نَبِيَّ اللّٰهِ اِنِّيْ ۞ طَالِبُ الْغُفْرَانْ — مِنْ ذُنُوْبِ أَثْقَلَتْنِى ۞ اِنْ دَنَا الْمِيْزَانْ",
+      "latin": "yâ nabiyyallâhi innî ۞ thâlibul-ghufrân — min dzunûbi atsqalatnî ۞ in danal-mîzân"
+    },
+    "5": {
+      "arabic": "نَرْتَجِيْ رَحْمَاكَ عِنْدَ ۞ الْمَلِكِ الدَّيَّانْ — إِنَّنِى أَرْجُوْكَ فَارْحَمْ ۞ قَلْبِيَ الْوَلْهَانْ",
+      "latin": "nartajî raḫmâka ‘inda ۞ al-malikid-dayyân — innanî arjûka farḫam ۞ qalbiyal-walhân"
+    },
+    "6": {
+      "arabic": "كُنْ شَفِيْعِى يَوْمَ حَشْرِى ۞ مِنْ لَظَى النِّيْرَانْ x ٤",
+      "latin": "kun syafî‘î yauma ḫasyrî ۞ min ladhan-nîrân 4x"
+    },
+    "7": {
+      "arabic": "سَادَاتِى صَلُّوْا عَلٰى مَنْ ۞ خَصَّهُ الرَّحْمٰنْ — بِالْمَزَايَا وَالْعَطَايَا ۞ سَائِرَ الْاَزْمَانْ",
+      "latin": "sâdâtî shallû ‘alâ man ۞ khashshahur-raḫmân — bil-mazâyâ wal-‘athâyâ ۞ sâ’iral-azmân"
+    },
+    "8": {
+      "arabic": "رَبَّنَا صَلِّ عَلٰى ۞ هَادِيْنَا لِلْجِنَانْ",
+      "latin": "rabbanâ shalli ‘alâ ۞ hâdînâ lil-jinân"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Namdahul Hadi",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Kami memuji sang pemberi petunjuk Muhammad, tambang kebaikan. Mencintainya adalah kewajiban atas kami, wahai para ahli makrifat.",
+        "2": "Setiap orang yang tergila-gila karenanya akan memetik keridhaan. Alangkah bahagianya aku dalam cintanya — sesungguhnya aku terpesona.",
+        "3": "Bagaimana aku tidak mencintai orang yang indah, akhlaknya adalah Al-Quran. Maulid keturunan Adnan telah memperbarui hari-hari raya kami.",
+        "4": "Wahai Nabi Allah, sesungguhnya aku memohon ampunan, dari dosa-dosa yang membebani aku jika tiba hari timbangan.",
+        "5": "Kami mengharapkan rahmatmu di sisi Raja Yang Maha Membalas. Sesungguhnya aku mengharapkanmu, maka kasihanilah hatiku yang dilanda rindu.",
+        "6": "Jadilah pemberi syafaatku di hari kebangkitanku dari nyala api neraka (×4).",
+        "7": "Wahai para junjunganku, bershalawatlah atas orang yang dikhususkan oleh Ar-Rahman, dengan berbagai keistimewaan dan anugerah sepanjang segala zaman.",
+        "8": "Ya Rabb kami, bershalawatlah atas pemberi petunjuk kami menuju surga."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

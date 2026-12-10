@@ -1,0 +1,47 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "مَوْلِدَ الْهَادِيْ",
+  "latin": "Maulidal Hadi Salama",
+  "text": {
+    "1": {
+      "arabic": "مَوْلِدَ الْهَادِيْ سَلَامَا ۞ أَنْتَ لِلْاَجْيَالِ عِيْدْ — نُوْرُكَ الْعَالِيْ تَسَامَى ۞ مِنْ حِمَى الْبَيْتِ الْمَجِيْدْ",
+      "latin": "maulidal-hâdî salâmâ ۞ anta lil-ajyâli ‘îd — nûrukal-‘âlî tasâmâ ۞ min ḫimal-baitil-majîd"
+    },
+    "2": {
+      "arabic": "يَوْمَ شَرَّفْتَ الْبَرَايَا ۞ كَبَّرَتْ أَرْضَ الْوُجُوْدْ — عِنْدَمَا نَادَ الْمُنَادِى ۞ جَاءَ شَمْسُ الْعَالَمِيْنَ",
+      "latin": "yauma syarraftal-barâyâ ۞ kabbarat ardlal-wujûd — ‘indamâ nâdal-munâdî ۞ jâ’a syamsul-‘âlamîna"
+    },
+    "3": {
+      "arabic": "وَازْدَهَتْ بَيْنَ الْبِلَادْ ۞ طَلْعَةُ الْهَادِى الْأَمِيْنْ — رَدَّدَ الْكَوْنُ الْاَغَانِى ۞ بِاسْمِهِ فِيْ كُلِّ عِيْدْ",
+      "latin": "wazdahat bainal-bilâd ۞ thal‘atul-hâdil-amîn — raddadal-kaunul-aghânî ۞ bismihi fî kulli ‘îd"
+    },
+    "4": {
+      "arabic": "هَلْ رَاَيْتُمْ يَا عِبَادُ ۞ مُنْقِذُ الْكَوْنِ الْعَظِيْمِ — حَوْلَهُ الْاَمْلَاكُ جَيْشٌ ۞ تَحْرُسُ الْبَدْرَ الْيَتِيْمْ",
+      "latin": "hal râytum yâ ‘ibâdu ۞ munqidzul-kaunil-‘adhîmi — ḫaulahul-amlâku jaisyun ۞ taḫrusul-badral-yatîm"
+    },
+    "5": {
+      "arabic": "مِنْ سَنَاءِ الْبَيْتِ نُوْرٌ ۞ مُشْرِقٌ عَمَّ الْوُجُوْدْ — اُنْظُرُوْا بَيْنَ الْجِبَالْ ۞ نَاشِئًا يَرْعَى الْغَنَمْ",
+      "latin": "min sanâ’il-baiti nûrun ۞ musyriqun ‘ammal-wujûd — undhurû bainal-jibâl ۞ nâsyi’an yar‘al-ghanam"
+    },
+    "6": {
+      "arabic": "وَاشْهَدُوْهُ فِي الْمَعَالِى ۞ كَوْكَبًا يَرْعَى الْأُمَمْ — يَبْتَغِى بُشْرَى هُدَاهُ ۞ كُلُّ دَانٍ أَوْ بَعِيْدْ",
+      "latin": "wasyhadûhu fil-ma‘âlî ۞ kaukaban yar‘al-umam — yabtaghî busyrâ hudâhu ۞ kullu dânin au ba‘îd"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Maulidal Hadi Salama",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Selamat atas Maulid sang pemberi petunjuk, engkau adalah hari raya bagi generasi-generasi. Cahayamu yang tinggi menjulang dari perlindungan rumah yang mulia.",
+        "2": "Di hari engkau memuliakan seluruh makhluk, bumi keberadaan pun bertakbir. Ketika sang penyeru berseru: telah datang matahari seluruh alam.",
+        "3": "Dan di antara negeri-negeri pun bersemilah kemunculan sang pemberi petunjuk yang terpercaya. Alam semesta pun mengulang-ulang nyanyian dengan namanya di setiap hari raya.",
+        "4": "Pernahkah kalian melihat, wahai para hamba, penyelamat alam semesta yang agung? Di sekelilingnya para malaikat bagaikan pasukan menjaga purnama yang yatim.",
+        "5": "Dari cahaya kemuliaan rumah, cahaya bersinar meliputi seluruh wujud. Lihatlah di antara gunung-gunung, seorang yang tumbuh menggembalakan domba.",
+        "6": "Dan saksikanlah ia dalam kemuliaan-kemuliaan, sebagai bintang yang menggembalakan umat-umat. Setiap yang dekat maupun yang jauh mendambakan kabar gembira petunjuknya."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

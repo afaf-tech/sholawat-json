@@ -1,0 +1,32 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "أَشْرَقَتْ أَنْوَارْ مُحَمَّدْ",
+  "latin": "Asyraqat Anwaru Muhammad",
+  "text": {
+    "1": {
+      "arabic": "أَشْرَقَتْ أَنْوَارْ مُحَمَّدْ ۞ عِنْدَ مَا هَلَّ الرَّبِيْعْ — يَا لَهُ مَوْلُوْدْ مُمَجَّدْ ۞ صَانَهُ اللّٰهُ السَّمِيْعْ",
+      "latin": "asyraqat anwâr muḫammad ۞ ‘inda mâ hallar-rabî‘ — yâ lahu maulûd mumajjad ۞ shânahullâhus-samî‘"
+    },
+    "2": {
+      "arabic": "لَيْلَةَ الْإِثْنَيْنِ وَضَعَتْ ۞ آمِنَةْ خَيْرَ الْأَنَامْ — مَعَ طُلُوْعِ الْفَجْرِ سَمِعَتْ ۞ أَنَّهُ وُلِدَ الشَّفِيْعْ",
+      "latin": "lailatal-itsnaini wadla‘at ۞ âminah khairal-anâm — ma‘a thulû‘il-fajri sami‘at ۞ annahu wulidasy-syafî‘"
+    },
+    "3": {
+      "arabic": "وَالنَّوٰى اِيْوَانُ كِسْرٰى ۞ وَالنَّوٰى عَنَّا الظَّلَامْ",
+      "latin": "wan-nawâ îwânu kisrâ ۞ wan-nawâ ‘annadh-dhalâm"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Asyraqat Anwaru Muhammad",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Cahaya-cahaya Muhammad bersinar ketika Rabi'ul Awwal tiba. Alangkah mulianya bayi yang diagungkan — dijaga oleh Allah Yang Maha Mendengar.",
+        "2": "Pada malam Senin, Aminah melahirkan sebaik-baik makhluk. Bersamaan dengan terbitnya fajar, ia pun mendengar bahwa sang pemberi syafaat telah lahir.",
+        "3": "Dan singgasana Kisra pun terbelah, dan kegelapan pun sirna dari kami."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

@@ -1,0 +1,47 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "طَلَعَ الْبَدْرُ عَلَيْنَا",
+  "latin": "Thala'al Badru Marhaban ya Musthafana",
+  "text": {
+    "1": {
+      "arabic": "طَلَعَ الْبَدْرُ عَلَيْنَا ۞ مِنْ ثَنِيَّاتِ الْوَدَاعْ — وَجَبَ الشُّكْرُ عَلَيْنَا ۞ مَا دَعَا لِلّٰهِ دَاعْ",
+      "latin": "thala‘al-badru ‘alainâ ۞ min tsaniyyâtil-wadâ‘ — wajabasy-syukru ‘alainâ ۞ mâ da‘â lillâhi dâ‘"
+    },
+    "2": {
+      "arabic": "مَرْحَبًا يَا مُصْطَفَانَا ۞ نُوْرُكَ الْبَاهِيْ أَضَاءْ — رَغْمَ أَنْفِ الْمُلْحِدِيْنَ ۞ فَيْمُهُ عَمَّ الْبِقَاعْ",
+      "latin": "marḫaban yâ mushthafânâ ۞ nûrukal-bâhî adlâ’ — raghma anfil-mulḫidîna ۞ faimuhu ‘ammal-biqâ‘"
+    },
+    "3": {
+      "arabic": "يَا إِمَامَ الْاَوْلِيَآءِ ۞ يَاخِتَامَ الْأَنْبِيَآءِ — رَحْمَةً أُرْسِلْتَ طٰهَ ۞ مُنْقِذًا بَعْدَ الضَّيَآءِ",
+      "latin": "yâ imâmal-auliyâ’i ۞ yâkhitâmal-anbiyâ’i — raḫmatan ursilta thâha ۞ munqidzan ba‘dadl-dlayâ’i"
+    },
+    "4": {
+      "arabic": "أَشْرَقَتْ شَمْسُ الْكَمَالِ ۞ بِكَ يَا بَاهِى الْجَمَالْ — جَلَّ مَنْ سَوَّاكَ حَقًّا ۞ دَائِمًا لِلْخَيْرِ سَاعْ",
+      "latin": "asyraqat syamsul-kamâli ۞ bika yâ bâhil-jamâl — jalla man sawwâka ḫaqqan ۞ dâ’iman lil-khairi sâ‘"
+    },
+    "5": {
+      "arabic": "صَفْوَةُ الْبَارِيْ مُحَمَّدْ ۞ دُرَّةٌ لِلْكَائِنَاتْ — مَدْحُهُ بَلْسَمْ لِرُوْحِيْ ۞ وَلَهُ بَطْرُ السَّمَاعْ",
+      "latin": "shafwatul-bârî muḫammad ۞ durratun lil-kâ’inât — madḫuhu balsam lirûḫî ۞ walahu bathrus-samâ‘"
+    },
+    "6": {
+      "arabic": "صَلَوَاتُ اللّٰهِ تُهْدٰى ۞ لَكَ مِنِّيْ وَالسَّلَامْ — يَا أَبَ الزَّهْرَاءِ يَا مَنْ ۞ دَائِمًا دُوْنَ انْقِطَاعْ",
+      "latin": "shalawâtullâhi tuhdâ ۞ laka minnî was-salâm — yâ abaz-zahrâ’i yâ man ۞ dâ’iman dûna anqithâ‘"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Thala'al Badru Marhaban ya Musthafana",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Purnama telah terbit menyinari kami dari Tsaniyyatil Wada'. Syukur wajib atas kami selama ada penyeru yang menyeru kepada Allah.",
+        "2": "Selamat datang, wahai Al-Musthafa kami — cahayamu yang memesona telah menyinari. Meski benci orang-orang atheis — kemuliaannya meliputi seluruh penjuru.",
+        "3": "Wahai imam para wali, wahai penutup para nabi. Engkau diutus sebagai rahmat, wahai Thaha — sebagai penyelamat setelah kegelapan.",
+        "4": "Matahari kesempurnaan telah terbit, berkat kehadiranmu, wahai insan yang indah rupawan. Mahasempurna Dzat yang telah membentukmu sebagai sosok yang senantiasa berupaya dalam kebaikan.",
+        "5": "Pilihan Sang Pencipta, Muhammad — mutiara bagi seluruh alam semesta. Pujiannya adalah balsam bagi jiwaku, dan baginya terbukalah pendengaran.",
+        "6": "Shalawat Allah dipersembahkan kepadamu dariku beserta salam. Wahai ayah Az-Zahra, wahai orang yang senantiasa tanpa henti."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}
