@@ -1,0 +1,32 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "يٰا رَسُوْلَ اللّٰهِ",
+  "latin": "Ya Rasulallah ya Man Fadhluhu Sami",
+  "text": {
+    "1": {
+      "arabic": "يَا رَسُوْلَ اللّٰهِ يَا مَنْ ۞ فَضْلُهُ سَامِى سَامَا — أَنْتَ خَطْبُ الرُّسْلِ حَقًّا ۞ فِيْكَ وَجْدِى قَدْ نَمَا",
+      "latin": "yâ rasûlallâhi yâ man ۞ fadlluhu sâmî sâmâ — anta khathbur-rusli ḫaqqan ۞ fîka wajdî qad namâ"
+    },
+    "2": {
+      "arabic": "يَا ابْنَ عَبْدِ اللّٰهِ الْاَمَانْ ۞ يَا سَيِّدْ وَلَدْ عَدْنَانْ — اَلْأَمَانْ الْاَمَانْ ۞ يَاطٰهَ الْاَمَانْ",
+      "latin": "yâ abna ‘abdillâhil-amân ۞ yâ sayyid walad ‘adnân — al-amânil-amân ۞ yâthâhal-amân"
+    },
+    "3": {
+      "arabic": "خَصَّكَ اللّٰهْ بِالتَّحِيَّةْ ۞ وَعَلَيْكَ سَلَامَا",
+      "latin": "khashshakallâh bit-taḫiyyah ۞ wa‘alaika salâmâ"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Ya Rasulallah ya Man Fadhluhu Sami",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Wahai Rasulullah, wahai orang yang karunianya menjulang setinggi-tingginya. Engkau sungguh pemimpin agung para rasul, dan kerinduanku kepadamu terus bertumbuh.",
+        "2": "Wahai putra Abdullah, aman — wahai junjungan keturunan Adnan, aman, aman — wahai Thaha, aman.",
+        "3": "Allah telah mengkhususkan dirimu dengan penghormatan, dan salam atasmu."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

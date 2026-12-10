@@ -1,0 +1,37 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "عَيْنُ الْعُيُوْنِ مُحَمَّدْ",
+  "latin": "'Ainul 'Uyuni Muhammad",
+  "text": {
+    "1": {
+      "arabic": "عَيْنُ الْعُيُوْنِ مُحَمَّدٌ ۞ بَابُ الْإِلٰهِ الْاَوْحَدُ — صَلُّوْا عَلَيْهِ وَرَدِّدُوْا ۞ تَجِدُوْا الْهَنَا وَتَسْعَدُوْ",
+      "latin": "‘ainul-‘uyûni muḫammadun ۞ bâbul-ilâhil-auḫadu — shallû ‘alaihi waraddidû ۞ tajidul-hanâ watas‘adû"
+    },
+    "2": {
+      "arabic": "بَابُ الرَّجَا فِيْهِ النَّجَا ۞ مَاخَابَ مَنْ فِيْهِ اِلْتَجَا — فَابْسُطْ لَهُ كَفَّ الرَّجَا ۞ فَهُوَ الْحَبِيْبُ مُحَمَّدْ",
+      "latin": "bâbur-rajâ fîhin-najâ ۞ mâkhâba man fîhi iltajâ — fabsuth lahu kaffar-rajâ ۞ fahuwal-ḫabîbu muḫammad"
+    },
+    "3": {
+      "arabic": "مَنْ يَهْوٰى طٰهَ الْمُصْطَفٰى ۞ مِنْ كُلِّ هَمٍّ يُكْتَفٰى — وَمَدِيْحُهُ فِيْهِ الشِّفَا ۞ وَمَقَامُهُ لَا يُجْحَدُ",
+      "latin": "man yahwâ thâhal-mushthafâ ۞ min kulli hammin yuktafâ — wamadîḫuhu fîhisy-syifâ ۞ wamaqâmuhu lâ yujḫadu"
+    },
+    "4": {
+      "arabic": "صَلَّى عَلَيْهِ اللّٰهُ مَا ۞ بَدْرُ السَّمَا تَبَسَّمَا — وَالْاٰلِ مَا غَيْثُ هَمَا ۞ وَتَلَا الْمَدِيْح مُنْشِدُ",
+      "latin": "shallâ ‘alaihillâhu mâ ۞ badrus-samâ tabassamâ — wal-âli mâ ghaitsu hamâ ۞ watalal-madîḫ munsyidu"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "'Ainul 'Uyuni Muhammad",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Inti dari segala mata adalah Muhammad, pintu Ilahi Yang Maha Esa. Bershalawatlah atasnya dan ulangi terus, niscaya kalian menemukan kebahagiaan dan menjadi beruntung.",
+        "2": "Pintu harapan yang di dalamnya terdapat keselamatan — tidak pernah kecewa orang yang berlindung kepadanya. Maka ulurkan kepadanya telapak harapan, karena dialah sang kekasih Muhammad.",
+        "3": "Siapa yang mencintai Thaha Al-Musthafa, dari segala kesusahan ia akan tercukupi. Dan pujiannya di dalamnya terdapat penyembuhan, dan kedudukannya tidak dapat diingkari.",
+        "4": "Semoga Allah bershalawat atasnya selama purnama langit tersenyum, dan atas keluarga selama hujan mengalir, dan sang penyanyi melantunkan pujian."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

@@ -1,0 +1,42 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "صَلُّوْا عَلَيْهِ",
+  "latin": "Shallu 'Alaihi wa Sallimu Taslima",
+  "text": {
+    "1": {
+      "arabic": "صَلُّوْا عَلَيْهِ وَسَلِّمُوْا تَسْلِيْمًا ۞ حَتَّى تَنَالُوْا جَنَّةً وَنَعِيْمًا — اَللّٰهُ يَجْزِيْ مَنْ يُصَلِّيْ مَرَّةً ۞ عَشْرَا وَيُسْكِنُ فِي الْجِنَانِ مُقِيْمًا",
+      "latin": "shallû ‘alaihi wasallimû taslîman ۞ ḫattâ tanâlû jannatan wana‘îman — allâhu yajzî man yushallî marratan ۞ ‘asyrâ wayuskinu fil-jinâni muqîman"
+    },
+    "2": {
+      "arabic": "اَعْلَيْتَ مَنْ رَكِبَ الْبُرَاقَ عَتِيْمًا ۞ وَتَلَاهُ جِبْرِيْلُ الْأَمِيْنَ نَدِيْمًا — حَتَّى سَمَا فَوْقَ السَّمَاءِ قُدُوْمًا ۞ دَنٰى وَكَلَّمَ رَبُّهُ تَكْلِيْمًا",
+      "latin": "a‘laita man rakibal-burâqa ‘atîman ۞ watalâhu jibrîlul-amîna nadîman — ḫattâ samâ fauqas-samâ’i qudûman ۞ danâ wakallama rabbuhu taklîman"
+    },
+    "3": {
+      "arabic": "وَمَنْ خُصَّ بِالنُّبُوَّةِ أَوَّلًا ۞ وَاَبُوْهُ اٰدَمْ طِيْنَةُ لَمْ يُكْمَلَا — فَمَنِ الَّذِيْ نَالَ الْعُلَا حَتَّى عَلَا ۞ شَرَفًا وَحَازَ الْفَخْرَ وَالتَّفْخِيْمَا",
+      "latin": "waman khushsha bin-nubuwwati awwalan ۞ wâbûhu âdam thînatu lam yukmalâ — famanil-ladzî nâlal-‘ulâ ḫattâ ‘alâ ۞ syarafan waḫâzal-fakhra wat-tafkhîmâ"
+    },
+    "4": {
+      "arabic": "ذَاكَ ابْنُ آمِنَةَ الْبَشِيْرُ الْمُنْذِرُ ۞ اَلصَّادِقُ الْمُزَّمِّلُ وَالْمُدَّثِّرْ — اَلسَّابِقُ الْمُتَقَدِّمُ الْمُتَأَخِّرْ ۞ حَاوِى الْفَخْرَ اٰخِرًا وَقَدِيْمًا",
+      "latin": "dzâka abnu âminatal-basyîrul-mundziru ۞ ash-shâdiqul-muzzammilu wal-muddatstsir — as-sâbiqul-mutaqaddimul-muta’akhkhir ۞ ḫâwil-fakhra âkhiran waqadîman"
+    },
+    "5": {
+      "arabic": "مِنِّى السَّلَامْ عَلَيْكَ مَا هَبَّ الصَّبَا ۞ تَعَانَقَتْ عَذَابَاتِ بَانَاتِ الرَّبَا — وَتَنَاوَحَتْ وَرَقُ الْحَمَائِمِ فِي الرَّبَا ۞ وَاَضَاءَ نُوْرُكَ فِي السَّمَاءِ نُجُوْمًا",
+      "latin": "minnis-salâm ‘alaika mâ habbash-shabâ ۞ ta‘ânaqat ‘adzâbâti bânâtir-rabâ — watanâwaḫat waraqul-ḫamâ’imi fir-rabâ ۞ wâdlâ’a nûruka fis-samâ’i nujûman"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Shallu 'Alaihi wa Sallimu Taslima",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Bershalawatlah atasnya dan bersalamlah dengan sepenuh salam, hingga kalian meraih surga dan kenikmatan. Allah membalas orang yang bershalawat satu kali dengan sepuluh, dan ia menetap tinggal di surga.",
+        "2": "Engkau telah meninggikan orang yang menunggangi Buraq di kegelapan malam, dan Jibril Al-Amin pun mengikutinya sebagai teman. Hingga ia meninggi di atas langit dalam kedatangan, mendekat dan Tuhannya berbicara kepadanya dengan sebenar-benarnya.",
+        "3": "Dan dialah yang dikhususkan dengan kenabian yang pertama, sementara ayahnya Adam masih berupa tanah yang belum sempurna. Maka siapakah yang meraih ketinggian hingga ia meninggi, dengan kemuliaan dan meraih kebanggaan serta keagungan?",
+        "4": "Dialah putra Aminah, sang pembawa kabar gembira lagi pemberi peringatan, yang jujur, Al-Muzzammil, dan Al-Muddatstsir. Yang terdahulu, yang terdepan, yang terakhir — yang menghimpun kebanggaan di akhir zaman maupun sejak dahulu.",
+        "5": "Dariku salam atasmu selama angin timur berhembus, batang-batang pohon di bukit saling berpelukan dalam keindahan, dan merpati-merpati berdendang di perbukitan, dan cahayamu bersinar di langit bagaikan bintang-bintang."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

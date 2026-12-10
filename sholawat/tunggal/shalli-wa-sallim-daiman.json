@@ -1,0 +1,52 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "صَلِّ وَسَلِّمْ دَائِمًا",
+  "latin": "Shalli wa Sallim Da'iman",
+  "text": {
+    "1": {
+      "arabic": "صَلِّ وَسَلِّمْ دَائِمًا عَلَى احْمَدَا ۞ وَالْآلِ وَالْأَصْحَابِ مَنْ قَدْ وَحَّدَا",
+      "latin": "shalli wasallim dâ’iman ‘alâ aḫmadâ ۞ wal-âli wal-ashḫâbi man qad waḫḫadâ"
+    },
+    "2": {
+      "arabic": "أَحْمَدَ الْمُصْطَفٰى ذَوَا السَّمَاحَةْ ۞ مُنْقِذُ مَنْ لِذَنْبِهِ نَدَامَةْ",
+      "latin": "aḫmadal-mushthafâ dzawas-samâḫah ۞ munqidzu man lidzanbihi nadâmah"
+    },
+    "3": {
+      "arabic": "بِهِ أَرْجُوْ الرِّضَا وَقَبُوْلَ التَّوْبَةْ",
+      "latin": "bihi arjur-ridlâ waqabûlat-taubah"
+    },
+    "4": {
+      "arabic": "تَوَسَّلْنَا بِجَاهِكْ يَاطَيْبَةْ ۞ فِيْ نَيْلِ عَدَدِ الْمُنَايَا الطَّيِّبَةْ",
+      "latin": "tawassalnâ bijâhik yâthaibah ۞ fî naili ‘adadil-munâyath-thayyibah"
+    },
+    "5": {
+      "arabic": "وَالْاَلِ وَالْأَصْحَابِ وَالذُّرِّيَّةْ",
+      "latin": "wal-ali wal-ashḫâbi wadz-dzurriyyah"
+    },
+    "6": {
+      "arabic": "تَقَبَّلْ يَا أَللّٰهُ فِيْنَا شَفَاعَتَهْ ۞ عَنْ كُرْبِ دِيْنِنَا وَأَمْرِ الْعَاجِلَةْ",
+      "latin": "taqabbal yâ allâhu fînâ syafâ‘atah ۞ ‘an kurbi dîninâ wa’amril-‘âjilah"
+    },
+    "7": {
+      "arabic": "بِجَاهِ الْمُصْطَفٰى صَاحِبِ الشَّفَاعَةْ",
+      "latin": "bijâhil-mushthafâ shâḫibisy-syafâ‘ah"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Shalli wa Sallim Da'iman",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Bershalawat dan bersalamlah senantiasa atas Ahmad, dan atas keluarga serta para sahabat yang telah bertauhid.",
+        "2": "Ahmad Al-Musthafa, pemilik kemurahan, penyelamat orang yang menyesal atas dosanya.",
+        "3": "Dengannya aku mengharapkan ridha dan diterimanya tobat.",
+        "4": "Kami bertawasul dengan kedudukanmu, wahai Thaibah, dalam meraih segala harapan yang baik.",
+        "5": "Dan atas keluarga, para sahabat, dan keturunan.",
+        "6": "Terimalah, ya Allah, syafaatnya di antara kami, dari kesusahan agama kami dan urusan dunia yang cepat berlalu.",
+        "7": "Dengan kemuliaan Al-Musthafa pemilik syafaat."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

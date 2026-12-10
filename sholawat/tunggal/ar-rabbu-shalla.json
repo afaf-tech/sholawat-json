@@ -1,0 +1,42 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "اَلرَّبُّ صَلّٰى",
+  "latin": "Ar-Rabbu Shalla",
+  "text": {
+    "1": {
+      "arabic": "اَلرَّبُّ صَلّٰى دَآئِمًا وَسَلَّمَ يَا أَللّٰهْ ۞ عَلَى الْمُكَرَّمُ شَيْ لِلّٰهْ — مَا زَمْزَمَ الْحَادِيْ وَمَا تَرَنَّمْ يَا أَللّٰهُ ۞ فِيْ اللَّيْلِ الْأَظْلَمْ شَيْ لِلّٰهْ",
+      "latin": "ar-rabbu shallâ dâ’iman wasallama yâ allâh ۞ ‘alal-mukarramu syai lillâh — mâ zamzamal-ḫâdî wamâ tarannam yâ allâhu ۞ fil-lailil-adhlam syai lillâh"
+    },
+    "2": {
+      "arabic": "يَا أَللّٰهْ بِدَرَّةْ مِنْ مَحَبَّةِ اللّٰهْ يَا أَللّٰهْ ۞ تُحْيِيْ فُؤَادِيْ شَيْ لِلّٰهْ — وَلَا أَرَبْ مِنْ بَعْدِهَا سِوَى اللّٰهْ يَا أَللّٰهْ ۞ مِنْ خَيْرِ زَادِ شَيْ لِلّٰهْ",
+      "latin": "yâ allâh bidarrah min maḫabbatillâh yâ allâh ۞ tuḫyî fu’âdî syai lillâh — walâ arab min ba‘dihâ siwallâh yâ allâh ۞ min khairi zâdi syai lillâh"
+    },
+    "3": {
+      "arabic": "الْوَاحِدِ الْمَعْبُوْدِ رَبِّ الْأَرْبَابْ يَا أَللّٰهْ ۞ يَا خَيْرَ وَالِيْ شَيْ لِلّٰهْ — عَلَى الْبِسَاطِ الْعِلْمِ وَالْعِبَادَةْ يَا أَللّٰهْ ۞ فَهُوَ مُرَادِ شَيْ لِلّٰهْ",
+      "latin": "al-wâḫidil-ma‘bûdi rabbil-arbâb yâ allâh ۞ yâ khaira wâlî syai lillâh — ‘alal-bisâthil-‘ilmi wal-‘ibâdah yâ allâh ۞ fahuwa murâdi syai lillâh"
+    },
+    "4": {
+      "arabic": "وَالْغَيْبُ عِنْدِيْ صَارَ كَالشَّهَادَةْ يَا أَللّٰهْ ۞ عَالِمْ بِحَالِ شَيْ لِلّٰهْ — صَلَّى عَلَيْهِ اللّٰهُ مَا تَشَعْشَعْ يَا أَللّٰهْ ۞ نُوْرُ الْعِبَادِ شَيْ لِلّٰهْ",
+      "latin": "wal-ghaibu ‘indî shâra kasy-syahâdah yâ allâh ۞ ‘âlim biḫâli syai lillâh — shallâ ‘alaihillâhu mâ tasya‘sya‘ yâ allâh ۞ nûrul-‘ibâdi syai lillâh"
+    },
+    "5": {
+      "arabic": "فَجْرُ وَمَا سَالَتْ عُيُوْنُ الْأَشْعَابْ يَا أَللّٰهْ ۞ أَلْبَابِ فَاقْرَعْ شَيْ لِلّٰهْ",
+      "latin": "fajru wamâ sâlat ‘uyûnul-asy‘âb yâ allâh ۞ albâbi faqra‘ syai lillâh"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Ar-Rabbu Shalla",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Tuhan senantiasa bershalawat dan bersalam, ya Allah, atas orang yang dimuliakan — syai lillah. Selama sang penuntun berdendang dan bersenandung, ya Allah, di malam yang paling gelap — syai lillah.",
+        "2": "Ya Allah, dengan tetes dari cinta Allah, ya Allah, yang menghidupkan hatiku — syai lillah. Dan tiada harapan setelah ini selain Allah, ya Allah, dari sebaik-baik bekal — syai lillah.",
+        "3": "Yang Maha Esa yang disembah, Tuhan segala tuhan, ya Allah, wahai sebaik-baik Wali — syai lillah. Di hamparan ilmu dan ibadah, ya Allah, maka itulah harapanku — syai lillah.",
+        "4": "Dan yang ghaib bagiku telah menjadi seperti yang nyata, ya Allah, Yang Maha Mengetahui keadaanku — syai lillah. Allah bershalawat atasnya selama bersinar, ya Allah, cahaya para hamba — syai lillah.",
+        "5": "Fajar dan selama mata sungai-sungai mengalir, ya Allah, ketuklah pintu-pintu — syai lillah."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

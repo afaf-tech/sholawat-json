@@ -1,0 +1,42 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "يٰا عَاشِقِيْنَ مُحَمَّدًا",
+  "latin": "Ya 'Asyiqina Muhammadan",
+  "text": {
+    "1": {
+      "arabic": "يَا عَاشِقِيْنَ مُحَمَّدًا وَآلِهِ ۞ يَاهَائِمِيْنَ شَوْقًا اِلٰى قُرْبِهِ — صَلُّوْا عَلَيْهِ - صَلُّوْا عَلَيْهِ ۞ صَلُّوْا عَلٰى نُوْرِ الْهُدٰى وَآلِهِ",
+      "latin": "yâ ‘âsyiqîna muḫammadan wâlihi ۞ yâhâ’imîna syauqan ilâ qurbihi — shallû ‘alaihi - shallû ‘alaihi ۞ shallû ‘alâ nûril-hudâ wâlihi"
+    },
+    "2": {
+      "arabic": "الْقَلْبُ هَامْ - الْقَلْبُ هَامْ ۞ بِحُبِّهِ وَهْوَ الْمَرَامْ",
+      "latin": "al-qalbu hâm - al-qalbu hâm ۞ biḫubbihi wahwal-marâm"
+    },
+    "3": {
+      "arabic": "رَسُوْلُ رَبِّى لِلْاَنَامْ ۞ وَرَحْمَةً مِنْ عِنْدِهِ",
+      "latin": "rasûlu rabbî lil-anâm ۞ waraḫmatan min ‘indihi"
+    },
+    "4": {
+      "arabic": "يَا عَاشِقِيْنَ - صَلُّوْا عَلَيْهِ ۞ صَلُّوْا عَلٰى نُوْرِ الْهُدٰى وَآلِهِ",
+      "latin": "yâ ‘âsyiqîna - shallû ‘alaihi ۞ shallû ‘alâ nûril-hudâ wâlihi"
+    },
+    "5": {
+      "arabic": "يَا رَبِّ شَفِّعْهُ فِيْنَا ۞ مِنْ نَهْرِ الْكَوْثَرِ اِسْقِنَا — وَارْضَ عَلَيْنَا اُوْ هَنِّيْنَا ۞ بِالْجَنَّةْ اجْمَعْنَا لِقُرْبِهِ",
+      "latin": "yâ rabbi syaffi‘hu fînâ ۞ min nahril-kautsari isqinâ — wardla ‘alainâ û hannînâ ۞ bil-jannah ajma‘nâ liqurbihi"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Ya 'Asyiqina Muhammadan",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Wahai orang-orang yang mencintai Muhammad dan keluarganya, Wahai orang-orang yang dilanda rindu menuju kedekatan dengannya. Bershalawatlah atasnya — bershalawatlah atasnya, Bershalawatlah atas cahaya petunjuk dan keluarganya.",
+        "2": "Hati ini tergila-gila — hati ini tergila-gila, Dalam cintanya, dan dialah tujuan.",
+        "3": "Rasul Tuhanku bagi seluruh makhluk, Dan rahmat dari sisi-Nya.",
+        "4": "Wahai orang-orang yang mencinta — bershalawatlah atasnya, Bershalawatlah atas cahaya petunjuk dan keluarganya.",
+        "5": "Ya Rabb, jadikanlah ia pemberi syafaat bagi kami, Beri kami minum dari sungai Kautsar, Dan ridhailah kami — atau gembirakanlah kami, Dengan surga, kumpulkanlah kami dalam kedekatan dengannya."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

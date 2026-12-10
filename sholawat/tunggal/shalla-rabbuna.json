@@ -1,0 +1,32 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "صَلَّى رَبُّنَا",
+  "latin": "Shalla Rabbuna",
+  "text": {
+    "1": {
+      "arabic": "صَلَّى رَبُّنَا عَلَى النَّبِيِّ الْمُسَمَّى ۞ مَنْ اُنْزِلْ عَلَيْهِ طٰهَ وَيٰسٓ وَعَمَّا — مِنْ بَحْرِ الْهَوَى اغْرَفْ مَدِيْحِ الْمُسَمَّى ۞ لِيْ اُنْزِلْ عَلَيْهِ كُلَّ الطَّوَاسِيْنَ جَمَّا",
+      "latin": "shallâ rabbunâ ‘alan-nabiyyil-musammâ ۞ man unzil ‘alaihi thâha wa yâsîn wa‘ammâ — min baḫril-hawâ aghraf madîḫil-musammâ ۞ lî unzil ‘alaihi kullath-thawâsîna jammâ"
+    },
+    "2": {
+      "arabic": "وَاُنْزِلْ عَلَيْهِ كُلَّ الْحَوَامِيْمِ ذَمَّا ۞ وَاُنْزِلْ عَلَيْهِ كَلَامُ رَبِّهِ فَلَمَّا — الْقُرْاٰنُ الْعَظِيْمْ أَقْسِمْ بِاللّٰهِ قَسْمًا ۞ وَسَمَّاهُ كَرِيْمٌ مَكْنُوْنْ أَحْكَمَ عِلْمَا",
+      "latin": "wânzil ‘alaihi kullal-ḫawâmîmi dzammâ ۞ wânzil ‘alaihi kalâmu rabbihi falammâ — al-qurânul-‘adhîm aqsim billâhi qasman ۞ wasammâhu karîmun maknûn aḫkama ‘ilmâ"
+    },
+    "3": {
+      "arabic": "لَوْ كَانَ الْبُحُوْرُ جُعِلَتْ مِدَادْ تَتَمَّا ۞ هُوَ الْبَحْرُ الْمُحِيْطُ حَاوِي بِمَاكَمْ وَكَمَ — بِالْوَحْيِ اُنْزِلْ عَلَى مُحَمَّدٍ بِحِلْمَا ۞ وَسَيِّدِنَا الرَّسُوْلِ قَامَ الشَّرِيْعَةِ بِهِمَّا",
+      "latin": "lau kânal-buḫûru ju‘ilat midâd tatammâ ۞ huwal-baḫrul-muḫîthu ḫâwî bimâkam wakama — bil-waḫyi unzil ‘alâ muḫammadin biḫilmâ ۞ wasayyidinar-rasûli qâmasy-syarî‘ati bihimmâ"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Shalla Rabbuna",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Tuhan kami bershalawat atas Nabi yang bernama, yang diturunkan atasnya Thaha, Yasin, dan Amma. Dari lautan kerinduan, timbalah pujian bagi yang bernama — Agar diturunkan kepadanya semua surat Taha dan lain sebagainya.",
+        "2": "Dan diturunkan atasnya semua surah-surah Hawamim dengan pujian, dan diturunkan atasnya kalam Tuhannya — maka ketika Al-Quran yang agung, aku bersumpah demi Allah dengan sungguh-sungguh. Dan Dia menamakannya mulia lagi tersimpan, yang paling kokoh ilmunya.",
+        "3": "Seandainya lautan-lautan dijadikan tinta hingga habis — ia adalah lautan yang meliputi, menghimpun betapa banyak dan betapa banyak. Dengan wahyu ia diturunkan atas Muhammad dengan penuh kebijaksanaan. Dan junjungan kami sang Rasul menegakkan syariat dengan penuh semangat."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

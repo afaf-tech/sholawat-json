@@ -1,0 +1,42 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "يَا بَدْرَ تِمْ",
+  "latin": "Ya Badra Timmin",
+  "text": {
+    "1": {
+      "arabic": "يَا بَدْرَ تِمٍّ حَازَ كُلَّ كَمَالِ ۞ مَاذَا يُعَبِّرُ عَنْ عَلَاكَ مَقَالِى",
+      "latin": "yâ badra timmin ḫâza kulla kamâli ۞ mâdzâ yu‘abbiru ‘an ‘alâka maqâlî"
+    },
+    "2": {
+      "arabic": "أَنْتَ الَّذِيْ أَشْرَقْتَ فِيْ اُفُقِ الْعُلٰى ۞ فَمَحَوْتَ بِالْأَنْوَارِ كُلَّ ضَلَالِ",
+      "latin": "antal-ladzî asyraqta fî ufuqil-‘ulâ ۞ famaḫauta bil-anwâri kulla dlalâli"
+    },
+    "3": {
+      "arabic": "وَبِكَ اسْتَنَارَ الْكَوْنُ يَا عَلَمَ الْهُدٰى ۞ بِالنُّوْرِ وَالْإِنْعَامِ وَالْإِفْضَالِ",
+      "latin": "wabika astanâral-kaunu yâ ‘alamal-hudâ ۞ bin-nûri wal-in‘âmi wal-ifdlâli"
+    },
+    "4": {
+      "arabic": "صَلَّى عَلَيْكَ اللّٰهُ رَبِّى دَائِمًا ۞ أَبَدًا مَعَ الْإِبْكَارِ وَالْآصَالِ",
+      "latin": "shallâ ‘alaikallâhu rabbî dâ’iman ۞ abadan ma‘al-ibkâri wal-âshâli"
+    },
+    "5": {
+      "arabic": "وَعَلٰى جَمِيْعِ الْاٰلِ وَالْأَصْحَابِ مَنْ ۞ قَدْ خَصَّهُمْ رَبُّ الْعُلَا بِكَمَالِ",
+      "latin": "wa‘alâ jamî‘il-âli wal-ashḫâbi man ۞ qad khashshahum rabbul-‘ulâ bikamâli"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Ya Badra Timmin",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Wahai purnama sempurna yang meraih segala kesempurnaan, apa yang mampu diungkapkan ucapanku tentang ketinggianmu.",
+        "2": "Engkaulah yang bersinar di cakrawala kemuliaan, lalu menghapus dengan cahaya-cahayamu segala kesesatan.",
+        "3": "Dan dengan dirimu alam semesta menjadi bercahaya, wahai panji petunjuk, dengan cahaya, anugerah, dan kemurahan.",
+        "4": "Allah Tuhanku senantiasa bershalawat atasmu, selama-lamanya, di waktu pagi dan petang.",
+        "5": "Dan atas seluruh keluarga serta para sahabat, yang telah dikhususkan oleh Tuhan Yang Maha Tinggi dengan kesempurnaan."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

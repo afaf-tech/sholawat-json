@@ -1,0 +1,52 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "الصَّلَاةُ النَّهْضِيَّةُ",
+  "latin": "Shalawat Nahdliyah",
+  "text": {
+    "1": {
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ صَلَاةً تُرَغِّبُ وَتُنَشِّطُ",
+      "latin": "allâhumma shalli ‘alâ sayyidinâ muḫammadin shalâtan turaghghibu watunasysyithu"
+    },
+    "2": {
+      "arabic": "وَتُحَمِّسُ بِهَا الْجِهَادْ لِإِحْيَاءِ وَإِعْلَاءِ دِيْنِ الْإِسْلَامِ ×٢",
+      "latin": "watuḫammisu bihal-jihâd li’iḫyâ’i wa’i‘lâ’i dînil-islâmi 2x"
+    },
+    "3": {
+      "arabic": "وَإِظْهَارِ شَعَائِرِهِ عَلَى طَرِيْقَةِ جَمْعِيَّةِ نَهْضَةِ الْعُلَمَاءِ ×٢",
+      "latin": "wa’idhhâri sya‘â’irihi ‘alâ tharîqati jam‘iyyati nahdlatil-‘ulamâ’i 2x"
+    },
+    "4": {
+      "arabic": "وَعَلَى اٰلِهِ وَصَحْبِهِ وَسَلِّم",
+      "latin": "wa‘alâ âlihi washaḫbihi wasallim"
+    },
+    "5": {
+      "arabic": "اَللّٰهُ اَللّٰهُ اَللّٰهُ اَللّٰهُ",
+      "latin": "allâhullâhullâhullâhu"
+    },
+    "6": {
+      "arabic": "ثَبِّتْ وَانْصُرْ أَهْلَ جَمْعِيَّة",
+      "latin": "tsabbit wanshur ahla jam‘iyyah"
+    },
+    "7": {
+      "arabic": "جَمْعِيَّة نَهْضَةِ الْعُلَمَاءِ، لِإِعْلَاءِ كَلِمَةِ اللّٰهِ ×٢",
+      "latin": "jam‘iyyah nahdlatil-‘ulamâ’i, li’i‘lâ’i kalimatillâhi 2x"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Shalawat Nahdliyah",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Ya Allah, limpahkanlah rahmat kepada Baginda Nabi Muhammad ﷺ dengan rahmat yang membuat kami menjadi senang dan giat",
+        "2": "dan bersemangat dalam berjuang menghidupkan dan meninggikan syiar agama Islam (×2)",
+        "3": "Juga dalam menampakkan syiar-syiar Islam menurut cara Jam’iyah Nahdlatul Ulama (×2)",
+        "4": "Dan limpahkan pula rahmat dan keselamatan kepada keluarga dan para sahabat beliau",
+        "5": "Allah, Allah, Allah, Allah",
+        "6": "Teguhkanlah dan tolonglah seluruh warga Jam’iyah",
+        "7": "Jam’iyyah Nahdlatul Ulama, untuk meninggikan kalimat Allah (×2)"
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

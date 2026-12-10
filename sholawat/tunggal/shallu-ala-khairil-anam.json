@@ -1,0 +1,37 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "صَلُّوْا عَلَى خَيْرِ الْأَنَامْ",
+  "latin": "Shallu 'ala Khairil Anam",
+  "text": {
+    "1": {
+      "arabic": "صَلُّوْا عَلَى خَيْرِ الْأَنَامْ ۞ الْمُصْطَفٰى بَدْرُ التَّمَامْ — صَلُّوْا عَلَيْهِ وَسَلِّمُوْا ۞ يَشْفَعْ لَنَا يَوْمَ الزِّحَامْ",
+      "latin": "shallû ‘alâ khairil-anâm ۞ al-mushthafâ badrut-tamâm — shallû ‘alaihi wasallimû ۞ yasyfa‘ lanâ yaumaz-ziḫâm"
+    },
+    "2": {
+      "arabic": "مِنْ مَكَّةَ لَمَّا ظَهَرْ ۞ فِيْ الْمَهْدِ نَاغَاهُ الْقَمَرْ — وَافْتَخَرَتْ اٰلُ مُضَرْ ۞ بِهِ عَلَى كُلِّ الْأَنَامْ",
+      "latin": "min makkata lammâ dhahar ۞ fil-mahdi nâghâhul-qamar — waftakharat âlu mudlar ۞ bihi ‘alâ kullil-anâm"
+    },
+    "3": {
+      "arabic": "حَلِيْمَةٌ لَمَّا رَاَتْ ۞ أَنْوَارُهُ قَدْ أَشْرَقَتْ — مَالَتْ إِلَيْهِ وَعَانَقَتْ ۞ وَقَبَّلَتْ تَحْتَ اللِّثَامْ",
+      "latin": "ḫalîmatun lammâ rât ۞ anwâruhu qad asyraqat — mâlat ilaihi wa‘ânaqat ۞ waqabbalat taḫtal-litsâm"
+    },
+    "4": {
+      "arabic": "يَا رَبِّ بِالْهَادِى الْأَمِيْنْ ۞ رَسُوْلِ رَبِّ الْعَالَمِيْنْ — اِغْفِرْ ذُنُوْبَ الْحَاضِرِيْنْ ۞ وَتُبْ عَلَيْنَا بِالسَّلَامْ",
+      "latin": "yâ rabbi bil-hâdil-amîn ۞ rasûli rabbil-‘âlamîn — ighfir dzunûbal-ḫâdlirîn ۞ watub ‘alainâ bis-salâm"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Shallu 'ala Khairil Anam",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Bershalawatlah atas sebaik-baik makhluk, Al-Musthafa purnama yang sempurna. Bershalawatlah atasnya dan bersalamlah — ia akan memberi syafaat bagi kami di hari penuh sesak.",
+        "2": "Dari Makkah ketika ia muncul, di buaian purnama pun berbisik kepadanya. Dan keturunan Mudhar pun berbangga dengannya atas seluruh makhluk.",
+        "3": "Halimah ketika ia melihat cahaya-cahayanya telah bersinar, ia condong kepadanya dan memeluknya, dan menciumnya di balik penutup.",
+        "4": "Ya Rabb, demi sang pemberi petunjuk yang terpercaya, utusan Tuhan semesta alam — ampunilah dosa-dosa orang-orang yang hadir, dan terimalah tobat kami dengan keselamatan."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

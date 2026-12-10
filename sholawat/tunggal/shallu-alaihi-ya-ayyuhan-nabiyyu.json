@@ -1,0 +1,37 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "صَلُّوْا عَلَيْهِ يَا أَيُّهَا النَّبِيُّ",
+  "latin": "Shallu 'Alaihi ya Ayyuhan Nabiyyu",
+  "text": {
+    "1": {
+      "arabic": "يَا أَيُّهَا النَّبِيُّ ۞ وَالْكَوْكَبُ الدُّرِّيُّ — أَنْتَ اِمَامُ الْحَضْرَةْ ۞ سُلْطَانُهَا الْغَيْبِيُّ",
+      "latin": "yâ ayyuhan-nabiyyu ۞ wal-kaukabud-durriyyu — anta imâmul-ḫadlrah ۞ sulthânuhal-ghaibiyyu"
+    },
+    "2": {
+      "arabic": "هِمَّاتُكَ الْفَعَّالَةْ ۞ وَيَدُكَ الْهَطَّالَةْ — وَأَنْتَ لِلرِّسَالَةْ ۞ اَمِيْنُهَا الْقَوِيُّ",
+      "latin": "himmâtukal-fa‘‘âlah ۞ wayadukal-haththâlah — wa’anta lir-risâlah ۞ amînuhal-qawiyyu"
+    },
+    "3": {
+      "arabic": "بَدَتْ بِكَ الْآثَارُ ۞ وَلَأْلَأَ النَّهَارُ — وَأَنْتَ يَا مُخْتَارُ ۞ ضِمْنَ فِي الْكَائِنَاتِ",
+      "latin": "badat bikal-âtsâru ۞ wala’la’an-nahâru — wa’anta yâ mukhtâru ۞ dlimna fil-kâ’inâti"
+    },
+    "4": {
+      "arabic": "ضَاءَتْ بِكَ الْاَخْلَاقُ ۞ سَارَتْ بِكَ الْاَمْلَاكُ — لَوْلَاكَ مَا الْأَخْلَاقُ ۞ حُنْدُوْسُهَا الْمَجْلِيُّ",
+      "latin": "dlâ’at bikal-akhlâqu ۞ sârat bikal-amlâku — laulâka mal-akhlâqu ۞ ḫundûsuhal-majliyyu"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Shallu 'Alaihi ya Ayyuhan Nabiyyu",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Wahai Nabi, dan bintang yang berkilauan, engkau adalah imam hadrah, sultannya yang ghaib.",
+        "2": "Tekad-tekadmu yang penuh semangat, dan tanganmu yang senantiasa mencurahkan, dan engkau bagi risalah adalah pemegang amanah yang kuat.",
+        "3": "Dengan dirimu segala pengaruh menjadi nyata, dan siang hari pun bersinar terang. Dan engkau, wahai sang Pilihan, termasuk dalam segala yang ada.",
+        "4": "Dengan dirimu akhlak menjadi bercahaya, dan para malaikat berjalan karenamu. Seandainya bukan karena engkau, akhlak manusia akan tetap berada dalam kegelapan tanpa penerang."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

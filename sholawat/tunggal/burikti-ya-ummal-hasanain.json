@@ -1,0 +1,42 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "بُوْرِكْتِ يَا اُمَّ الْحَسَنَيْنِ",
+  "latin": "Burikti ya Ummal Hasanain",
+  "text": {
+    "1": {
+      "arabic": "بُوْرِكْتِ يَا اُمَّ الْحَسَنَيْنْ ۞ يَا فَاطِمَ الزَّهْرَا — يَا آمِنَةْ يَا اُمَّ الزَّيْنْ ۞ يَا حَامِلَ الْبُشْرٰى — وَالسِّتِّ زَيْنَبْ نُوْرُ الْعَيْنْ ۞ وَخَدِيْجَةَ الْكُبْرٰى",
+      "latin": "bûrikti yâ ummal-ḫasanain ۞ yâ fâthimaz-zahrâ — yâ âminah yâ ummaz-zain ۞ yâ ḫâmilal-busyrâ — was-sitti zainab nûrul-‘ain ۞ wakhadîjatal-kubrâ"
+    },
+    "2": {
+      "arabic": "صَلُّوْا عَلَى ابْنِ عَبْدِ اللّٰهْ ۞ مَنْ قَدْ أَتٰى بِكِتَابِ اللّٰهْ — صَلُّوْا عَلَى ابْنِ عَبْدِ اللّٰهْ ۞ مَنْ قَدْ أَتٰى بِكِتَابِ اللّٰهِ — وَمَنْ بِهِ قَدْ أَسْرٰى اللّٰهْ ۞ سُبْحَانَ مَنْ أَسْرٰى",
+      "latin": "shallû ‘alâ abni ‘abdillâh ۞ man qad atâ bikitâbillâh — shallû ‘alâ abni ‘abdillâh ۞ man qad atâ bikitâbillâhi — waman bihi qad asrallâh ۞ subḫâna man asrâ"
+    },
+    "3": {
+      "arabic": "صَلُّوْا عَلَى الصَّحْبِ الْمُخْتَارْ ۞ رَسُوْلُنَا الْاَعْظَمْ — حَيُّوْا عَلَى خَيْرِ الْأَبْرَارْ ۞ اِمَامُنَا الْاَكْرَمْ",
+      "latin": "shallû ‘alash-shaḫbil-mukhtâr ۞ rasûlunal-a‘dham — ḫayyû ‘alâ khairil-abrâr ۞ imâmunal-akram"
+    },
+    "4": {
+      "arabic": "وَعَلَى الْحُسَيْنْ نُوْرِ الْأَنْوَارْ ۞ يَسْعَدَ مَنْ سَلَّمْ",
+      "latin": "wa‘alal-ḫusain nûril-anwâr ۞ yas‘ada man sallam"
+    },
+    "5": {
+      "arabic": "يَا أَهْلَ بَيْتِ الْمُصْطَفٰى ۞ عَلَيْكُمُ السَّلَامْ — أَهْلُ الْأَمَانَةْ وَالْوَفَا ۞ وَالْخَيْرِ وَالْإِكْرَامْ — أَهْلُ الْأَمَانَةْ وَالْوَفَا ۞ وَالْخَيْرِ وَالْإِكْرَامْ",
+      "latin": "yâ ahla baitil-mushthafâ ۞ ‘alaikumus-salâm — ahlul-amânah wal-wafâ ۞ wal-khairi wal-ikrâm — ahlul-amânah wal-wafâ ۞ wal-khairi wal-ikrâm"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Burikti ya Ummal Hasanain",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Semoga engkau diberkahi, wahai ibu dua Hasan, wahai Fatimah Az-Zahra. Wahai Aminah, wahai ibu sang indah, wahai pembawa kabar gembira. Dan Sayyidah Zainab cahaya mata, dan Khadijah Al-Kubra.",
+        "2": "Bershalawatlah atas putra Abdullah, yang telah datang membawa Kitab Allah. Bershalawatlah atas putra Abdullah, yang telah datang membawa Kitab Allah, dan yang dengannya Allah memperjalankan di malam hari — Maha Suci Dzat yang memperjalankan.",
+        "3": "Bershalawatlah atas para sahabat yang terpilih — Rasul kami yang teragung. Hormatilah sebaik-baik orang-orang yang berbakti — imam kami yang paling mulia.",
+        "4": "Dan atas Al-Husain cahaya segala cahaya — berbahagialah orang yang menyampaikan salam.",
+        "5": "Wahai Ahlul Bait Al-Musthafa, atasmu salam. Ahli amanah dan kesetiaan, dan kebaikan serta kemuliaan. Ahli amanah dan kesetiaan, dan kebaikan serta kemuliaan."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

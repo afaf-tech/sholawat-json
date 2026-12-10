@@ -1,0 +1,37 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "صَلِّ ذَا الْجَلَالِ",
+  "latin": "Shalli Dzal Jalal",
+  "text": {
+    "1": {
+      "arabic": "صَلِّ ذَا الْجَلَالِ تَعْدَادَ الرِّمَالِ ۞ عَلَى الْبَدْرِ أَحْمَدْ نَبِيُّ الْكَمَالْ — وَآلٍ وَصَحْبٍ ۞ بُدُوْرُ الْجَمَالِ",
+      "latin": "shalli dzal-jalâli ta‘dâdar-rimâli ۞ ‘alal-badri aḫmad nabiyyul-kamâl — wâlin washaḫbin ۞ budûrul-jamâli"
+    },
+    "2": {
+      "arabic": "رِضَاكَ نَعِيْمِيْ يَا فَاكَ جَحِيْمِيْ ۞ يَا شَافِيْ سَقِيْمِيْ سَدَرَتْ هُمُوْمِيْ — وَاكْشِفْ لِيْ غُمُوْمِيْ ۞ وَقْفًا اِرْضَ حَالِيْ",
+      "latin": "ridlâka na‘îmî yâ fâka jaḫîmî ۞ yâ syâfî saqîmî sadarat humûmî — waksyif lî ghumûmî ۞ waqfan irdla ḫâlî"
+    },
+    "3": {
+      "arabic": "حَبِيْبِيْ طَبِيْبِيْ مُغِيْثِيْ مُجِيْبِيْ ۞ كَشَّافَ الْكُرُوْبِ يَا مَلْجَى الْغَرِيْبِ — إِشْرَاقُ جَمَالَكْ ۞ بِنُوْرِ الْهِلَالْ",
+      "latin": "ḫabîbî thabîbî mughîtsî mujîbî ۞ kasysyâfal-kurûbi yâ maljal-gharîbi — isyrâqu jamâlak ۞ binûril-hilâl"
+    },
+    "4": {
+      "arabic": "حَلَالِيْ نِظَامِيْ فِيْ مَدْحِ التِّهَامِيْ ۞ صَلَاتِيْ سَلَامِيْ بِطُوْلِ الدَّوَامِ — مَا الصَّحْبُ غَرَامِيْ ۞ صَلِّ ذَا الْجَلَالِ",
+      "latin": "ḫalâlî nidhâmî fî madḫit-tihâmî ۞ shalâtî salâmî bithûlid-dawâmi — mash-shaḫbu gharâmî ۞ shalli dzal-jalâli"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Shalli Dzal Jalal",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Bershalawatlah, wahai Yang Maha Agung, sebanyak bilangan pasir, atas purnama Ahmad, Nabi yang sempurna. Dan atas keluarga serta para sahabat — purnama-purnama keindahan.",
+        "2": "Ridha-Mu adalah kenikmatanku, wahai Engkau — penjauh neraka bagiku, wahai penyembuh sakitku — kesusahanku telah bersemayam. Dan singkapkanlah bagiku kesedihan-kesedihanku, dengan berhenti — ridhailah keadaanku.",
+        "3": "Kekasihku, tabibku, penolongku, pengabulku, penyingkap segala kesusahan, wahai tempat berlindung orang yang terasing. Sinar keindahanmu bagaikan cahaya bulan sabit.",
+        "4": "Halalku, tatananku dalam memuji putra Tihamah — shalawat dan salamku sepanjang masa. Selama para sahabat adalah kerinduanku — bershalawatlah, wahai Yang Maha Agung."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

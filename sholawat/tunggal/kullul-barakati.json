@@ -1,0 +1,37 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "كُلُّ الْبَرَكَاتِ",
+  "latin": "Kullul Barakati",
+  "text": {
+    "1": {
+      "arabic": "كُلُّ الْبَرَكَاتِ لَدَيْهِ ۞ وَالرُّوْحُ تَحِنُّ إِلَيْهِ — فَصَلَاةُ اللّٰهِ عَلَيْهِ ۞ وَعَلَيْهِ سَلَامُ اللّٰهْ",
+      "latin": "kullul-barakâti ladaihi ۞ war-rûḫu taḫinnu ilaihi — fashalâtullâhi ‘alaihi ۞ wa‘alaihi salâmullâh"
+    },
+    "2": {
+      "arabic": "جُدْ لِيْ بِالنُّوْرِ إِلٰهِيْ ۞ وَرِضَاكَ حِمَايَ وَجَاهِيْ — مَنْ مِثْلُ حَبِيْبِيْ طٰهَ ۞ فَبِهِ يَتَجَلَّى اللّٰهْ",
+      "latin": "jud lî bin-nûri ilâhî ۞ waridlâka ḫimâya wajâhî — man mitslu ḫabîbî thâha ۞ fabihi yatajallallâh"
+    },
+    "3": {
+      "arabic": "وَصِفَاتُهُ مَا أَحْلَاهَا ۞ وَبِهَا الرُّقْيَا وَالْجَاهْ",
+      "latin": "washifâtuhu mâ aḫlâhâ ۞ wabihar-ruqyâ wal-jâh"
+    },
+    "4": {
+      "arabic": "وَأَنَا عَلَى الْبَابِ اُغَنِّيْ ۞ وَأَقُوْلُ اِلٰهِيْ أَعِنِّيْ — رَبَّاهُ فَلَا تَحْرِمْنِيْ ۞ مِنْ رُؤْيَا حَبِيْبِ اللّٰهْ",
+      "latin": "wa’anâ ‘alal-bâbi ughannî ۞ wa’aqûlu ilâhî a‘innî — rabbâhu falâ taḫrimnî ۞ min ru’yâ ḫabîbillâh"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Kullul Barakati",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Semua keberkahan ada di sisinya, dan ruh pun rindu kepadanya. Maka shalawat Allah atasnya, dan atasnya salam Allah.",
+        "2": "Anugerahkanlah kepadaku cahaya, ya Tuhanku, dan ridha-Mu adalah perlindungan dan kedudukanku. Siapa yang seperti kekasihku Thaha — maka melaluinya Allah menyingkap diri.",
+        "3": "Dan sifat-sifatnya, betapa indahnya, dan dengannya ketinggian dan kedudukan.",
+        "4": "Dan aku di depan pintu bernyanyi, dan aku berkata: ya Tuhanku, tolonglah aku. Ya Rabb, maka janganlah Engkau halangi aku dari penglihatan kepada kekasih Allah."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

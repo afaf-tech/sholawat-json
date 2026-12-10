@@ -1,0 +1,32 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "صَلَّى اللّٰهُ عَلَى سَيِّدِ الْبَشَرْ",
+  "latin": "Shallallahu 'ala Sayyidil Basyar",
+  "text": {
+    "1": {
+      "arabic": "صَلَّى اللّٰهُ عَلَى سَيِّدِ الْبَشَرْ ۞ وَفَخْرِ رَبِيْعَةَ وَمُضَرْ — صَلَّى اللّٰهُ عَلَيْهِ وَعَلَى صَاحِبَيْهْ ۞ وَعَلَى وَالِدَيْهِ سَادَاتِى الْغُرَرْ",
+      "latin": "shallallâhu ‘alâ sayyidil-basyar ۞ wafakhri rabî‘ata wamudlar — shallallâhu ‘alaihi wa‘alâ shâḫibaih ۞ wa‘alâ wâlidaihi sâdâtil-ghurar"
+    },
+    "2": {
+      "arabic": "هُوَ سَيِّدُنَا هُوَ شَافِعُنَا ۞ هُوَ مُنْقِذُنَا مِنْ لَظَى السَّقَرْ",
+      "latin": "huwa sayyidunâ huwa syâfi‘unâ ۞ huwa munqidzunâ min ladhas-saqar"
+    },
+    "3": {
+      "arabic": "كَرَامَةْ إِلَيْهِ أَحْيَا أَبَوَيْهِ ۞ شَهِدَ إِلَيْهِ ذٰلِكَ الْاٰثَرْ — كَرَامَةْ لَهُ قَدْ فَاقَ لَهُ ۞ وَاَيْضًا لَهُ قَدْ شُقَّ الْقَمَرْ",
+      "latin": "karâmah ilaihi aḫyâ abawaihi ۞ syahida ilaihi dzâlikal-âtsar — karâmah lahu qad fâqa lahu ۞ wâydlan lahu qad syuqqal-qamar"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Shallallahu 'ala Sayyidil Basyar",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Allah bershalawat atas junjungan seluruh manusia, dan kebanggaan Rabi'ah dan Mudhar. Allah bershalawat atasnya dan atas dua sahabatnya, dan atas kedua orang tuanya — para junjunganku yang mulia.",
+        "2": "Dialah junjungan kami, dialah pemberi syafaat kami, dialah penyelamat kami dari nyala api neraka.",
+        "3": "Sebagai kemuliaan baginya, ia menghidupkan kembali kedua orang tuanya — riwayat-riwayat telah bersaksi akan hal itu. Sebagai kemuliaan baginya, ia melampaui yang lain, dan juga baginya bulan telah terbelah."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

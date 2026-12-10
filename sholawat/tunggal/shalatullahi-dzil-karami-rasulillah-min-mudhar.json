@@ -1,0 +1,42 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "صَلَاةُ اللّٰهِ ذِى الْكَرَمِ",
+  "latin": "Shalatullahi Dzil Karami Rasulillah min Mudhar",
+  "text": {
+    "1": {
+      "arabic": "صَلَاةُ اللّٰهِ ذِى الْكَرَمِ ۞ عَلَى الْمُخْتَارِ فِي الْقِدَمِ — رَسُوْلُ اللّٰهِ مِنْ مُضَرِ ۞ اِمَامِ الْبَيْتِ وَالْحَرَمِ",
+      "latin": "shalâtullâhi dzil-karami ۞ ‘alal-mukhtâri fil-qidami — rasûlullâhi min mudlari ۞ imâmil-baiti wal-ḫarami"
+    },
+    "2": {
+      "arabic": "بِهِ الرَّحْمٰنُ أَسْرَاهُ ۞ وَبِالْمِعْرَاجِ أَدْنَاهُ — وَمِنْ عَلْيَاهُ نَادَاهُ ۞ وَشَرَّفَهُ عَلَى الْاُمَمِ",
+      "latin": "bihir-raḫmânu asrâhu ۞ wabilmi‘râji adnâhu — wamin ‘alyâhu nâdâhu ۞ wasyarrafahu ‘alal-umami"
+    },
+    "3": {
+      "arabic": "اِلٰهُ الْخَلْقِ يُكْرِمُهُ ۞ وَمَنْ يَهْوَاهُ يَرْحَمُهُ — لَهُ الْاَمْلَاكُ تَخْدِمُهُ ۞ وَنَحْنُ لَهُ مِنَ الْخَدَمِ",
+      "latin": "ilâhul-khalqi yukrimuhu ۞ waman yahwâhu yarḫamuhu — lahul-amlâku takhdimuhu ۞ wanaḫnu lahu minal-khadami"
+    },
+    "4": {
+      "arabic": "بِهِ الرَّحْمَاتُ بِسَعْدِنَا ۞ إِلَى الْجَنَّاتِ يَصْعُدُنَا — رَسُوْلُ اللّٰهِ يُنَجِّدُنَا ۞ بِيَوْمِ الْهَوْلِ وَالنَّدَمِ",
+      "latin": "bihir-raḫmâtu bisa‘dinâ ۞ ilal-jannâti yash‘udunâ — rasûlullâhi yunajjidunâ ۞ biyaumil-hauli wan-nadami"
+    },
+    "5": {
+      "arabic": "صَلَاةُ اللّٰهِ أَفْضَلُهَا ۞ بِخَيْرِ الطَّيِّبِ يَنْزِلْنَا — عَلَى الْمُخْتَارِ يَجْعَلُهَا ۞ دَوَامًا صَاحِبُ النِّعَمِ",
+      "latin": "shalâtullâhi afdlaluhâ ۞ bikhairith-thayyibi yanzilnâ — ‘alal-mukhtâri yaj‘aluhâ ۞ dawâman shâḫibun-ni‘ami"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Shalatullahi Dzil Karami Rasulillah min Mudhar",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Shalawat Allah Yang Maha Mulia atas sang Pilihan sejak zaman dahulu. Rasulullah dari keturunan Mudhar, imam Baitullah dan tanah haram.",
+        "2": "Dengannya Ar-Rahman memperjalankannya di malam hari, dan dengan Mi'raj mendekatkannya. Dan dari ketinggian-Nya memanggilnya, dan memuliakannya di atas seluruh umat.",
+        "3": "Ilahi sang Pencipta memuliakannya, dan siapa yang mencintainya akan dirahmati. Baginya para malaikat melayaninya, dan kami adalah termasuk para pelayan baginya.",
+        "4": "Dengannya rahmat-rahmat dengan keberuntungan kami — ke surga-surga ia mengangkat kami. Rasulullah menolong kami di hari yang dahsyat dan penuh penyesalan.",
+        "5": "Shalawat Allah yang paling utama — dengan kebaikan yang harum ia menurunkan kami. Atas sang Pilihan ia menjadikannya senantiasa — pemilik segala nikmat."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

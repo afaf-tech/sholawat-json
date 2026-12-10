@@ -1,0 +1,32 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "كُلُّكُمْ صَلُّوْا عَلَيْهِ",
+  "latin": "Kullukum Shallu 'Alaih",
+  "text": {
+    "1": {
+      "arabic": "كُلُّكُمْ صَلُّوْا عَلَيْهِ ۞ صَلَوَاتُ اللّٰهِ عَلَيْهِ — وَيَنَالُ الْبَرَكَاتْ ۞ كُلُّ مَنْ صَلَّى عَلَيْهْ",
+      "latin": "kullukum shallû ‘alaihi ۞ shalawâtullâhi ‘alaihi — wayanâlul-barakât ۞ kullu man shallâ ‘alaih"
+    },
+    "2": {
+      "arabic": "يَا مُصْطَفٰى يَا مُرْتَضٰى ۞ يَا سَنَدِيْ يَا سَيِّدِيْ — يَا شَفِيْعِيْ خُذْ بِيَدِيْ ۞ يَا رَسُوْلَ اللّٰهْ",
+      "latin": "yâ mushthafâ yâ murtadlâ ۞ yâ sanadî yâ sayyidî — yâ syafî‘î khudz biyadî ۞ yâ rasûlallâh"
+    },
+    "3": {
+      "arabic": "هُوَ الْهَادِى الْبَشِيْرْ ۞ خَيْرُ الْبَرِيَّاتِ جَدِّيْ — الْبَدْرُ الْمُنِيْرُ بِهِ ۞ ثُمَّ فَخْرِيْ وَمَجْدِيْ",
+      "latin": "huwal-hâdil-basyîr ۞ khairul-bariyyâti jaddî — al-badrul-munîru bihi ۞ tsumma fakhrî wamajdî"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Kullukum Shallu 'Alaih",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Kalian semua bershalawatlah atasnya, shalawat Allah atasnya. Dan akan meraih keberkahan-keberkahan setiap orang yang bershalawat atasnya.",
+        "2": "Wahai Al-Musthafa, wahai Al-Murtadha, wahai sandaranku, wahai junjunganku. Wahai pemberi syafaatku, peganglah tanganku, wahai Rasulullah.",
+        "3": "Dialah pemberi petunjuk lagi pembawa kabar gembira, sebaik-baik makhluk — junjunganku. Purnama yang bersinar dengannya, maka kebanggaan dan kemuliaanku."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

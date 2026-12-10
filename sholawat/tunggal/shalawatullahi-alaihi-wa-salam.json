@@ -1,0 +1,67 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "صَلَوَاتُ اللّٰهِ",
+  "latin": "Shalawatullahi 'Alaihi wa Salam",
+  "text": {
+    "1": {
+      "arabic": "صَلَوَاتُ اللّٰهِ عَلَيْهِ وَسَلَامْ ۞ مَا شَاءَ اللّٰهُ مَدَى الْاَيَّامْ — نُوْرٌ أَضَاءَ مِنَ الْقُرْآنْ ۞ نَزَلَ الْأَمِيْنْ بِالْوَحْىِ اِلَيْهْ",
+      "latin": "shalawâtullâhi ‘alaihi wasalâm ۞ mâ syâ’allâhu madal-ayyâm — nûrun adlâ’a minal-qur’ân ۞ nazalal-amîn bil-waḫyi ilaih"
+    },
+    "2": {
+      "arabic": "صَلُّوْا عَلَيْهِ",
+      "latin": "shallû ‘alaihi"
+    },
+    "3": {
+      "arabic": "هُوَ حَبْلُ اللّٰهِ لِبَنِى الْإِنْسَانْ ۞ جَمَعَ الْقُلُوْبَ بِالْحُبِّ عَلَيْهْ",
+      "latin": "huwa ḫablullâhi libanil-insân ۞ jama‘al-qulûba bil-ḫubbi ‘alaih"
+    },
+    "4": {
+      "arabic": "صَلُّوْا عَلَيْهِ",
+      "latin": "shallû ‘alaihi"
+    },
+    "5": {
+      "arabic": "وَهُوَ الطَّرِيْقُ إِلَى الرَّحْمٰنْ ۞ مَنْ سَارَ بِهُدَى اللّٰهْ اِلَيْهْ",
+      "latin": "wahuwath-tharîqu ilar-raḫmân ۞ man sâra bihudallâh ilaih"
+    },
+    "6": {
+      "arabic": "صَلُّوْا عَلَيْهِ",
+      "latin": "shallû ‘alaihi"
+    },
+    "7": {
+      "arabic": "عِلْمٌ وَحَضَارَةْ وَاِيْمَانْ ۞ سَلُوْا التَّارِيْخْ عَنْهُ عَلَيْهْ",
+      "latin": "‘ilmun waḫadlârah wâymân ۞ salut-târîkh ‘anhu ‘alaih"
+    },
+    "8": {
+      "arabic": "صَلُّوْا عَلَيْهِ",
+      "latin": "shallû ‘alaihi"
+    },
+    "9": {
+      "arabic": "نَبِيٌّ اُمِّيٌّ وَاِسْلَامٌ ۞ قَوْمٌ جَهِلٌ وَخِصَامٌ — اَرَادَ اللّٰهُ لَنَا سِلْمًا ۞ فَاخْتَارَ مُحَمَّدًا بِالْوَحْيِ إِلَيْهِ",
+      "latin": "nabiyyun ummiyyun wâslâmun ۞ qaumun jahilun wakhishâmun — arâdallâhu lanâ silman ۞ fakhtâra muḫammadan bil-waḫyi ilaihi"
+    },
+    "10": {
+      "arabic": "صَلُّوْا عَلَيْهِ",
+      "latin": "shallû ‘alaihi"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Shalawatullahi 'Alaihi wa Salam",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Shalawat Allah, shalawat Allah atasnya dan salam — sebagaimana yang Allah kehendaki sepanjang hari-hari. Cahaya yang bersinar dari Al-Quran, Al-Amin pun turun membawa wahyu kepadanya.",
+        "2": "Bershalawatlah atasnya.",
+        "3": "Dialah tali Allah bagi umat manusia, yang menyatukan hati-hati dalam cinta kepadanya.",
+        "4": "Bershalawatlah atasnya.",
+        "5": "Dan dialah jalan menuju Ar-Rahman, bagi orang yang berjalan dengan petunjuk Allah kepadanya.",
+        "6": "Bershalawatlah atasnya.",
+        "7": "Ilmu, peradaban, dan keimanan — tanyakanlah sejarah tentang dirinya.",
+        "8": "Bershalawatlah atasnya.",
+        "9": "Seorang Nabi yang ummi dan Islam, suatu kaum yang jahil dan suka bertikai. Allah menghendaki kedamaian bagi kami, maka Dia memilih Muhammad dengan wahyu yang diturunkan kepadanya.",
+        "10": "Bershalawatlah atasnya."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

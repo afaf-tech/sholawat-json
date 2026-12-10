@@ -1,0 +1,27 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "رَسُوْلُ اللّٰهِ فِيْ يَوْمِ الْحِسَابِ",
+  "latin": "Rasulullah fi Yaumil Hisab",
+  "text": {
+    "1": {
+      "arabic": "رَسُوْلُ اللّٰهِ فِيْ يَوْمِ الْحِسَابِ ۞ مُجِيْرُ الْمُذْنِبِيْنَ مِنَ الْعَذَابِ — وَيُنْجِى اللّٰهُ مَنْ صَلَّى عَلَيْهِ ۞ عَلَيْهِ اللّٰهُ صَلَّى فِي الْكِتَابِ",
+      "latin": "rasûlullâhi fî yaumil-ḫisâbi ۞ mujîrul-mudznibîna minal-‘adzâbi — wayunjillâhu man shallâ ‘alaihi ۞ ‘alaihillâhu shallâ fil-kitâbi"
+    },
+    "2": {
+      "arabic": "وَاَعْلٰى قَدْرَهُ فَوْقَ الْبَرَايَا ۞ وَاسْمَعَهُ النِّدَاءَ مَعَ الْخِطَابِ — وَبَشَّرَنَا بِهِ انْجِيْلُ عِيْسٰى ۞ لِأَحْمَدَ ذِكْرُهُ عَالِى الْجَنَابِ",
+      "latin": "wâ‘lâ qadrahu fauqal-barâyâ ۞ wasma‘ahun-nidâ’a ma‘al-khithâbi — wabasysyaranâ bihi anjîlu ‘îsâ ۞ li’aḫmada dzikruhu ‘âlil-janâbi"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Rasulullah fi Yaumil Hisab",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Rasulullah di hari perhitungan adalah pelindung orang-orang yang berdosa dari azab. Dan Allah menyelamatkan orang yang bershalawat atasnya — atasnya Allah bershalawat dalam Kitab.",
+        "2": "Dan Dia meninggikan kedudukannya di atas seluruh makhluk, dan memperdengarkan kepadanya seruan beserta firman. Dan Injil Isa telah memberikan kabar gembira tentang dirinya — bagi Ahmad, sebutannya luhur kedudukannya."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

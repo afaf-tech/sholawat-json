@@ -1,0 +1,32 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "يٰا رُوْحِيْ",
+  "latin": "Ya Ruhi",
+  "text": {
+    "1": {
+      "arabic": "يَا رُوْحِيْ رُوْحِى أَلْقِ سَلَامْ ۞ عَلَى النَّبِي حِبِّ الْأَنَامْ — حُبِّي لَهُ أَشْوَاقَ قَلْبِى ۞ وَاهْدِ الْحَبِيْبِ أَطْيَبْ كَلَامْ",
+      "latin": "yâ rûḫî rûḫî alqi salâm ۞ ‘alan-nabî ḫibbil-anâm — ḫubbî lahu asywâqa qalbî ۞ wahdil-ḫabîbi athyab kalâm"
+    },
+    "2": {
+      "arabic": "يَا رُوْحِى سُوْرِى بَدْرَ الْمَدِيْنَهْ ۞ مِنْ سَمَا طِيْبَ نَوَّرْ عَلَيْنَا — أَشْرَقْ جَمَالِ الْمَحَبِّ فِيْنَا ۞ صَلِّ عَلَيْهِ سِيْدِ سَلَامْ",
+      "latin": "yâ rûḫî sûrî badral-madînah ۞ min samâ thîba nawwar ‘alainâ — asyraq jamâlil-maḫabbi fînâ ۞ shalli ‘alaihi sîdi salâm"
+    },
+    "3": {
+      "arabic": "يَا رَسُوْلَ اللّٰهِ أَنْتَ وِصَالِ ۞ يَا نُوْرَ عَيْنِ وَقُلْ أَمَانِ — مُصْطَفٰى (رَبِّ) ذُوْ الْجَلَالِ ۞ أَنْتَ الْحَبِيْبْ كُلُّ مَرَامِ",
+      "latin": "yâ rasûlallâhi anta wishâli ۞ yâ nûra ‘aini waqul amâni — mushthafâ (rabbi) dzul-jalâli ۞ antal-ḫabîb kullu marâmi"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Ya Ruhi",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Wahai jiwaku, jiwaku — ucapkanlah salam, Kepada Nabi, kekasih seluruh makhluk. Cintaku kepadanya adalah kerinduan hatiku, Dan hantarkan kepada sang kekasih ucapan yang seindah-indahnya.",
+        "2": "Wahai jiwaku, terbanglah menuju purnama Madinah, Dari langit Thaibah yang telah menerangi kami. Telah memancar keindahan sang kekasih di dalam diri kami — Bershalawatlah atasnya, wahai junjungan, dengan salam.",
+        "3": "Wahai Rasulullah, engkaulah penyambung, Wahai cahaya mata — dan ucapkanlah: aman. Al-Musthafa — wahai Rabb — pemilik keagungan, Engkaulah sang kekasih, segala yang diharapkan."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

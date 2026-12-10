@@ -1,0 +1,42 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "تَعَالَ يَا صَاحِ",
+  "latin": "Ta'ala ya Shahi",
+  "text": {
+    "1": {
+      "arabic": "تَعَالَ يَا صَاحِ وَالْاَصْدِقَاءِ ۞ نُصَلِّيْ عَلَى أَعْلَى الشُّرَفَاءِ — بِحُبِّ الرَّسُوْلِ اللّٰهِ يَشَاءُ ۞ مِنْ بَعْدِ قِفَارِ الْبِلَادِ رَخَاءُ",
+      "latin": "ta‘âla yâ shâḫi wal-ashdiqâ’i ۞ nushallî ‘alâ a‘lasy-syurafâ’i — biḫubbir-rasûlillâhi yasyâ’u ۞ min ba‘di qifâril-bilâdi rakhâ’u"
+    },
+    "2": {
+      "arabic": "صَلَوَاتُ اللّٰهِ بِغَيْرِ انْتِهَاءِ ۞ وَسَلَامُهُ مَعَ غَيْرِ انْقِضَاءِ — عَلَى مُحَمَّدٍ خَيْرِ الزُّعَمَاءِ ۞ كَذَا الْاٰلِ وَالْأَرْبَعِ الْخُلَفَاءِ",
+      "latin": "shalawâtullâhi bighairi antihâ’i ۞ wasalâmuhu ma‘a ghairi anqidlâ’i — ‘alâ muḫammadin khairiz-zu‘amâ’i ۞ kadzal-âli wal-arba‘il-khulafâ’i"
+    },
+    "3": {
+      "arabic": "بِحُبِّ النَّبِيْ أَصْفَى الْاَصْفِيَاءِ ۞ وَمَدْحِ الرَّسُوْلِ سِيْدِ الْكُرَمَاءِ — بَارِكْ عُمْرَنَا يَا رَبِّ السَّمَاءِ ۞ وَاهْدِنَا إِلَى طُرُقِ السُّعَدَاءِ",
+      "latin": "biḫubbin-nabî ashfal-ashfiyâ’i ۞ wamadḫir-rasûli sîdil-kuramâ’i — bârik ‘umranâ yâ rabbis-samâ’i ۞ wahdinâ ilâ thuruqis-su‘adâ’i"
+    },
+    "4": {
+      "arabic": "تَحَذَّرْنَا يَا رَبِّ مَعْ حُسْنِ الدُّعَاءِ ۞ بِخَيْرِ النَّبِيْ نُبْهِ الرُّؤَسَاءِ — عَنْ غَدْرِ الْوُلَاةِ وَظُلْمِ الزُّعَمَاءِ ۞ وَرِئَاسَةِ جُمَلِ الْجُهَلَاءِ",
+      "latin": "taḫadzdzarnâ yâ rabbi ma‘ ḫusnid-du‘â’i ۞ bikhairin-nabî nubhir-ru’asâ’i — ‘an ghadril-wulâti wadhulmiz-zu‘amâ’i ۞ wari’âsati jumalil-juhalâ’i"
+    },
+    "5": {
+      "arabic": "وَاجْعَلْ عُلَمَاءَنَا الرُّحَمَاءْ ۞ كَذَا سَخَاوَةً مِنَ الْاَغْنِيَاءْ — وَخَيْرُ الدُّعَاءِ مِنَ الْفُقَرَاءِ ۞ فَلَا تُخَيِّبْ دُعَاءَ الضُّعَفَاءِ",
+      "latin": "waj‘al ‘ulamâ’anar-ruḫamâ’ ۞ kadzâ sakhâwatan minal-aghniyâ’ — wakhairud-du‘â’i minal-fuqarâ’i ۞ falâ tukhayyib du‘â’adl-dlu‘afâ’i"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Ta'ala ya Shahi",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Marilah, wahai sahabat dan para teman, kita bershalawat atas yang paling mulia di antara orang-orang terhormat. Dengan cinta kepada Rasul, Allah menghendaki kemakmuran setelah kegersangan negeri-negeri.",
+        "2": "Shalawat Allah tanpa akhir, dan salam-Nya tanpa henti, atas Muhammad sebaik-baik para pemimpin — demikian pula atas keluarga dan empat khalifah.",
+        "3": "Dengan cinta kepada Nabi, sesuci-suci orang pilihan, dan pujian kepada Rasul, junjungan orang-orang mulia — berkahilah usia kami, ya Tuhan langit, dan berikanlah petunjuk kami kepada jalan-jalan orang yang berbahagia.",
+        "4": "Kami memohon perlindungan kepada-Mu, ya Rabb, beserta doa yang baik — demi kebaikan Nabi, sadarkanlah para pemimpin dari pengkhianatan para penguasa dan kezaliman para pemimpin, dan kepemimpinan sekelompok orang yang bodoh.",
+        "5": "Dan jadikanlah para ulama kami penuh kasih sayang, demikian pula kemurahan dari orang-orang yang kaya. Dan sebaik-baik doa adalah dari orang-orang yang fakir — maka janganlah Engkau kecewakan doa orang-orang yang lemah."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

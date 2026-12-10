@@ -1,0 +1,57 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "يٰا خَالِقَ الْأَكْوَانْ",
+  "latin": "Ya Khaliqal Akwan",
+  "text": {
+    "1": {
+      "arabic": "يَا خَالِقَ الْأَكْوَانْ ۞ بِاللُّطْفِ عَامِلْنِيْ — مَالِى عَمَلٍ يُرْضِيْكَ ۞ أَنْتَ الْغَنِى عَنِّى",
+      "latin": "yâ khâliqal-akwân ۞ bil-luthfi ‘âmilnî — mâlî ‘amalin yurdlîka ۞ antal-ghanî ‘annî"
+    },
+    "2": {
+      "arabic": "يَا خَالِقَ الْأَكْوَانْ",
+      "latin": "yâ khâliqal-akwân"
+    },
+    "3": {
+      "arabic": "يَا وَاهِبَ الْإِحْسَانْ ۞ تَقْوَاكَ أَلْهِمْنِى — خَابَ الَّذِيْ يَعْصِيْكْ ۞ سُبْحَانَكَ ارْحَمْنِى",
+      "latin": "yâ wâhibal-iḫsân ۞ taqwâka alhimnî — khâbal-ladzî ya‘shîk ۞ subḫânaka arḫamnî"
+    },
+    "4": {
+      "arabic": "يَا خَالِقَ الْأَكْوَانْ",
+      "latin": "yâ khâliqal-akwân"
+    },
+    "5": {
+      "arabic": "يَارَبُّ يَا رَحْمٰنْ ۞ صَلِّ يَاذَا الْمَنِّ — عَلَى الْحَبِيْبِ نَبِيِّكْ ۞ طٰهَ وَيَاسِيْنْ",
+      "latin": "yârabbu yâ raḫmân ۞ shalli yâdzal-manni — ‘alal-ḫabîbi nabiyyik ۞ thâha wayâsîn"
+    },
+    "6": {
+      "arabic": "يَا خَالِقَ الْأَكْوَانْ",
+      "latin": "yâ khâliqal-akwân"
+    },
+    "7": {
+      "arabic": "وَالْاٰلِ وَالْأَخْيَارْ ۞ وَالصَّحْبِ وَالْاَنْصَارْ — أَهْلِ التُّقَى الْأَبْرَارْ ۞ مِنْ حُبِّهِمْ فَنِّيْ",
+      "latin": "wal-âli wal-akhyâr ۞ wash-shaḫbi wal-anshâr — ahlit-tuqal-abrâr ۞ min ḫubbihim fannî"
+    },
+    "8": {
+      "arabic": "يَا خَالِقَ الْأَكْوَانْ",
+      "latin": "yâ khâliqal-akwân"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Ya Khaliqal Akwan",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Wahai Pencipta seluruh alam semesta, perlakukanlah aku dengan kelembutan. Tiada amal yang kupunya yang dapat menyenangkan-Mu — Engkau Maha Kaya dari diriku.",
+        "2": "Wahai Pencipta seluruh alam semesta.",
+        "3": "Wahai Sang Pemberi kebaikan, ilhamkanlah ketakwaan kepada-Mu kepadaku. Merugilah orang yang mendurhakai-Mu — Maha Suci Engkau, rahmatilah aku.",
+        "4": "Wahai Pencipta seluruh alam semesta.",
+        "5": "Ya Rabb, ya Rahman, bershalawatlah — wahai Yang Maha Memberi — atas sang kekasih, Nabi-Mu, Thaha dan Yasin.",
+        "6": "Wahai Pencipta seluruh alam semesta.",
+        "7": "Dan atas keluarga serta orang-orang pilihan, dan para sahabat serta kaum Anshar, ahli takwa lagi berbakti — dalam cinta mereka aku fana.",
+        "8": "Wahai Pencipta seluruh alam semesta."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

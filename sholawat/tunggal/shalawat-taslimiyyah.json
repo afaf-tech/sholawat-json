@@ -1,0 +1,42 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "الصَّلَوَاتُ التَّسْلِيْمِيَّةْ",
+  "latin": "Shalawat Taslimiyyah",
+  "text": {
+    "1": {
+      "arabic": "الصَّلَوَاتُ التَّسْلِيْمِيَّةْ ۞ عَلَى مَنْ خُصَّ بِالتَّكْرِيْمْ — حَوَى عَبْدُ الْغَنِى التَّقْدِيْمْ ۞ بِهِ فِيْ قَدْرِهِ الشَّاهِرْ",
+      "latin": "ash-shalawâtut-taslîmiyyah ۞ ‘alâ man khushsha bit-takrîm — ḫawâ ‘abdul-ghanit-taqdîm ۞ bihi fî qadrihisy-syâhir"
+    },
+    "2": {
+      "arabic": "حَبِيْبِيْ أَنْتَ لِيْ ظَاهِرْ ۞ سَبَانِيْ وَجْهُكَ الْبَاهِرْ — وَطَرْفِيْ فِي الدُّجَا سَاهِرْ ۞ وَسُلْطَانُ الْهَوٰى قَاهِرْ",
+      "latin": "ḫabîbî anta lî dhâhir ۞ sabânî wajhukal-bâhir — watharfî fid-dujâ sâhir ۞ wasulthânul-hawâ qâhir"
+    },
+    "3": {
+      "arabic": "اَمَانًا يَا مُنَى قَلْبِيْ ۞ مِنَ الْهِجْرَانِ وَالسَّلْبِ — وَاِنِّيْ حَائِرُ اللُّبِّ ۞ عَلَى عِرْفَانِكَ الزَّاهِرْ",
+      "latin": "amânan yâ munâ qalbî ۞ minal-hijrâni was-salbi — wânnî ḫâ’irul-lubbi ۞ ‘alâ ‘irfânikaz-zâhir"
+    },
+    "4": {
+      "arabic": "بَدَا مِنْ جَانِبِ الْوَادِيْ ۞ عَلَيْكَ نُوْرُكَ الْهَادِيْ — فَذَابَ الرَّكْبُ وَالْحَادِيْ ۞ وَتَاهَ الْغِرَّ وَالْمَاهِرْ",
+      "latin": "badâ min jânibil-wâdî ۞ ‘alaika nûrukal-hâdî — fadzâbar-rakbu wal-ḫâdî ۞ watâhal-ghirra wal-mâhir"
+    },
+    "5": {
+      "arabic": "سَقَى اللّٰهُ الْحِمَى النَّجْدِيْ ۞ سَحَابَ الشَّوْقِ وَالْوَجْدِ — اَلَا لَيْتَ الْهَوٰى يَجْدِيْ ۞ لِقَاءَ الطَّيِّبِ الطَّاهِرْ",
+      "latin": "saqallâhul-ḫiman-najdî ۞ saḫâbasy-syauqi wal-wajdi — alâ laital-hawâ yajdî ۞ liqâ’ath-thayyibith-thâhir"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Shalawat Taslimiyyah",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Shalawat-shalawat yang penuh salam atas orang yang dikhususkan dengan kemuliaan. Hamba Al-Ghani menghimpun keutamaan dengannya dalam kedudukannya yang masyhur.",
+        "2": "Kekasihku, engkau tampak nyata bagiku, wajahmu yang memesona telah mempesona aku. Dan mataku di kegelapan malam terjaga, dan sultan cinta yang menguasai.",
+        "3": "Berilah aman, wahai harapan hatiku, dari perpisahan dan perampasan. Dan sesungguhnya aku kebingungan akal atas makrifatmu yang bersinar.",
+        "4": "Tampak dari sisi lembah, atasmu cahayamu yang memberi petunjuk. Maka rombongan dan penuntun pun meleleh, dan yang polos maupun yang mahir pun tersesat.",
+        "5": "Semoga Allah menyirami kawasan Najd dengan awan kerinduan dan kegairahan. Ketahuilah — andai cinta bermanfaat untuk perjumpaan dengan yang baik lagi suci."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

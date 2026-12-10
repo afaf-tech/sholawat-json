@@ -1,0 +1,32 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "صَلَاةٌ بِالسَّلَامِ",
+  "latin": "Shalatun bis Salamil Mubin",
+  "text": {
+    "1": {
+      "arabic": "صَلَاةٌ بِالسَّلَامِ الْمُبِيْنْ ۞ لِنُقْطَةِ التَّعْيِيْنِ يَا غَرَامِيْ — نَبِيٌّ كَانَ أَصْلَ التَّكْوِيْنِ ۞ مِنْ عَهْدِ كُنْ فَيَكُوْنُ يَا غَرَامِيْ",
+      "latin": "shalâtun bis-salâmil-mubîn ۞ linuqthatit-ta‘yîni yâ gharâmî — nabiyyun kâna ashlat-takwîni ۞ min ‘ahdi kun fayakûnu yâ gharâmî"
+    },
+    "2": {
+      "arabic": "اَيَا مَنْ جَاءَنَا حَقًّا نَذِيْرْ ۞ مُغِيْثًا مُسْبِلًا سُبُلَ الرَّشَادِ — اَيَا خَيْرَ الْمَلَا وَالْاُوْلٰى ۞ قَدْرًا عَظَّمَ اللّٰهْ — يَا خَيْرَ الْمَلَا وَالْاُوْلٰى ۞ قَدْرًا شَرَّفَ اللّٰهْ",
+      "latin": "ayâ man jâ’anâ ḫaqqan nadzîr ۞ mughîtsan musbilan subular-rasyâdi — ayâ khairal-malâ wal-ûlâ ۞ qadran ‘adhdhamallâh — yâ khairal-malâ wal-ûlâ ۞ qadran syarrafallâh"
+    },
+    "3": {
+      "arabic": "رَسُوْلُ اللّٰهِ يَا ضَاوِيْ الْجَبِيْنْ ۞ وَيَا مَنْ جَاءَ بِالْحَقِّ الْمُبِيْنْ — صَلَاةٌ لَمْ تَزَلْ تُتْلٰى عَلَيْكَ ۞ كَمِعْطَارِ النَّسِيْمْ تُهْدٰى اِلَيْكَ",
+      "latin": "rasûlullâhi yâ dlâwil-jabîn ۞ wayâ man jâ’a bil-ḫaqqil-mubîn — shalâtun lam tazal tutlâ ‘alaika ۞ kami‘thârin-nasîm tuhdâ ilaika"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Shalatun bis Salamil Mubin",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Shalawat beserta salam yang terang untuk titik ketetapan, wahai kerinduanku. Seorang Nabi yang menjadi asal penciptaan sejak zaman \"Kun Fayakun\", wahai kerinduanku.",
+        "2": "Wahai orang yang datang kepada kami dengan benar sebagai pemberi peringatan, penolong yang merentangkan jalan-jalan petunjuk. Wahai sebaik-baik makhluk dan yang terdahulu — kedudukannya Allah agungkan. Wahai sebaik-baik makhluk dan yang terdahulu — kedudukannya Allah muliakan.",
+        "3": "Rasulullah, wahai yang berdahi bercahaya, dan wahai orang yang datang membawa kebenaran yang terang. Shalawat yang senantiasa dilantunkan atasmu, bagaikan semerbak angin wangi dipersembahkan kepadamu."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}
