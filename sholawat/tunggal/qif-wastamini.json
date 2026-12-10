@@ -1,0 +1,47 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "قِفْ وَاسْتَمِعْنِيْ",
+  "latin": "Qif Wastami'ni",
+  "text": {
+    "1": {
+      "arabic": "قِفْ وَاسْتَمِعْنِيْ يَا نَدِيْمْ ۞ قَوْلًا بِمَعْنَاهُ أَهِيْمْ",
+      "latin": "qif wastami‘nî yâ nadîm ۞ qaulan bima‘nâhu ahîm"
+    },
+    "2": {
+      "arabic": "حَمَلَتْ بِأَحْمَدَ اُمُّهُ ۞ وَالسَّعْدُ كَانَ لَهَا خَدِيْمْ",
+      "latin": "ḫamalat bi’aḫmada ummuhu ۞ was-sa‘du kâna lahâ khadîm"
+    },
+    "3": {
+      "arabic": "حَمَلَتْ بِأَزْكَى الْأَنْبِيَاءْ ۞ نَسَبًا وَهَنَا الْكَرِيْمْ",
+      "latin": "ḫamalat bi’azkal-anbiyâ’ ۞ nasaban wahanal-karîm"
+    },
+    "4": {
+      "arabic": "بُشْرَاكِ آمِنَةَ الرِّضَا ۞ مُحَمَّدٍ عَيْنِ النَّعِيْمْ",
+      "latin": "busyrâki âminatar-ridlâ ۞ muḫammadin ‘ainin-na‘îm"
+    },
+    "5": {
+      "arabic": "يَا فَوْزَهَا بِالْمُصْطَفٰى ۞ حَازَتْ بِالْمَعْرِفَةِ عَظِيْمْ",
+      "latin": "yâ fauzahâ bil-mushthafâ ۞ ḫâzat bil-ma‘rifati ‘adhîm"
+    },
+    "6": {
+      "arabic": "نَالَتْ بِهِ كُلَّ الْمُنٰى ۞ وَالْمَجْدَ وَالْعِزَّ الْقَوِيْمْ",
+      "latin": "nâlat bihi kullal-munâ ۞ wal-majda wal-‘izzal-qawîm"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Qif Wastami'ni",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Berhentilah dan dengarkanlah aku, wahai teman, sebuah ucapan yang dalam maknanya aku tergila-gila.",
+        "2": "Ibunya mengandung Ahmad, dan keberuntungan menjadi pelayan baginya.",
+        "3": "Ia mengandung yang paling suci di antara para nabi dalam nasab — dan ketenangan yang mulia.",
+        "4": "Kabar gembira untukmu, Aminah yang diridhai, Muhammad — inti segala kenikmatan.",
+        "5": "Alangkah beruntungnya ia dengan Al-Musthafa, ia meraih pengenalan yang agung.",
+        "6": "Ia mendapatkan dengannya semua harapan, dan kemuliaan serta keagungan yang lurus."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

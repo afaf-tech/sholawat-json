@@ -1,0 +1,57 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "مِيْلَادُ أَحْمَدْ",
+  "latin": "Miladu Ahmad",
+  "text": {
+    "1": {
+      "arabic": "مِيْلَادُ أَحْمَدَ لِلْحَيَاةِ حَيَاةُ ۞ فَالْاَرْضُ ظَمْأَى وَالْحَبِيْبُ فُرَاتُ",
+      "latin": "mîlâdu aḫmada lil-ḫayâti ḫayâtu ۞ fal-ardlu dham’â wal-ḫabîbu furâtu"
+    },
+    "2": {
+      "arabic": "الْغَيْثُ وَالنُّوْرُ الْمُبِيْنُ وَنَفْحَةٌ ۞ لِلْعَالَمِيْنَ وَمِنْحَةٌ وَعِظَاتُ",
+      "latin": "al-ghaitsu wan-nûrul-mubînu wanafḫatun ۞ lil-‘âlamîna waminḫatun wa‘idhâtu"
+    },
+    "3": {
+      "arabic": "لَمَّا أَتٰى هٰذَا الْوُجُوْدَ أَحَالَهُ ۞ رَوْضًا فَاَلْسِنَةُ الْوُجُوْدِ شُذَاةُ",
+      "latin": "lammâ atâ hâdzal-wujûda aḫâlahu ۞ raudlan fâlsinatul-wujûdi syudzâtu"
+    },
+    "4": {
+      "arabic": "فَإِذَا الْهَوَى اُسْطُرَةٌ وَإِذَا الْهُدَى ۞ تَسْبِيْحَةٌ وَالْكَائِنَاتُ صَلَاةُ",
+      "latin": "fa’idzal-hawâ usthuratun wa’idzal-hudâ ۞ tasbîḫatun wal-kâ’inâtu shalâtu"
+    },
+    "5": {
+      "arabic": "دُنْيَا السَّعَادَةُ لَا تُشَادُ بِغَيْرِهِ ۞ اَرْكَانُهَا الْإِيْمَانُ وَالْاٰيَاتُ",
+      "latin": "dunyas-sa‘âdatu lâ tusyâdu bighairihi ۞ arkânuhal-îmânu wal-âyâtu"
+    },
+    "6": {
+      "arabic": "يَا لَوْعَةَ الْاَشْوَاقِ فِيْ قَلْبِيْ أَلَا ۞ لَا لَنْ تُكَفِّفُ لَوْعَتِى الْغَلَوَاتُ",
+      "latin": "yâ lau‘atal-asywâqi fî qalbî alâ ۞ lâ lan tukaffifu lau‘atil-ghalawâtu"
+    },
+    "7": {
+      "arabic": "طَيْرِى اِلٰى رَوْضِ الْحَبِيْبِ مُحَمَّدٍ ۞ لَا تَنْبِسِى فَسَتَهْمِسُ الْعَبَرَاتُ",
+      "latin": "thairî ilâ raudlil-ḫabîbi muḫammadin ۞ lâ tanbisî fasatahmisul-‘abarâtu"
+    },
+    "8": {
+      "arabic": "يٰا أَيُّهَا الْاُمِّيُّ هَلْ مِنْ وَمْضَةٍ ۞ تُجْلٰى بِوَهْجِ بَرِيْقِهَا الظُّلُمَاتُ",
+      "latin": "yâ ayyuhal-ummiyyu hal min wamdlatin ۞ tujlâ biwahji barîqihadh-dhulumâtu"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Miladu Ahmad",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Kelahiran Ahmad bagi kehidupan adalah kehidupan itu sendiri, karena bumi sedang kehausan dan sang kekasih adalah sungai yang tawar.",
+        "2": "Ia adalah hujan, cahaya yang terang, dan semerbak wangi bagi seluruh alam — anugerah dan nasihat-nasihat.",
+        "3": "Ketika ia datang ke alam wujud ini, ia mengubahnya menjadi taman, sehingga lidah-lidah wujud pun menjadi harum.",
+        "4": "Maka hawa nafsu menjadi sebuah mitos, dan petunjuk menjadi tasbih, serta seluruh yang ada menjadi shalat.",
+        "5": "Dunia kebahagiaan tidak dapat dibangun tanpa dirinya — tiangnya adalah keimanan dan ayat-ayat.",
+        "6": "Wahai nyala kerinduan dalam hatiku — ketahuilah, keberlebihan tidak akan pernah memadamkan nyala rinduku.",
+        "7": "Terbanglah, wahai jiwaku, menuju taman sang kekasih Muhammad — janganlah bersuara, karena air mata akan berbisik.",
+        "8": "Wahai sang Ummi, adakah secercah kilatan yang dengan cahayanya yang berkilau menyingkap kegelapan?"
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

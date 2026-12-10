@@ -1,0 +1,37 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "وُلِدَ الْحَبِيْبُ",
+  "latin": "Wulidal Habibu wa Khadduhu Mutawarridu",
+  "text": {
+    "1": {
+      "arabic": "وُلِدَ الْحَبِيْبْ وَخَدُّهُ مُتَوَرِّدُ ۞ وَالنُّوْرُ مِنْ وَجَنَاتِهٖ يَتَوَقَّدُ",
+      "latin": "wulidal-ḫabîb wakhadduhu mutawarridu ۞ wan-nûru min wajanâtihî yatawaqqadu"
+    },
+    "2": {
+      "arabic": "وُلِدَ الَّذِيْ لَوْلَاهُ مَا عُشِقَ النَّقَا ۞ كَلَّا وَلَا ذُكِرَ الْحِمٰى وَالْمَعْهَدُ",
+      "latin": "wulidal-ladzî laulâhu mâ ‘usyiqan-naqâ ۞ kallâ walâ dzukiral-ḫimâ wal-ma‘hadu"
+    },
+    "3": {
+      "arabic": "وُلِدَ الَّذِيْ لَوْلَاهُ مَا ذُكِرَتْ قُبَا ۞ اَصْلَا وَلَا كَانَ الْمُحَصَّبُ يُقْصَدُ",
+      "latin": "wulidal-ladzî laulâhu mâ dzukirat qubâ ۞ ashlâ walâ kânal-muḫashshabu yuqshadu"
+    },
+    "4": {
+      "arabic": "هٰذَا الَّذِيْ قَالَتْ مَلَائِكَةُ السَّمَا ۞ هٰذَا مَلِيْحُ الْكَوْنِ هٰذَا أَحْمَدُ",
+      "latin": "hâdzal-ladzî qâlat malâ’ikatus-samâ ۞ hâdzâ malîḫul-kauni hâdzâ aḫmadu"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Wulidal Habibu wa Khadduhu Mutawarridu",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Sang kekasih telah lahir, pipinya bersemu merah, dan cahaya dari wajahnya berkobar-kobar.",
+        "2": "Telah lahir orang yang seandainya bukan karena dirinya, kesucian tidak akan dicintai, dan tidak pula negeri perlindungan dan pesantren akan disebut-sebut.",
+        "3": "Telah lahir orang yang seandainya bukan karena dirinya, Quba tidak akan disebut sama sekali, dan tidak pula Al-Muhassab akan dituju.",
+        "4": "Inilah orang yang para malaikat langit berkata: \"Inilah yang terindah di alam semesta, inilah Ahmad.\""
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

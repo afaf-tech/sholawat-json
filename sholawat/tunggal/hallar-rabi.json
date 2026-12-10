@@ -1,0 +1,37 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "حَلَّ الرَّبِيْعْ",
+  "latin": "Hallar Rabi'",
+  "text": {
+    "1": {
+      "arabic": "حَلَّ الرَّبِيْعُ فَمَرْحَبًا ۞ لِلصَّادِقِ الْوَعْدِ الْأَمِيْنْ — وُلِدَ الْحَبِيْبْ مُوَهَّبًا ۞ بِأَمْرِ رَبِّ الْعَالَمِيْنَ",
+      "latin": "ḫallar-rabî‘u famarḫaban ۞ lish-shâdiqil-wa‘dil-amîn — wulidal-ḫabîb muwahhaban ۞ bi’amri rabbil-‘âlamîna"
+    },
+    "2": {
+      "arabic": "وُلِدَ الْهُدٰى نُوْرٌ بَدَا ۞ مِنَ الْعُلَا لِأَحْمَدَا — اَتَى الْخَلَائِقِ مُرْشِدَا ۞ فَهُوَ لَنَا خَيْرُ أَمِيْنْ",
+      "latin": "wulidal-hudâ nûrun badâ ۞ minal-‘ulâ li’aḫmadâ — atal-khalâ’iqi mursyidâ ۞ fahuwa lanâ khairu amîn"
+    },
+    "3": {
+      "arabic": "سُرَّتْ بِمَوْلِدِهِ الْاُمَمْ ۞ عُرْبٌ وَفُرْسٌ وَعَجَمْ — مُحَمَّدٌ بَاهِى الشِّيَمْ ۞ اَسْبَا عُقُوْلُ الْعَاشِقِيْنْ",
+      "latin": "surrat bimaulidihil-umam ۞ ‘urbun wafursun wa‘ajam — muḫammadun bâhisy-syiyam ۞ asbâ ‘uqûlul-‘âsyiqîn"
+    },
+    "4": {
+      "arabic": "بُشْرٰى لَنَا جَادَ الزَّمَنْ ۞ وُلِدَ الْحَبِيْبُ الْمُؤْتَمَنْ — يَارَبِّ صَلِّ وَارْضَ عَنْ ۞ أَصْحَابِهِ وَالتَّابِعِيْنَ",
+      "latin": "busyrâ lanâ jâdaz-zaman ۞ wulidal-ḫabîbul-mu’taman — yârabbi shalli wardla ‘an ۞ ashḫâbihi wat-tâbi‘îna"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Hallar Rabi'",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Rabi'ul Awwal telah tiba, maka selamat datang bagi yang jujur dalam janji lagi terpercaya. Sang kekasih lahir dengan anugerah atas perintah Tuhan semesta alam.",
+        "2": "Petunjuk telah lahir, cahaya pun tampak dari kemuliaan tertinggi untuk Ahmad. Ia datang kepada seluruh makhluk sebagai pembimbing — maka dialah bagi kami sebaik-baik yang terpercaya.",
+        "3": "Seluruh umat bergembira dengan kelahirannya — Arab, Persia, dan non-Arab. Muhammad yang indah perangainya — ia memenuhi akal para pencinta.",
+        "4": "Kabar gembira bagi kami, zaman telah bermurah hati — sang kekasih yang terpercaya telah lahir. Ya Rabb, bershalawatlah dan ridhailah para sahabatnya dan para pengikutnya."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

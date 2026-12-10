@@ -1,0 +1,37 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "نُوْرَكْ يَا رَبِيْعْ",
+  "latin": "Nurak ya Rabi'",
+  "text": {
+    "1": {
+      "arabic": "نُوْرَكْ يَا رَبِيْعْ هَلَّ عَلَيْنَا ۞ حَقَّقْ أَحْلَامْنَا وَاَمَانِيْنَا — وَاَفَانَا بِمِيْلَادِ الْهَادِى ۞ رَسُوْلُ الْعَالَمْ نَبِيْنَا",
+      "latin": "nûrak yâ rabî‘ halla ‘alainâ ۞ ḫaqqaq aḫlâmnâ wâmânînâ — wâfânâ bimîlâdil-hâdî ۞ rasûlul-‘âlam nabînâ"
+    },
+    "2": {
+      "arabic": "طٰهَ حَبِيْبُنَا وَنُوْرْ دُنْيَانَا ۞ اُنْسُ حَيَاتِنَا وَسِرُّ هَنَانَا — نِلْنَا أَمَلْنَا لَمَّا أَتَانَا ۞ اَعْظَمَ مَنْ يَشْفَعْ فِيْنَا",
+      "latin": "thâha ḫabîbunâ wanûr dunyânâ ۞ unsu ḫayâtinâ wasirru hanânâ — nilnâ amalnâ lammâ atânâ ۞ a‘dhama man yasyfa‘ fînâ"
+    },
+    "3": {
+      "arabic": "جُدْ لِيْ بِقُرْبِكَ مُخْتَارْ ۞ وَاَمْلَأْ قَلْبِى بِالْأَنْوَارْ — وَاشْفَعْ لِيْ مِنْ حَرِّ النَّارِ ۞ أَنْتَ حَبِيْبُنَا فَاحْمِنَا",
+      "latin": "jud lî biqurbika mukhtâr ۞ wâmla’ qalbî bil-anwâr — wasyfa‘ lî min ḫarrin-nâri ۞ anta ḫabîbunâ faḫminâ"
+    },
+    "4": {
+      "arabic": "وَصَلِّ يَا رَبِّى سَرْمَدَا ۞ عَلَى النَّبِي نُوْرِ الْهُدٰى — مَا الطَّيْرُ شَوْقًا غَرَّدَا ۞ يَشْدُوْ بِذِكْرِ هَادِيْنَا",
+      "latin": "washalli yâ rabbî sarmadâ ۞ ‘alan-nabî nûril-hudâ — math-thairu syauqan gharradâ ۞ yasydû bidzikri hâdînâ"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Nurak ya Rabi'",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Cahayamu, wahai Rabi'ul Awwal, telah menyinari kami, wujudkanlah mimpi-mimpi dan harapan-harapan kami. Dan ia datang kepada kami dengan kelahiran sang pemberi petunjuk, utusan seluruh alam, Nabi kami.",
+        "2": "Thaha kekasih kami dan cahaya dunia kami, ketentraman hidup kami dan rahasia kebahagiaan kami. Kami meraih harapan kami ketika datang kepada kami orang yang paling agung yang memberi syafaat bagi kami.",
+        "3": "Anugerahkanlah kepadaku kedekatan denganmu, wahai sang Pilihan, dan penuhilah hatiku dengan cahaya-cahaya. Dan berikanlah syafaat untukku dari panasnya api neraka — engkau kekasih kami, maka jagalah kami.",
+        "4": "Dan bershalawatlah, ya Rabb, selama-lamanya atas Nabi, cahaya petunjuk. Selama burung dengan penuh rindu berkicau, melantunkan nyanyian tentang pemberi petunjuk kami."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

@@ -1,0 +1,42 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "مَرْحَبًا أَهْلًا وَسَهْلًا",
+  "latin": "Marhaban Ahlan wa Sahlan",
+  "text": {
+    "1": {
+      "arabic": "مَرْحَبًا أَهْلًا وَسَهْلًا ۞ فِيْ رَسُوْلٍ لِلْعُمُوْمْ — شَرَّفَ اللّٰهُ الْبَرَايَا ۞ بِالنَّبِيِّ نِعْمَ الْقُدُوْمْ",
+      "latin": "marḫaban ahlan wasahlan ۞ fî rasûlin lil-‘umûm — syarrafallâhul-barâyâ ۞ bin-nabiyyi ni‘mal-qudûm"
+    },
+    "2": {
+      "arabic": "نُوْرُ طٰهَ قَدْ تَجَلَّى ۞ ضَوْءُهُ أَخْفَى النُّجُوْمْ — قَدْ أَتَانَا بِبَيَانٍ ۞ ذِكْرُهُ يَنْفِي الْهُمُوْمْ",
+      "latin": "nûru thâha qad tajallâ ۞ dlau’uhu akhfan-nujûm — qad atânâ bibayânin ۞ dzikruhu yanfil-humûm"
+    },
+    "3": {
+      "arabic": "فَلَكَ الْحَمْدُ إِلٰهِيْ ۞ قَدْ بَعَثْتَ لَنَا الرَّحِيْمْ — يُنْقِذُ النَّاسَ وَيَهْدِيْ ۞ كُلَّ عَاصٍ وَظَلُوْمْ",
+      "latin": "falakal-ḫamdu ilâhî ۞ qad ba‘atsta lanar-raḫîm — yunqidzun-nâsa wayahdî ۞ kulla ‘âshin wadhalûm"
+    },
+    "4": {
+      "arabic": "خَيْرُ خَلْقِ اللّٰهِ طٰهَ ۞ صَدْرُهُ حَاوِى الْعُلُوْمْ — وَحَّدَ الْعُرْبَ جَمِيْعًا ۞ شِرْعَةَ اللّٰهِ يَرُوْمْ",
+      "latin": "khairu khalqillâhi thâha ۞ shadruhu ḫâwil-‘ulûm — waḫḫadal-‘urba jamî‘an ۞ syir‘atallâhi yarûm"
+    },
+    "5": {
+      "arabic": "شَرَّفَ الْهَادِى الْعَوَالِمْ ۞ نِعْمَ تَشْرِيْفِ الْقُدُوْمْ — فَعَلَيْهِ اللّٰهُ صَلَّى ۞ كُلَّ حِيْنٍ وَيَدُوْمْ",
+      "latin": "syarrafal-hâdil-‘awâlim ۞ ni‘ma tasyrîfil-qudûm — fa‘alaihillâhu shallâ ۞ kulla ḫînin wayadûm"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Marhaban Ahlan wa Sahlan",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Selamat datang, sambutan hangat penuh kelapangan, bagi seorang rasul untuk seluruh umat manusia. Allah telah memuliakan seluruh makhluk dengan Nabi — alangkah indahnya kedatangan ini",
+        "2": "Cahaya Thaha telah menyingkap diri, sinarnya menyembunyikan bintang-bintang. Ia telah datang kepada kami dengan penjelasan — zikirnya mengusir segala kesusahan",
+        "3": "Maka bagi-Mu segala puji, ya Tuhanku. Sungguh Engkau telah mengutus kepada kami sosok nabi yang penyayang. Ia menyelamatkan manusia dan memberi petunjuk kepada setiap yang berbuat maksiat dan zalim",
+        "4": "Sebaik-baik makhluk Allah adalah Thaha, dadanya menghimpun segala ilmu. Ia mempersatukan seluruh orang Arab, menginginkan syariat Allah",
+        "5": "Sang pemberi petunjuk telah memuliakan seluruh alam — alangkah indahnya pemuliaan dengan kedatangan ini. Maka Allah senantiasa bershalawat atasnya setiap saat dan selama-lamanya"
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

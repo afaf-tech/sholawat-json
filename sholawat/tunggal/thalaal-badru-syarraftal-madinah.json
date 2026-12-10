@@ -1,0 +1,47 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "طَلَعَ الْبَدْرُ عَلَيْنَا",
+  "latin": "Thala'al Badru Syarraftal Madinah",
+  "text": {
+    "1": {
+      "arabic": "طَلَعَ الْبَدْرُ عَلَيْنَا ۞ مِنْ ثَنِيَّاتِ الْوَدَاعْ — وَجَبَ الشُّكْرُ عَلَيْنَا ۞ مَا دَعَا لِلّٰهِ دَاعْ",
+      "latin": "thala‘al-badru ‘alainâ ۞ min tsaniyyâtil-wadâ‘ — wajabasy-syukru ‘alainâ ۞ mâ da‘â lillâhi dâ‘"
+    },
+    "2": {
+      "arabic": "اَيُّهَا الْمَبْعُوْثُ فِيْنَا ۞ جِئْتَ بِالْأَمْرِ الْمُطَاعْ — جِئْتَ شَرَّفْتَ الْمَدِيْنَةْ ۞ مَرْحَبًا يَا خَيْرَ دَاعْ",
+      "latin": "ayyuhal-mab‘ûtsu fînâ ۞ ji’ta bil-amril-muthâ‘ — ji’ta syarraftal-madînah ۞ marḫaban yâ khaira dâ‘"
+    },
+    "3": {
+      "arabic": "اِنْ جَبَرْتُمْ كَسْرَ قَلْبِيْ ۞ اَنْتُمُوْا أَهْلُ الزِّمَامْ — اَوْ هَجَرْتُمْ يَا حَبَائِبْ ۞ فَعَلَى الدُّنْيَا سَلَامْ",
+      "latin": "in jabartum kasra qalbî ۞ antumû ahluz-zimâm — au hajartum yâ ḫabâ’ib ۞ fa‘alad-dunyâ salâm"
+    },
+    "4": {
+      "arabic": "قَالَتْ أَقْمَارُ الدَّيَاجِيْ ۞ قُلْ لِأَرْبَابِ الْغَرَامْ — كُلُّ مَنْ يَعْشَقْ مُحَمَّدْ ۞ فِيْ أَمَانٍ وَسَلَامْ",
+      "latin": "qâlat aqmârud-dayâjî ۞ qul li’arbâbil-gharâm — kullu man ya‘syaq muḫammad ۞ fî amânin wasalâm"
+    },
+    "5": {
+      "arabic": "وَحَبِيْبِيْ وَجْنَتَاهُ ۞ وَرْدَتَانِ كَالدِّهَانْ — وَدُمُوْعُ الْعَيْنِ تَجْرِيْ ۞ مِثْلَ أَمْطَارِ الْغَمَامْ",
+      "latin": "waḫabîbî wajnatâhu ۞ wardatâni kad-dihân — wadumû‘ul-‘aini tajrî ۞ mitsla amthâril-ghamâm"
+    },
+    "6": {
+      "arabic": "أَرْسَلَ اللّٰهُ إِلَيْنَا ۞ بِالْكَرَامَاتِ الْعِظَامْ — أَحْمَدَ الْمُخْتَارَ طٰهَ ۞ سَيِّدَ الرُّسْلِ الْكِرَامْ",
+      "latin": "arsalallâhu ilainâ ۞ bil-karâmâtil-‘idhâm — aḫmadal-mukhtâra thâha ۞ sayyidar-ruslil-kirâm"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Thala'al Badru Syarraftal Madinah",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Purnama telah terbit menyinari kami dari Tsaniyyatil Wada'. Syukur wajib atas kami selama ada penyeru yang menyeru kepada Allah.",
+        "2": "Wahai orang yang diutus di antara kami, engkau datang membawa perintah yang ditaati. Engkau datang memuliakan Madinah — selamat datang, wahai sebaik-baik penyeru.",
+        "3": "Jika kalian memperbaiki keretakan hatiku, kalian adalah ahli kendali dan pengatur. Atau jika kalian berpaling, wahai para kekasih, maka selamatlah tinggal dunia ini.",
+        "4": "Purnama-purnama kegelapan berkata: katakanlah kepada para ahli cinta — setiap orang yang mencintai Muhammad berada dalam keamanan dan keselamatan.",
+        "5": "Dan kekasihku — alangkah indah kedua pipinya, dua mawar bagaikan olesan minyak wangi. Dan air mata mengalir dari mata seperti hujan dari awan.",
+        "6": "Allah telah mengutus kepada kami dengan kemuliaan-kemuliaan yang agung — Ahmad Al-Mukhtar, Thaha, junjungan para rasul yang mulia."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

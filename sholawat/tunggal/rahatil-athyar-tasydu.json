@@ -1,0 +1,47 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "رَاحَةِ الْاَطْيَارُ تَشْدُوْ",
+  "latin": "Rahatil Athyar Tasydu",
+  "text": {
+    "1": {
+      "arabic": "رَاحَةِ الْاَطْيَارُ تَشْدُوْ ۞ فِيْ لَيَالِى الْمَوْلِدِ — وَبِرِيْقُ النُّوْرِ يَبْدُوْ ۞ مِنْ مَعَانِيْ أَحْمَدِ",
+      "latin": "râḫatil-athyâru tasydû ۞ fî layâlil-maulidi — wabirîqun-nûri yabdû ۞ min ma‘ânî aḫmadi"
+    },
+    "2": {
+      "arabic": "فِيْ لَيَالِيْ الْمَوْلِدِ",
+      "latin": "fî layâlil-maulidi"
+    },
+    "3": {
+      "arabic": "مَوْلِدُ الْهَادِيْ سَلَامَى ۞ أَنْتَ لِلْاَجْيَالْ عِيْدِ — نُوْرُكَ الْعَالِى تَسَامَى ۞ مِنْ حِمَى الْبَيْتِ الْمَجِيْدْ — وَبَرِيْقُ النُّوْرِ يَبْدُوْ ۞ مِنْ مَعَانِيْ أَحْمَدِ",
+      "latin": "maulidul-hâdî salâmâ ۞ anta lil-ajyâl ‘îdi — nûrukal-‘âlî tasâmâ ۞ min ḫimal-baitil-majîd — wabarîqun-nûri yabdû ۞ min ma‘ânî aḫmadi"
+    },
+    "4": {
+      "arabic": "فِيْ لَيَالِيْ الْمَوْلِدِ",
+      "latin": "fî layâlil-maulidi"
+    },
+    "5": {
+      "arabic": "عِنْدَ مَا نَادَى الْمُنَادِيْ ۞ جَائَتْ شَمْسُ الْعَالَمِيْنْ — وَازْدَهَتْ بَيْنَ الْعِبَادِ ۞ طَلْعَةُ الْهَادِى الْأَمِيْنْ — وَبَرِيْقُ النُّوْرِ يَبْدُوْ ۞ مِنْ مَعَانِيْ أَحْمَدِ",
+      "latin": "‘inda mâ nâdal-munâdî ۞ jâ’at syamsul-‘âlamîn — wazdahat bainal-‘ibâdi ۞ thal‘atul-hâdil-amîn — wabarîqun-nûri yabdû ۞ min ma‘ânî aḫmadi"
+    },
+    "6": {
+      "arabic": "فِيْ لَيَالِيْ الْمَوْلِدِ",
+      "latin": "fî layâlil-maulidi"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Rahatil Athyar Tasydu",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Burung-burung ketentraman berdendang di malam-malam Maulid. Dan kilau cahaya tampak dari makna-makna Ahmad.",
+        "2": "Di malam-malam Maulid.",
+        "3": "Maulid sang pemberi petunjuk, salamku — engkau adalah hari raya bagi generasi-generasi. Cahayamu yang tinggi menjulang dari perlindungan Baitil Majid. Dan kilau cahaya tampak dari makna-makna Ahmad.",
+        "4": "Di malam-malam Maulid.",
+        "5": "Ketika sang penyeru berseru, datanglah matahari seluruh alam. Dan di antara para hamba pun bersemilah kemunculan sang pemberi petunjuk yang terpercaya. Dan kilau cahaya tampak dari makna-makna Ahmad.",
+        "6": "Di malam-malam Maulid."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

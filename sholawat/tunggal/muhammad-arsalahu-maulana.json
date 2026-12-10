@@ -1,0 +1,47 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "مُحَمَّدٌ أَرْسَلَهُ مَوْلَانَا",
+  "latin": "Muhammad Arsalahu Maulana",
+  "text": {
+    "1": {
+      "arabic": "مُحَمَّدْ مُحَمَّدْ أَرْسَلَهُ مَوْلَانَا ۞ فِيْ لَيْلَةِ عِيْدٍ مَوْلِدُهُ هَنَّانَا",
+      "latin": "muḫammad muḫammad arsalahu maulânâ ۞ fî lailati ‘îdin mauliduhu hannânâ"
+    },
+    "2": {
+      "arabic": "سَيِّدِيْ يَا أَبَا بَكْرٍ ۞ حُبُّهُ فِي الْقِيَامَةِ ذُخْرِيْ — يَا عُمَرْ اَفْدِيْكَ بِعُمْرِيْ ۞ وَكَذَا سَيِّدِيْ عُثْمَانَ",
+      "latin": "sayyidî yâ abâ bakrin ۞ ḫubbuhu fil-qiyâmati dzukhrî — yâ ‘umar afdîka bi‘umrî ۞ wakadzâ sayyidî ‘utsmâna"
+    },
+    "3": {
+      "arabic": "صَاحِبُ الْقَبْضَةِ الْاَصْلِيَّةِ ۞ وَذَوِى الْبَهْجَةِ السَّنِيَّةِ — وَلَهُ الرُّتْبَةُ الْعَلِيَّةْ ۞ مَنْ إِلَيْهِ بَابُ الرَّيَّانُ",
+      "latin": "shâḫibul-qabdlatil-ashliyyati ۞ wadzawil-bahjatis-saniyyati — walahur-rutbatul-‘aliyyah ۞ man ilaihi bâbur-rayyânu"
+    },
+    "4": {
+      "arabic": "يَا عَلِيِّ يَا ابْنَ أَبِيْ طَالِبْ ۞ مِنْكُمُوْ مَصْدَرُ الْمَوَاهِبْ — يَا تُرٰى هَلْ اُرٰى لِحَاجِبْ ۞ عِنْدَكُمْ أَفْضَلُ الْغِلْمَانِ",
+      "latin": "yâ ‘aliyyi yâ abna abî thâlib ۞ minkumû mashdarul-mawâhib — yâ turâ hal urâ liḫâjib ۞ ‘indakum afdlalul-ghilmâni"
+    },
+    "5": {
+      "arabic": "اَسْيَادَ الْحَسَنْ وَالْحُسَيْنِ ۞ إِلَى النَّبِيْ قُرَّةُ عَيْنِيْ — وَيَا شَبَابَ الْجَنَّتَيْنِ ۞ جَدُّكُمْ صَاحِبُ الْفُرْقَانَ",
+      "latin": "asyâdal-ḫasan wal-ḫusaini ۞ ilan-nabî qurratu ‘ainî — wayâ syabâbal-jannataini ۞ jaddukum shâḫibul-furqâna"
+    },
+    "6": {
+      "arabic": "وَصَلَاةُ اللّٰهِ تَعَالٰى ۞ عَلٰى مَنْ كَلَّمَ الْغَزَالَةْ — وَالْآلِ أَصْحَابِ الْكَمَالْ ۞ وَالْأَصْحَابِ مَنْ عَلَوْا شَانَا",
+      "latin": "washalâtullâhi ta‘âlâ ۞ ‘alâ man kallamal-ghazâlah — wal-âli ashḫâbil-kamâl ۞ wal-ashḫâbi man ‘alau syânâ"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Muhammad Arsalahu Maulana",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Muhammad, Muhammad — Mawlana telah mengutusnya, di malam hari raya kelahirannya telah menggembirakan kami",
+        "2": "Junjunganku, wahai Abu Bakar, cintanya di hari kiamat adalah bekalku. Wahai Umar, aku tebus dirimu dengan umurku, demikian pula junjunganku Utsman",
+        "3": "Pemilik genggaman yang hakiki, dan pemilik kegembiraan yang agung, baginya kedudukan yang tinggi — dialah yang kepadanya pintu Ar-Rayyan terbuka",
+        "4": "Wahai Ali, wahai putra Abu Thalib, dari kalian bersumber segala anugerah. Entahkah aku akan terlihat oleh penjaga pintu — di sisi kalian terdapat pelayan-pelayan terbaik",
+        "5": "Wahai para junjungan, Al-Hasan dan Al-Husain, cahaya mataku menuju Nabi. Dan wahai dua pemuda penghulu surga, kakek kalian adalah pemilik Al-Furqan.",
+        "6": "Dan shalawat Allah Yang Maha Tinggi, atas orang yang pernah berbicara dengan kijang betina. Dan atas keluarga — para pemilik kesempurnaan, dan para sahabat yang telah mengharumkan nama kami."
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}

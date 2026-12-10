@@ -1,0 +1,32 @@
+{
+  "source": "qasidah.nuonline.id",
+  "transmitter": null,
+  "name": "الْمَجْدُ بِيَوْمِكَ مَوْلِدُهُ",
+  "latin": "Al-Majdu bi Yaumika Mauliduhu",
+  "text": {
+    "1": {
+      "arabic": "الْمَجْدُ بِيَوْمِكَ مَوْلِدُهُ ۞ وَالْفَتْحُ بِكَمْ جَادَتْ يَدُهُ — اَحْوَالُ الْخَلْقِ إِذَا اضْطَرَبَتْ ۞ فَالْمَوْقِفْ أَنْتَ مُحَمَّدُهُ",
+      "latin": "al-majdu biyaumika mauliduhu ۞ wal-fatḫu bikam jâdat yaduhu — aḫwâlul-khalqi idzâ adltharabat ۞ fal-mauqif anta muḫammaduhu"
+    },
+    "2": {
+      "arabic": "وَالْهِمَّةُ أَنْتَ مُحَرِّكُهَا ۞ عَزْمًا يَزْدَادُ تَوَقَّدُهُ — وَالنَّهْضَةُ مِنْكَ بَوَاعِثُهَا ۞ رَاحَتْ لِلشَّمْلِ تُوَحِّدُهُ",
+      "latin": "wal-himmatu anta muḫarrikuhâ ۞ ‘azman yazdâdu tawaqqaduhu — wan-nahdlatu minka bawâ‘itsuhâ ۞ râḫat lisy-syamli tuwaḫḫiduhu"
+    },
+    "3": {
+      "arabic": "قُرْاٰنُ اللّٰهِ يُبَشِّرُنَا ۞ بِالنَّصْرِ إِذَا نَتَعَهَّدُهُ — وَلَقَدْ يَسَّرْنَا الْقُرْاٰنَا ۞ لِلذِّكْرِ فَاَيْنَ مُجَوِّدُهُ",
+      "latin": "qurânullâhi yubasysyirunâ ۞ bin-nashri idzâ nata‘ahhaduhu — walaqad yassarnal-qurânâ ۞ lidz-dzikri fâyna mujawwiduhu"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Al-Majdu bi Yaumika Mauliduhu",
+      "translator": "qasidah.nuonline.id",
+      "text": {
+        "1": "Kemuliaan ada pada harimu — hari kelahirannya, dan kemenangan — betapa banyak yang telah diberikan tangannya. Jika keadaan-keadaan makhluk menjadi guncang, maka pendirian — engkaulah Muhammad-nya.",
+        "2": "Dan semangat — engkaulah yang menggerakkannya, dengan tekad yang semakin bertambah menyala. Dan kebangkitan — dari dirimu datang sumber-sumbernya, yang pergi menyatukan barisan yang tercerai-berai.",
+        "3": "Al-Quran Allah memberikan kabar gembira kepada kami dengan kemenangan jika kami memeliharanya. Dan sungguh Kami telah memudahkan Al-Quran untuk dijadikan peringatan — maka di manakah orang yang mentajwidkannya?"
+      }
+    }
+  },
+  "last_updated": "2026-12-10"
+}
