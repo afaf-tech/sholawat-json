@@ -1,0 +1,83 @@
+{
+  "source": "suka majelis sholawat",
+  "transmitter": null,
+  "name": "يَا إِمَامَ الرُّسْلِ يَا سَنَدِيْ",
+  "latin": "Ya Imamarusli Ya Sanadi",
+  "text": {
+    "1": {
+      "arabic": "يَا إِمَامَ الرُّسْلِ يَا سَنَدِيْ — أَنْتَ بَابُ اللّٰهِ مُعْتَمَدِيْ",
+      "latin": "Yaa imaamar-rusli yaa sanadii — anta baabullaahi mu'tamadii"
+    },
+    "2": {
+      "arabic": "فَبِدُنْيَايَ وَآخِرَتِيْ — يَا رَسُوْلَ اللّٰهِ خُذْ بِيَدِيْ",
+      "latin": "Fabidunyaaya wa aakhiratii — yaa rasuulallaahi khudz biyadii"
+    },
+    "3": {
+      "arabic": "قَسَمًا بِالنَّجْمِ حِيْنَ هَوٰى — مَا الْمُعَافَا وَالسَّقِيْمُ سَوَا",
+      "latin": "Qasaman bin-najmi hiina hawaa — mal-mu'aafaa was-saqiimu sawaa"
+    },
+    "4": {
+      "arabic": "فَاخْلَعِ الْكَوْنَيْنِ عَنْكَ سِوٰى — حُبِّ مَوْلَى الْعُرْبِ وَالْعَجَمِ",
+      "latin": "Fakhla'il-kaunaini 'anka siwaa — hubbi maulal-'urbi wal-'ajami"
+    },
+    "5": {
+      "arabic": "سَيِّدُ السَّادَاتِ مِنْ مُضَرِ — غَوْثُ أَهْلِ الْبَدْوِ وَالْحَضَرِ",
+      "latin": "Sayyidus-saadaati min mudhari — ghautsu ahlil-badwi wal-hadhari"
+    },
+    "6": {
+      "arabic": "صَاحِبُ الْآيَاتِ وَالسُّوَرِ — مَنْبَعُ الْأَحْكَامِ وَالْحِكَمِ",
+      "latin": "Shaahibul-aayaati was-suwari — manba'ul-ahkaami wal-hikami"
+    },
+    "7": {
+      "arabic": "قَمَرٌ طَابَتْ سَرِيْرَتُهُ — وَسَجَايَاهُ وَسِيْرَتُهُ",
+      "latin": "Qamarun thaabat sariiratuhu — wa sajaayaahu wa siiratuhu"
+    },
+    "8": {
+      "arabic": "صَفْوَةُ الْبَارِيْ وَخِيْرَتُهُ — عَدْلُ أَهْلِ الْحِلِّ وَالْحَرَمِ",
+      "latin": "Shafwatul-baarii wa khiiratuhu — 'adlu ahlil-hilli wal-harami"
+    },
+    "9": {
+      "arabic": "مَا رَأَتْ عَيْنٌ وَلَيْسَ تَرٰى — مِثْلَ طٰهَ فِي الْوَرٰى بَشَرًا",
+      "latin": "Maa ra-at 'ainun wa laisa taraa — mitsla Thaaha fil-waraa basyaran"
+    },
+    "10": {
+      "arabic": "خَيْرُ مَنْ فَوْقَ الثَّرٰى أَثَرًا — طَاهِرُ الْأَخْلَاقِ وَالشِّيَمِ",
+      "latin": "Khairu man fauqats-tsaraa atsaran — thaahirul-akhlaaqi wasy-syiyami"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Wahai Pemimpin Para Rasul, Wahai Sandaranku",
+      "translator": "Gemini",
+      "text": {
+        "1": "Wahai pemimpin para rasul, wahai sandaranku — engkaulah pintu Allah tempatku bersandar",
+        "2": "Maka di dunia dan akhiratku — wahai Rasulullah, peganglah tanganku",
+        "3": "Demi bintang ketika terbenam — tidaklah sama orang yang sehat dengan orang yang sakit",
+        "4": "Maka tanggalkanlah dua alam (dunia dan akhirat) darimu selain — cinta kepada junjungan bangsa Arab dan non-Arab",
+        "5": "Penghulu para pemimpin dari kabilah Mudhar — penolong penduduk pedalaman maupun perkotaan",
+        "6": "Pemilik ayat-ayat dan surat-surat (Al-Qur'an) — sumber segala hukum dan hikmah",
+        "7": "Bagai rembulan yang suci batinnya — serta mulia budi pekerti dan perjalanan hidupnya",
+        "8": "Pilihan Sang Pencipta dan makhluk terbaik-Nya — sosok yang adil bagi penduduk di luar maupun di dalam tanah haram",
+        "9": "Tiada pernah mata melihat dan tidak akan pernah melihat — manusia seperti Thaha (Nabi Muhammad) di antara seluruh makhluk",
+        "10": "Sebaik-baik orang yang jejaknya di atas bumi — yang suci akhlak dan perangainya"
+      }
+    },
+    "en": {
+      "name": "O Leader of the Messengers, O My Support",
+      "translator": "Gemini",
+      "text": {
+        "1": "O leader of the messengers, O my support — you are Allah's door upon whom I rely",
+        "2": "So in my worldly life and my Hereafter — O Messenger of Allah, take my hand",
+        "3": "By the star when it sets — the well and the sick are not equal",
+        "4": "So cast off from yourself both worlds (this world and the next) save for — love of the Master of Arabs and non-Arabs",
+        "5": "Chief of leaders from Mudar — helper of dwellers of the desert and the settled lands",
+        "6": "Bearer of the verses and chapters (of the Qur'an) — fountainhead of rulings and wisdom",
+        "7": "A moon whose inner self is pure — along with his innate character and biography",
+        "8": "The Creator's chosen pure one and best selection — just to those outside and inside the sanctuary",
+        "9": "No eye has seen, nor will ever see — a human among creation like Taha (Muhammad)",
+        "10": "The best of those who left a trace upon the earth — pure in character and disposition"
+      }
+    }
+  },
+  "last_updated": "2026-12-12"
+}
