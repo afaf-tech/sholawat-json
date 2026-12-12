@@ -1,0 +1,46 @@
+{
+  "source": "https://www.youtube.com/watch?v=gTIzXBzYh-o",
+  "author": null,
+  "transmitter": null,
+  "name": "اَلصَّلَاةُ وَالسَّلَامُ عَلَيْكَ",
+  "latin": "Ash-Shalâtu was-Salâmu 'Alaika",
+  "text": {
+    "1": {
+      "arabic": "اَلصَّلَاةُ وَالسَّلَامُ عَلَيْكَ ، يَا حَبِيْبَ اللّٰهِ رَبِّ الْعَالَمِيْنَ",
+      "latin": "Ash-shalâtu was-salâmu 'alaika, yâ habîballâhi rabbil 'âlamîn"
+    },
+    "2": {
+      "arabic": "اَلصَّلَاةُ وَالسَّلَامُ عَلَيْكَ ، يَا إِمَامَ الْأَنْبِيَاءِ وَالْمُرْسَلِيْنَ",
+      "latin": "Ash-shalâtu was-salâmu 'alaika, yâ imâmal anbiyâ-i wal mursalîn"
+    },
+    "3": {
+      "arabic": "اَلصَّلَاةُ وَالسَّلَامُ عَلَيْكَ ، يَا قَائِدَ الْغُرِّ الْمُحَجَّلِيْنَ",
+      "latin": "Ash-shalâtu was-salâmu 'alaika, yâ qâ-idal ghurril muhajjalîn"
+    },
+    "4": {
+      "arabic": "اَلصَّلَاةُ وَالسَّلَامُ عَلَيْكَ ، يَا شَفِيْعَ الْمُذْنِبِيْنَ يَوْمَ الدِّيْنِ",
+      "latin": "Ash-shalâtu was-salâmu 'alaika, yâ syafî'al mudznibîna yaumad dîn"
+    }
+  },
+  "translations": {
+    "id": {
+      "name": "Sholawat dan Salam Untukmu",
+      "text": {
+        "1": "Sholawat dan salam untukmu, wahai kekasih Allah, Tuhan semesta alam",
+        "2": "Sholawat dan salam untukmu, wahai pemimpin para nabi dan rasul",
+        "3": "Sholawat dan salam untukmu, wahai pemimpin orang-orang yang wajah dan anggota wudhunya bercahaya",
+        "4": "Sholawat dan salam untukmu, wahai pemberi syafaat bagi orang-orang yang berdosa di hari pembalasan"
+      }
+    },
+    "en": {
+      "name": "Blessings and Peace Be Upon You",
+      "text": {
+        "1": "Blessings and peace be upon you, O beloved of Allah, Lord of all the worlds",
+        "2": "Blessings and peace be upon you, O leader of the prophets and messengers",
+        "3": "Blessings and peace be upon you, O leader of those whose faces and limbs shine bright from the traces of ablution",
+        "4": "Blessings and peace be upon you, O intercessor for the sinners on the Day of Judgement"
+      }
+    }
+  },
+  "last_updated": "2026-12-12"
+}
