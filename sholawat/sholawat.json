@@ -173,7 +173,8 @@
                     "bi-dzikri-muhammadin.json",
                     "kana-an-nabiyyu.json",
                     "kullul-quluub.json",
-                    "hataftu-bihadyika.json"
+                    "hataftu-bihadyika.json",
+                    "ash-shalatu-was-salamu-alaika.json"
                 ],
                 "schema": "suluk_v1.1.schema.json"
             }
